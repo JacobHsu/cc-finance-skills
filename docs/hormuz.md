@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-11-29 22:48 台灣時間　｜　資料更新：2026-11-29 22:48 台灣時間
+> 更新時間：2026-11-30 07:33 台灣時間　｜　資料更新：2026-11-30 07:33 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Iran's military commander stated on November 28-29 that the Strait remains closed until Iran's conditions are met. Despite some limited transits, the strait is effectively closed to commercial shipping with throughput at 1-6% of pre-crisis normal. Iran Navy commander confirmed on Nov 29 that 'Strait of Hormuz will remain closed.' |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic. Iran declares closure indefinite; selective transit continues for approved nations only. Physical passage exists but severely degraded with extreme risk. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 1 | 6 | 60 | <span style="color:#e74c3c">1.0% ⚠️</span> |
+| 5 | 0 | 60 | <span style="color:#e74c3c">6.0% ⚠️</span> |
 
 ## 油價
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 103,000 | 10,300,000 | <span style="color:#e74c3c">1.0% ⚠️</span> | 上升 |
+| 5,562,000 | 10,300,000 | <span style="color:#e74c3c">54.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
-**狀態：** TALKS_PROPOSED
+**狀態：** TALKS_IN_PROGRESS
 
-**頭條：** Iran maintains closure demand; no active talks with US as of late November
+**頭條：** Iran's Ghalibaf confirms Iran-Oman understanding on Hormuz; waiting for US response to seven-point proposal
 
-**各方：** Iran, United States, Oman, Qatar (mediator)
+**各方：** Iran, Oman, United States, Qatar (mediator), Russia (potential mediator)
 
-> Iran's military leadership reiterated on November 28-29 that the Strait remains closed until Iranian conditions are met. While Iran-Oman talks on strait management occurred through August-September, broader peace talks remain stalled. Iran previously proposed a seven-day reopening plan in September, but no active negotiations are ongoing as of late November.
+> Iran and Oman reached an understanding on oversight of the Strait as part of Tehran's seven-point proposal to end the conflict. Iran is awaiting an official US response through Qatari mediators. Negotiations remain indirect with messages exchanged through intermediaries. Iran has demanded control over strait management, sanctions relief, and an end to US-Israeli strikes before wider peace talks resume.
 
 ## 全球貿易影響
 
@@ -64,7 +64,7 @@
 |--------------|-------------|----------------|
 | 25% | $0.9B | Japan, South Korea, China |
 
-> LNG transits collapsed to near-zero at crisis peak, with partial recovery to 1-6% of normal by November. Top importers face severe supply constraints and price spikes, though ship-to-ship transfer workarounds approaching physical limits.
+> Approximately 25% of global LNG trade transits Hormuz. Top Asian importers face severe supply constraints and price premiums. LNG spot prices elevated due to supply uncertainty and rerouting delays via longer alternative routes.
 
 **受影響地區**
 
@@ -80,32 +80,32 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting; CMA CGM and other container carriers activated Cape routing; at capacity for some operators |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operating but Saudi-only, limited benefit to diversify global flows |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; operating but already at limits; ship-to-ship transfers approaching physical constraints |
-| Ship-to-Ship Transfer Routes | +1 天 | $400 | Workaround sustaining crude outflows; now approaching physical limits as reported late November |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; major slow-tanker diversion route absorbing 10-15% of redirected traffic. |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operating but already at structural limits; no spare capacity available. |
+| Habshan-Fujairah Pipeline (UAE) | +1 天 | $400 | 1.5 mbpd capacity; operating at limits; ship-to-ship transfer workaround now approaching physical constraints. |
+| Ship-to-Ship Transfers (Gulf of Oman side) | +1 天 | $400 | Sustaining crude outflows via transshipment; physical limits being approached as of late November 2026. |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +450% | +2.1% | 68 天 |
+| +1200% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC tanker rates fell 64% from October peak (841 WS) to 308 WS (Nov 13), reflecting geopolitical risk premium unwinding as exports partially recover
-- Container shipping costs surged $850-3,400/TEU; major carriers suspended Hormuz routes; global supply chain delays 2-3 weeks on Asia-Europe lanes
-- LPG and LNG shortages in India, Japan, South Korea causing price spikes 150-200% above pre-war and consumer inflation acceleration
-- Brent crude held above $100/bbl despite throughput collapse, sustained by supply fears and production cuts; real energy costs to consumers $149-166/bbl landed in China (vs $80-90 pre-war)
+- VLCC tanker earnings 27x pre-crisis levels (USD 220k-645k/day vs USD 30k baseline); freight premiums on MEG-East routes extreme
+- War risk insurance premiums 40x normal (8% vs 0.15-0.25%); six major P&I clubs withdrawn from Gulf coverage
+- Global container shipping rates elevated 15-25% due to diversions; mainline services to Gulf ports suspended by CMA CGM, MSC, others
+- Crude oil prices supported above USD 90/bbl by supply fear and insurance costs; Brent trading USD 95+ despite global demand weakness
 
 ## 最新新聞
 
-- [US Navy Stuck In Iranian Trap; Oil Tanker Hit Mine, Two Ships Flee 'Trump-Designated' Hormuz Route](https://timesofindia.indiatimes.com/videos/international/us-navy-stuck-in-iranian-trap-oil-tanker-hit-mine-two-ships-flee-trump-designated-hormuz-route/videoshow/136258471.cms)　*The Times Of India・2026-11-29*
-- [Elevated inflation key concern: Finmin report](https://www.hindustantimes.com/india-news/elevated-inflation-key-concern-finmin-report-101795892655493.html)　*Hindustan Times・2026-11-29*
-- ['US Aircraft Declares Emergency': Iran Activates Air Defences, Explosions Rock Qeshm & Hormuz](https://timesofindia.indiatimes.com/videos/international/us-aircraft-declares-emergency-iran-activates-air-defences-explosions-rock-qeshm-hormuz/videoshow/136257925.cms)　*The Times Of India・2026-11-29*
-- [Iran says US drone struck fishing boat in Hormuz: state media](https://economictimes.indiatimes.com/news/defence/us-drone-strikes-iranian-fishing-boat-in-hormuz-amid-tensions/articleshow/136260637.cms)　*The Economic Times・2026-11-29*
-- [Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues)　*Al Jazeera・2026-11-29*
+- [Fears energy prices could climb ‘even higher’ if Europe sees harsh winter](https://www.standard.co.uk/business/business-news/strait-of-hormuz-ofgem-europe-bbc-england-b1306863.html)　*Evening Standard・2026-11-29*
+- [US Military 'Fears' Iranian Missiles & Drones; IRGC Claims Trump Builds New Bases In Horn Of Africa](https://timesofindia.indiatimes.com/videos/international/us-military-fears-iranian-missiles-drones-irgc-claims-trump-builds-new-bases-in-horn-of-africa/videoshow/136263885.cms)　*The Times Of India・2026-11-29*
+- [Wedding Or The World? Gen Z Couples Are Choosing To Save For What's Next](https://www.ndtv.com/business-news/wedding-or-the-world-gen-z-couples-are-choosing-to-save-for-whats-next-12383206)　*Ndtv・2026-11-29*
+- ['Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships](https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms)　*The Times Of India・2026-11-29*
+- [Wedding season, festive demand may push retail inflation higher, Finance Ministry warns](https://english.mathrubhumi.com/news/money/india-retail-inflation-wedding-season-festive-demand-s53p85po)　*Mathrubhumi English・2026-11-29*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-11-29 22:48 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-11-30 07:33 台灣時間，僅供參考，不構成投資建議。*
