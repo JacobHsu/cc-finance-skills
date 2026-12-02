@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-01 16:12 台灣時間　｜　資料更新：2026-12-01 16:12 台灣時間
+> 更新時間：2026-12-02 17:50 台灣時間　｜　資料更新：2026-12-02 17:50 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Severely restricted with active military incidents, mines, and attacks. AIS-visible transits at ~6% of normal (5.4/day). Effectively closed despite technical navigability in some corridors. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with only 3-4% of pre-war commercial traffic transiting daily. Iranian attacks on shipping continue while U.S. forces facilitate limited transits with military escort. Physical mine clearance completed but security threats persist. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 5 | 5 | 60 | <span style="color:#e74c3c">6.0% ⚠️</span> |
+| 3 | 3 | 60 | <span style="color:#e74c3c">4.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **48** | 8 | 15 | 25 | <span style="color:#27ae60">0.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,37 +34,37 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 8% | 0.15% | 53.3x |
+| 7.5% | 0.15% | 50x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 618,000 | 10,300,000 | <span style="color:#e74c3c">6.0% ⚠️</span> | 上升 |
+| 412,000 | 10,300,000 | <span style="color:#e74c3c">4.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
-**狀態：** TALKS_PROPOSED
+**狀態：** TALKS_IN_PROGRESS
 
-**頭條：** Peace talks stalled; Trump threatens 2027 strikes if no deal; Iran proposes 2-day implementation plan
+**頭條：** Peace talks stalled; both sides exchange demands through mediators in Qatar
 
-**各方：** United States, Iran, Pakistan, Qatar
+**各方：** United States, Iran, Qatar, Pakistan, Oman
 
-> Diplomatic efforts remain deadlocked with no breakthrough since the June 2026 Islamabad Memorandum collapsed on July 8. Neither side is willing to make concessions. Trump signaled willingness to negotiate but threatened renewed military strikes in 2027 if no agreement is reached. Iran has proposed a shorter 2-day implementation period for reopening the strait in exchange for lifting the US naval blockade.
+> Mediated negotiations continue through Qatari and Pakistani intermediaries on Iran's seven-point proposal, but talks remain stalled without substantive progress. Iran demands end to U.S. naval blockade and sanctions in exchange for reopening Strait; U.S. rejected Iran's previous proposals as insufficient. Diplomatic engagement resembles rhetoric rather than substantive negotiation.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.5B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.8B | Japan, South Korea, China |
+| 25% | $0.85B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG trade transits the Strait. Japan, South Korea, and China facing severe LNG supply constraints and price inflation. Limited alternative routing via India and Pakistan remains bottlenecked.
+> 25% of global LNG trade disrupted. Regasification terminal constraints and lack of alternative LNG routes limit substitution. Ship-to-ship transfer infrastructure in Gulf of Oman approaching physical capacity limits with 14% volume decline November vs October.
 
 **受影響地區**
 
@@ -80,32 +80,32 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650K | Active but limited; routing a small fraction of diverted Gulf crude |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at ~5 mbpd capacity; insufficient to replace Hormuz throughput |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; fully utilized; minimal spare capacity |
-| Ship-to-Ship Transfers (Gulf of Oman) | +1 天 | $400K | Sustaining crude outflows but approaching physical limits as of late November |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption for some crude and products; not viable for all LNG |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity, utilized but damaged in April 2026 attack; now operating below maximum |
+| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; Fujairah Red Sea terminal facing Houthi attack risk |
+| Gulf of Oman Ship-to-Ship Transfers | +1 天 | $350 | Primary bypass route; infrastructure approaching physical capacity limits with 14% volume decline November vs October; wait times 7-10 days |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1200% | +2.5% | 68 天 |
+| +1200% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC day-rates to China from Gulf $1M+ vs. $30K pre-crisis (40x increase)
-- War-risk insurance premiums 7.5-10% of hull value vs. 0.25% pre-war (40x multiplier)
-- Persian Gulf crude exports at ~12.5 mb/d, down from ~18-20 mb/d pre-crisis
-- Marginal delivered barrel carries estimated $15-20/bbl logistics burden
+- VLCC tanker spot rates at WS 308-337 (from pre-crisis WS 40-60), increasing voyage costs by $500k-$800k per vessel
+- War-risk insurance premiums 7.5-10% of hull value vs 0.15% pre-crisis; 50x multiplier on insurance costs
+- Port delays and demurrage averaging 7-10 days for ships attempting alternative STS transfer routes
+- Refiner profit margins squeezed by combination of elevated crude prices (Brent $90.53), high freight costs, and insurance premiums
 
 ## 最新新聞
 
-- [Argentina aims to become global LNG supplier amid Strait of Hormuz tensions](https://apnews.com/article/argentina-milei-lng-strait-of-hormuz-iran-war-vaca-muerta-ypf-eni-adnoc-4ee1058f7df747622a50ecc05a2fd8e9)　*Apnews・2026-11-30*
-- [Thousands rally in Yemen to mark independence as Houthis advance near Aden](https://www.abc.net.au/news/2026-12-01/yemen-holds-independence-day-rallies-as-houthis-advance/107445086)　*Abc・2026-11-30*
-- [Gas Prices Are Tumbling In MI And Could Fall Even More](https://patch.com/michigan/across-mi/gas-prices-are-tumbling-mi-could-fall-even-more)　*Patch・2026-11-30*
-- [Tesla’s Cybertruck is now the fastest-selling used truck in the country as Elon Musk ends its production](https://fortune.com/2026/11/30/used-tesla-cybertrucks-selling-fast-usa-car-market-ford-f150-evs-gas-prices-inflation/)　*Fortune・2026-11-30*
-- [Gas Prices Are Tumbling In IL And Could Fall Even More](https://patch.com/illinois/across-il/gas-prices-are-tumbling-il-could-fall-even-more)　*Patch・2026-11-30*
+- [US stocks rise as AI rebound lifts Nasdaq](https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/)　*Forexlive・2026-12-01*
+- [This 30-year gas price chart puts 2026 in a harsh new light](https://www.thestreet.com/retail/this-30-year-gas-price-chart-puts-2026-in-a-harsh-new-light)　*Thestreet・2026-12-01*
+- [Gas prices dip below $3.50 for first time since early March: AAA](https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/)　*The Hill・2026-12-01*
+- [Iran Positions Troops Along Hormuz, Signals Possible US Blockade Showdown](https://timesofindia.indiatimes.com/videos/international/iran-positions-troops-along-hormuz-signals-possible-us-blockade-showdown/videoshow/136348268.cms)　*The Times Of India・2026-12-01*
+- [Iran Says Plans Ready To Break US Naval Blockade As Hormuz Tensions Escalate](https://timesofindia.indiatimes.com/videos/international/iran-says-plans-ready-to-break-us-naval-blockade-as-hormuz-tensions-escalate/videoshow/136348192.cms)　*The Times Of India・2026-12-01*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-01 16:12 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-02 17:50 台灣時間，僅供參考，不構成投資建議。*
