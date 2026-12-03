@@ -1,101 +1,94 @@
 # 美股當日跌幅榜
 
-> 更新時間：2026-12-02 07:48 ET（12:48 UTC）
+> 更新時間：2026-12-03 11:58 ET（16:58 UTC）
 
 ## S&P 500 Top Losers
 
 | # | 代碼 | 公司名稱 | 產業 | 現價 | 跌幅 | 成交量 |
 |---|------|----------|------|------|------|--------|
-| 1 | [**CAH**](https://www.moneydj.com/us/basic/basic0001/CAH) | Cardinal Health, Inc. | Health Care | **$265.27** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.53%</span> | 3.9M |
-| 2 | [**CPRT**](https://www.moneydj.com/us/basic/basic0001/CPRT) | Copart, Inc. | Industrials | **$30.23** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.38%</span> | 21.3M |
-| 3 | [**UHS**](https://www.moneydj.com/us/basic/basic0001/UHS) | Universal Health Services, Inc. | Health Care | **$176.57** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.21%</span> | 922.7K |
-| 4 | [**HCA**](https://www.moneydj.com/us/basic/basic0001/HCA) | HCA Healthcare, Inc. | Health Care | **$466.23** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.98%</span> | 1.5M |
-| 5 | [**OKTA**](https://www.moneydj.com/us/basic/basic0001/OKTA) | Okta, Inc. | Information Technology | **$206.28** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.59%</span> | 6.7M |
-| 6 | [**ACN**](https://www.moneydj.com/us/basic/basic0001/ACN) | Accenture plc | Information Technology | **$227.66** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.49%</span> | 5.4M |
-| 7 | [**AXON**](https://www.moneydj.com/us/basic/basic0001/AXON) | Axon Enterprise, Inc. | Industrials | **$351.44** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.10%</span> | 1.3M |
-| 8 | [**CNC**](https://www.moneydj.com/us/basic/basic0001/CNC) | Centene Corporation | Health Care | **$63.83** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.09%</span> | 7.7M |
-| 9 | [**VTRS**](https://www.moneydj.com/us/basic/basic0001/VTRS) | Viatris Inc. | Health Care | **$19.43** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.00%</span> | 10.6M |
-| 10 | [**BRO**](https://www.moneydj.com/us/basic/basic0001/BRO) | Brown & Brown, Inc. | Financials | **$73.75** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.86%</span> | 3.0M |
-| 11 | [**WYNN**](https://www.moneydj.com/us/basic/basic0001/WYNN) | Wynn Resorts, Limited | Consumer Discretionary | **$83.83** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.83%</span> | 2.3M |
-| 12 | [**SW**](https://www.moneydj.com/us/basic/basic0001/SW) | Smurfit WestRock plc | Materials | **$41.59** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.82%</span> | 4.7M |
-| 13 | [**CSGP**](https://www.moneydj.com/us/basic/basic0001/CSGP) | CoStar Group, Inc. | Real Estate | **$32.11** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.69%</span> | 5.9M |
-| 14 | [**IBKR**](https://www.moneydj.com/us/basic/basic0001/IBKR) | Interactive Brokers Group, Inc. | Financials | **$76.00** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.68%</span> | 6.1M |
-| 15 | [**ELV**](https://www.moneydj.com/us/basic/basic0001/ELV) | Elevance Health, Inc. | Health Care | **$376.65** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.51%</span> | 1.6M |
-| 16 | [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | The Cooper Companies, Inc. | Health Care | **$58.70** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.49%</span> | 4.2M |
-| 17 | [**IP**](https://www.moneydj.com/us/basic/basic0001/IP) | International Paper Company | Materials | **$32.24** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.47%</span> | 9.1M |
-| 18 | [**SYK**](https://www.moneydj.com/us/basic/basic0001/SYK) | Stryker Corporation | Health Care | **$315.59** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.43%</span> | 2.9M |
-| 19 | [**WSM**](https://www.moneydj.com/us/basic/basic0001/WSM) | Williams-Sonoma, Inc. | Consumer Discretionary | **$199.72** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.37%</span> | 2.1M |
-| 20 | [**LII**](https://www.moneydj.com/us/basic/basic0001/LII) | Lennox International, Inc. | Industrials | **$337.46** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.33%</span> | 1.3M |
-| 21 | [**FIS**](https://www.moneydj.com/us/basic/basic0001/FIS) | Fidelity National Information S | Financials | **$26.71** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.22%</span> | 8.0M |
-| 22 | [**DLTR**](https://www.moneydj.com/us/basic/basic0001/DLTR) | Dollar Tree, Inc. | Consumer Staples | **$142.59** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.20%</span> | 2.6M |
-| 23 | [**ACGL**](https://www.moneydj.com/us/basic/basic0001/ACGL) | Arch Capital Group Ltd. | Financials | **$105.62** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.20%</span> | 2.0M |
-| 24 | [**BAX**](https://www.moneydj.com/us/basic/basic0001/BAX) | Baxter International Inc. | Health Care | **$25.82** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.11%</span> | 7.5M |
-| 25 | [**ZBH**](https://www.moneydj.com/us/basic/basic0001/ZBH) | Zimmer Biomet Holdings, Inc. | Health Care | **$105.37** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.06%</span> | 2.3M |
-| 26 | [**DVA**](https://www.moneydj.com/us/basic/basic0001/DVA) | DaVita Inc. | Health Care | **$160.32** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.02%</span> | 866.9K |
-| 27 | [**AJG**](https://www.moneydj.com/us/basic/basic0001/AJG) | Arthur J. Gallagher & Co. | Financials | **$281.61** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.97%</span> | 1.8M |
-| 28 | [**MCK**](https://www.moneydj.com/us/basic/basic0001/MCK) | McKesson Corporation | Health Care | **$1,044.68** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.88%</span> | 866.5K |
+| 1 | [**HRL**](https://www.moneydj.com/us/basic/basic0001/HRL) | Hormel Foods Corporation | Consumer Staples | **$18.86** | <span style="color:#e74c3c;white-space:nowrap">▼ 14.57%</span> | 12.1M |
+| 2 | [**DXCM**](https://www.moneydj.com/us/basic/basic0001/DXCM) | DexCom, Inc. | Health Care | **$73.03** | <span style="color:#e74c3c;white-space:nowrap">▼ 14.17%</span> | 8.1M |
+| 3 | [**CRM**](https://www.moneydj.com/us/basic/basic0001/CRM) | Salesforce, Inc. | Information Technology | **$176.63** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.18%</span> | 14.3M |
+| 4 | [**COIN**](https://www.moneydj.com/us/basic/basic0001/COIN) | Coinbase Global, Inc. | Financials | **$99.46** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.99%</span> | 13.3M |
+| 5 | [**APP**](https://www.moneydj.com/us/basic/basic0001/APP) | Applovin Corporation | Communication Services | **$394.67** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.56%</span> | 1.9M |
+| 6 | [**MRNA**](https://www.moneydj.com/us/basic/basic0001/MRNA) | Moderna, Inc. | Health Care | **$236.40** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.44%</span> | 4.1M |
+| 7 | [**JKHY**](https://www.moneydj.com/us/basic/basic0001/JKHY) | Jack Henry & Associates, Inc. | Financials | **$169.88** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.00%</span> | 403.3K |
+| 8 | [**CPRT**](https://www.moneydj.com/us/basic/basic0001/CPRT) | Copart, Inc. | Industrials | **$28.17** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.02%</span> | 5.3M |
+| 9 | [**TTWO**](https://www.moneydj.com/us/basic/basic0001/TTWO) | Take-Two Interactive Software,  | Communication Services | **$229.39** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.54%</span> | 1.9M |
+| 10 | [**FISV**](https://www.moneydj.com/us/basic/basic0001/FISV) | Fiserv, Inc. | Financials | **$54.49** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.74%</span> | 3.2M |
+| 11 | [**GDDY**](https://www.moneydj.com/us/basic/basic0001/GDDY) | GoDaddy Inc. | Information Technology | **$99.28** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.89%</span> | 503.0K |
+| 12 | [**FICO**](https://www.moneydj.com/us/basic/basic0001/FICO) | Fair Isaac Corporation | Information Technology | **$658.17** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.85%</span> | 219.3K |
+| 13 | [**INTU**](https://www.moneydj.com/us/basic/basic0001/INTU) | Intuit Inc. | Information Technology | **$266.10** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.77%</span> | 1.4M |
+| 14 | [**LVS**](https://www.moneydj.com/us/basic/basic0001/LVS) | Las Vegas Sands Corp. | Consumer Discretionary | **$35.04** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.68%</span> | 2.5M |
+| 15 | [**ABT**](https://www.moneydj.com/us/basic/basic0001/ABT) | Abbott Laboratories | Health Care | **$102.19** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.66%</span> | 3.9M |
+| 16 | [**APA**](https://www.moneydj.com/us/basic/basic0001/APA) | APA Corporation | Energy | **$46.31** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.56%</span> | 1.6M |
+| 17 | [**EG**](https://www.moneydj.com/us/basic/basic0001/EG) | Everest Group, Ltd. | Financials | **$412.10** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.56%</span> | 169.0K |
+| 18 | [**ADSK**](https://www.moneydj.com/us/basic/basic0001/ADSK) | Autodesk, Inc. | Information Technology | **$237.62** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.75%</span> | 632.1K |
+| 19 | [**WDAY**](https://www.moneydj.com/us/basic/basic0001/WDAY) | Workday, Inc. | Information Technology | **$169.69** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.67%</span> | 1.0M |
+| 20 | [**PODD**](https://www.moneydj.com/us/basic/basic0001/PODD) | Insulet Corporation | Health Care | **$129.96** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.58%</span> | 666.1K |
+| 21 | [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | The Cooper Companies, Inc. | Health Care | **$57.48** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.46%</span> | 1.5M |
+| 22 | [**ERIE**](https://www.moneydj.com/us/basic/basic0001/ERIE) | Erie Indemnity Company | Financials | **$268.38** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.42%</span> | 50.6K |
+| 23 | [**ALGN**](https://www.moneydj.com/us/basic/basic0001/ALGN) | Align Technology, Inc. | Health Care | **$153.31** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.34%</span> | 122.9K |
+| 24 | [**BR**](https://www.moneydj.com/us/basic/basic0001/BR) | Broadridge Financial Solutions, | Industrials | **$176.09** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.32%</span> | 231.7K |
+| 25 | [**VRSK**](https://www.moneydj.com/us/basic/basic0001/VRSK) | Verisk Analytics, Inc. | Industrials | **$198.38** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.30%</span> | 372.2K |
 
-### CAH 下跌時的同步股分析
+### HRL 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.16) | 34.3 | $61.3B | <span style="color:#e74c3c;white-space:nowrap">-2.07%</span> | <span style="color:#27ae60;white-space:nowrap">+4.02%</span> | <span style="color:#27ae60;white-space:nowrap">+10.08%</span> | <span style="color:#27ae60;white-space:nowrap">+29.67%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.65) | 30.3 | $10.4B | <span style="color:#e74c3c;white-space:nowrap">-20.00%</span> | <span style="color:#e74c3c;white-space:nowrap">-11.19%</span> | <span style="color:#e74c3c;white-space:nowrap">-12.59%</span> | <span style="color:#e74c3c;white-space:nowrap">-20.82%</span> |
 
-**最新新聞**
-
-- 📰 CAH: Q1 strength lifts guidance as investment and portfolio execution support durable growth
-
-> 以過去 6 個月中 **CAH** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Health Care）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **HRL** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Staples）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**COR**](https://www.moneydj.com/us/basic/basic0001/COR) | Cencora | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.01%</span> | 0.656 |
-| [**MCK**](https://www.moneydj.com/us/basic/basic0001/MCK) | McKesson | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.99%</span> | 0.666 |
-| [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | Cooper Companies (The) | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.96%</span> | 0.358 |
-| [**BSX**](https://www.moneydj.com/us/basic/basic0001/BSX) | Boston Scientific | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.85%</span> | 0.300 |
-| [**HCA**](https://www.moneydj.com/us/basic/basic0001/HCA) | HCA Healthcare | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.71%</span> | 0.384 |
-| [**SOLV**](https://www.moneydj.com/us/basic/basic0001/SOLV) | Solventum | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.71%</span> | 0.369 |
-| [**SYK**](https://www.moneydj.com/us/basic/basic0001/SYK) | Stryker Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.70%</span> | 0.407 |
-| [**HSIC**](https://www.moneydj.com/us/basic/basic0001/HSIC) | Henry Schein | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.58%</span> | 0.406 |
+| [**BF-B**](https://www.moneydj.com/us/basic/basic0001/BF-B) | Brown–Forman | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-1.20%</span> | 0.599 |
+| [**GIS**](https://www.moneydj.com/us/basic/basic0001/GIS) | General Mills | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.98%</span> | 0.604 |
+| [**MKC**](https://www.moneydj.com/us/basic/basic0001/MKC) | McCormick & Company | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.97%</span> | 0.512 |
+| [**DG**](https://www.moneydj.com/us/basic/basic0001/DG) | Dollar General | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.71%</span> | 0.470 |
+| [**PEP**](https://www.moneydj.com/us/basic/basic0001/PEP) | PepsiCo | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.60%</span> | 0.522 |
+| [**KDP**](https://www.moneydj.com/us/basic/basic0001/KDP) | Keurig Dr Pepper | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.58%</span> | 0.351 |
+| [**TGT**](https://www.moneydj.com/us/basic/basic0001/TGT) | Target Corporation | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.57%</span> | 0.347 |
+| [**DLTR**](https://www.moneydj.com/us/basic/basic0001/DLTR) | Dollar Tree | Consumer Staples | <span style="color:#e74c3c;white-space:nowrap">-0.55%</span> | 0.409 |
 
-### CPRT 下跌時的同步股分析
+### DXCM 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.42) | 19.5 | $28.0B | <span style="color:#e74c3c;white-space:nowrap">-4.52%</span> | <span style="color:#27ae60;white-space:nowrap">+0.52%</span> | <span style="color:#e74c3c;white-space:nowrap">-6.63%</span> | <span style="color:#e74c3c;white-space:nowrap">-22.77%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.60) | 28.7 | $27.3B | <span style="color:#e74c3c;white-space:nowrap">-13.17%</span> | <span style="color:#e74c3c;white-space:nowrap">-13.40%</span> | <span style="color:#e74c3c;white-space:nowrap">-17.53%</span> | <span style="color:#27ae60;white-space:nowrap">+9.89%</span> |
 
-> 以過去 6 個月中 **CPRT** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Industrials）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **DXCM** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Health Care）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**AXON**](https://www.moneydj.com/us/basic/basic0001/AXON) | Axon Enterprise | Industrials | <span style="color:#e74c3c;white-space:nowrap">-1.49%</span> | 0.279 |
-| [**EFX**](https://www.moneydj.com/us/basic/basic0001/EFX) | Equifax | Industrials | <span style="color:#e74c3c;white-space:nowrap">-1.29%</span> | 0.577 |
-| [**LDOS**](https://www.moneydj.com/us/basic/basic0001/LDOS) | Leidos | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.90%</span> | 0.423 |
-| [**BR**](https://www.moneydj.com/us/basic/basic0001/BR) | Broadridge Financial Solutions | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.86%</span> | 0.594 |
-| [**HONA**](https://www.moneydj.com/us/basic/basic0001/HONA) | Honeywell Aerospace | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.74%</span> | 0.190 |
-| [**FDXF**](https://www.moneydj.com/us/basic/basic0001/FDXF) | FedEx Freight | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.68%</span> | 0.155 |
-| [**BA**](https://www.moneydj.com/us/basic/basic0001/BA) | Boeing | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.64%</span> | 0.168 |
-| [**JBHT**](https://www.moneydj.com/us/basic/basic0001/JBHT) | J.B. Hunt | Industrials | <span style="color:#e74c3c;white-space:nowrap">-0.62%</span> | 0.138 |
+| [**PODD**](https://www.moneydj.com/us/basic/basic0001/PODD) | Insulet Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.96%</span> | 0.532 |
+| [**ISRG**](https://www.moneydj.com/us/basic/basic0001/ISRG) | Intuitive Surgical | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.31%</span> | 0.460 |
+| [**GEHC**](https://www.moneydj.com/us/basic/basic0001/GEHC) | GE HealthCare | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.01%</span> | 0.380 |
+| [**BSX**](https://www.moneydj.com/us/basic/basic0001/BSX) | Boston Scientific | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.99%</span> | 0.479 |
+| [**SYK**](https://www.moneydj.com/us/basic/basic0001/SYK) | Stryker Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.92%</span> | 0.358 |
+| [**ALGN**](https://www.moneydj.com/us/basic/basic0001/ALGN) | Align Technology | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.84%</span> | 0.282 |
+| [**IDXX**](https://www.moneydj.com/us/basic/basic0001/IDXX) | Idexx Laboratories | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.82%</span> | 0.382 |
+| [**RMD**](https://www.moneydj.com/us/basic/basic0001/RMD) | ResMed | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.75%</span> | 0.336 |
 
-### UHS 下跌時的同步股分析
+### CRM 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.52) | 7.4 | $10.2B | <span style="color:#e74c3c;white-space:nowrap">-4.67%</span> | <span style="color:#e74c3c;white-space:nowrap">-1.60%</span> | <span style="color:#27ae60;white-space:nowrap">+3.78%</span> | <span style="color:#e74c3c;white-space:nowrap">-18.94%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.65) | 15.6 | $144.2B | <span style="color:#e74c3c;white-space:nowrap">-7.96%</span> | <span style="color:#e74c3c;white-space:nowrap">-21.22%</span> | <span style="color:#e74c3c;white-space:nowrap">-33.47%</span> | <span style="color:#e74c3c;white-space:nowrap">-33.88%</span> |
 
-> 以過去 6 個月中 **UHS** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Health Care）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **CRM** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**HCA**](https://www.moneydj.com/us/basic/basic0001/HCA) | HCA Healthcare | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.54%</span> | 0.801 |
-| [**DVA**](https://www.moneydj.com/us/basic/basic0001/DVA) | DaVita | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.01%</span> | 0.328 |
-| [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | Cooper Companies (The) | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.93%</span> | 0.439 |
-| [**ISRG**](https://www.moneydj.com/us/basic/basic0001/ISRG) | Intuitive Surgical | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.79%</span> | 0.433 |
-| [**SYK**](https://www.moneydj.com/us/basic/basic0001/SYK) | Stryker Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.75%</span> | 0.478 |
-| [**MDT**](https://www.moneydj.com/us/basic/basic0001/MDT) | Medtronic | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.69%</span> | 0.544 |
-| [**STE**](https://www.moneydj.com/us/basic/basic0001/STE) | Steris | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.55%</span> | 0.575 |
-| [**ABT**](https://www.moneydj.com/us/basic/basic0001/ABT) | Abbott Laboratories | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.53%</span> | 0.490 |
+| [**IT**](https://www.moneydj.com/us/basic/basic0001/IT) | Gartner | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-2.08%</span> | 0.522 |
+| [**INTU**](https://www.moneydj.com/us/basic/basic0001/INTU) | Intuit | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.74%</span> | 0.571 |
+| [**ADBE**](https://www.moneydj.com/us/basic/basic0001/ADBE) | Adobe Inc. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.74%</span> | 0.704 |
+| [**FICO**](https://www.moneydj.com/us/basic/basic0001/FICO) | Fair Isaac | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.57%</span> | 0.329 |
+| [**ACN**](https://www.moneydj.com/us/basic/basic0001/ACN) | Accenture | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.45%</span> | 0.488 |
+| [**CTSH**](https://www.moneydj.com/us/basic/basic0001/CTSH) | Cognizant | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.40%</span> | 0.559 |
+| [**GDDY**](https://www.moneydj.com/us/basic/basic0001/GDDY) | GoDaddy | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.30%</span> | 0.437 |
+| [**IBM**](https://www.moneydj.com/us/basic/basic0001/IBM) | IBM | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-1.30%</span> | 0.370 |
 
 ---
 
-*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-02 07:48 ET，僅供參考，不構成投資建議。*
+*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-03 11:58 ET，僅供參考，不構成投資建議。*
