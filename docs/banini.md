@@ -1,69 +1,155 @@
 # 巴逆逆 Threads 貼文紀錄
 
-> 更新時間：2026-12-03 12:32 台灣時間
+> 更新時間：2026-12-04 13:55 台灣時間
 > 帳號：[@banini31](https://www.threads.com/@banini31)
-> 本次抓取：15 篇
+> 本次抓取：17 篇
 
 ---
 
-### 今天 11:23（2026/12/03 11:23）
+### 今天 13:29（2026/12/04 13:29）
+
+> 收盤最後一顆賣了
+
+讚 342 ｜ 回覆 46 ｜ [原文](https://www.threads.com/@banini31/post/Dgg9Leok-WJ)
+
+---
+
+### 今天 13:27（2026/12/04 13:27）
+
+> 啊⋯⋯⋯⋯⋯⋯⋯ 
+海德格⋯⋯救我
+
+讚 794 ｜ 回覆 172 ｜ [原文](https://www.threads.com/@banini31/post/Dgg85m9E7nN)
+
+---
+
+### 今天 09:29（2026/12/04 09:29）
+
+> v啦
+
+讚 627 ｜ 回覆 163 ｜ [原文](https://www.threads.com/@banini31/post/DgghwQbEzrk)
+
+---
+
+### 今天 09:04（2026/12/04 09:04）
+
+> good moring gentle
+
+讚 3598 ｜ 回覆 1163 ｜ [原文](https://www.threads.com/@banini31/post/DggeyLHEzww)
+
+---
+
+### 今天 01:17（2026/12/04 01:17）
+
+> 方向錯了就修正⋯_(:_」∠)_
+我知道我是韭菜， 但是我控制不了啊
+
+讚 1566 ｜ 回覆 190 ｜ [原文](https://www.threads.com/@banini31/post/DgfpaLTILPq)
+
+---
+
+### 今天 00:47（2026/12/04 00:47）
+
+> 損了一堆股票後
+這星期給我暴漲成這樣⋯⋯⋯ 
+▓▓▓▓▓▓▓▓▓▓
+
+讚 1924 ｜ 回覆 164 ｜ [原文](https://www.threads.com/@banini31/post/Dgfl9tLE0ep)
+
+---
+
+### 今天 00:01（2026/12/04 00:01）
+
+> 到處都看的到我的名字▓
+
+讚 466 ｜ 回覆 42 ｜ [原文](https://www.threads.com/@banini31/post/Dgfgrohkyrt)
+
+---
+
+### 昨天 16:22（2026/12/03 16:22）
+
+> 紀錄一下
+PANW
+6690
+7765
+00875
+
+讚 1354 ｜ 回覆 283 ｜ [原文](https://www.threads.com/@banini31/post/DgesHnek4HH)
+
+---
+
+### 昨天 14:42（2026/12/03 14:42）
+
+> 我錯了
+星期一賣台積
+星期二清倉991A
+星期三賣出4成持股，還把正二停損
+轉了5成981A到0050的我錯道不能再錯了
+
+明天開始慢慢收復我失去的一切！
+
+讚 2231 ｜ 回覆 288 ｜ [原文](https://www.threads.com/@banini31/post/Dgegr9vgHNS)
+
+---
+
+### 昨天 11:23（2026/12/03 11:23）
 
 > 是不是穩了？
 我看風向又開始要做多了？ 
 我之前損出的300萬是不是該重新入場了
 
-讚 1815 ｜ 回覆 567 ｜ [原文](https://www.threads.com/@banini31/post/DgeJ-LLE4HC)
+讚 4726 ｜ 回覆 1108 ｜ [原文](https://www.threads.com/@banini31/post/DgeJ-LLE4HC)
 
 ---
 
-### 今天 10:58（2026/12/03 10:58）
+### 昨天 10:58（2026/12/03 10:58）
 
 > 中華⋯
 
-讚 1301 ｜ 回覆 299 ｜ [原文](https://www.threads.com/@banini31/post/DgeHIkWE_ZU)
+讚 8033 ｜ 回覆 807 ｜ [原文](https://www.threads.com/@banini31/post/DgeHIkWE_ZU)
 
 ---
 
-### 今天 09:13（2026/12/03 09:13）
+### 昨天 09:13（2026/12/03 09:13）
 
 > 今天我💩俗辣_(:_」∠)_
 
-讚 1501 ｜ 回覆 362 ｜ [原文](https://www.threads.com/@banini31/post/Dgd7CPGk9wf)
+讚 1949 ｜ 回覆 396 ｜ [原文](https://www.threads.com/@banini31/post/Dgd7CPGk9wf)
 
 ---
 
-### 昨天 22:28（2026/12/02 22:28）
+### 12/02 22:28（2026/12/02 22:28）
 
 > 土炮梅花牌的錶帶
 原廠的真的醜到有剩⋯⋯⋯⋯
 
-讚 435 ｜ 回覆 45 ｜ [原文](https://www.threads.com/@banini31/post/DgcxRJ0E46z)
+讚 508 ｜ 回覆 51 ｜ [原文](https://www.threads.com/@banini31/post/DgcxRJ0E46z)
 
 ---
 
-### 昨天 12:00（2026/12/02 12:00）
+### 12/02 12:00（2026/12/02 12:00）
 
 > 我不要⋯我明明還年輕啊
 
-讚 1902 ｜ 回覆 255 ｜ [原文](https://www.threads.com/@banini31/post/DgbpX_rgRQc)
+讚 2089 ｜ 回覆 258 ｜ [原文](https://www.threads.com/@banini31/post/DgbpX_rgRQc)
 
 ---
 
-### 昨天 09:04（2026/12/02 09:04）
+### 12/02 09:04（2026/12/02 09:04）
 
 > GoGoGo!!
 
-讚 4680 ｜ 回覆 1584 ｜ [原文](https://www.threads.com/@banini31/post/DgbVOPwE75I)
+讚 4741 ｜ 回覆 1589 ｜ [原文](https://www.threads.com/@banini31/post/DgbVOPwE75I)
 
 ---
 
-### 昨天 02:11（2026/12/02 02:11）
+### 12/02 02:11（2026/12/02 02:11）
 
 > 我錯了⋯
 我不該停損⋯
 我明天買回⋯只差了4%可以的！
 
-讚 1824 ｜ 回覆 166 ｜ [原文](https://www.threads.com/@banini31/post/Dgal7yLgJEK)
+讚 1895 ｜ 回覆 166 ｜ [原文](https://www.threads.com/@banini31/post/Dgal7yLgJEK)
 
 ---
 
@@ -72,70 +158,8 @@
 > 相信MU...
 我的1060MU...
 
-讚 983 ｜ 回覆 73 ｜ [原文](https://www.threads.com/@banini31/post/DgaQm-ggCAB)
+讚 1019 ｜ 回覆 74 ｜ [原文](https://www.threads.com/@banini31/post/DgaQm-ggCAB)
 
 ---
 
-### 12/01 19:40（2026/12/01 19:40）
-
-> 問大家一件事
-
-你們到底怎麼可以忍住不賣0050的
-希望持有10年以上，金額超過500萬的前輩告訴我
-
-讚 13951 ｜ 回覆 937 ｜ [原文](https://www.threads.com/@banini31/post/DgZ5QAwE2QN)
-
----
-
-### 12/01 11:37（2026/12/01 11:37）
-
-> i am so sorry....
-
-讚 6411 ｜ 回覆 1183 ｜ [原文](https://www.threads.com/@banini31/post/DgZB-yFk5ne)
-
----
-
-### 12/01 09:29（2026/12/01 09:29）
-
-> 好猶豫要不要下單啊啊啊
-
-讚 1939 ｜ 回覆 737 ｜ [原文](https://www.threads.com/@banini31/post/DgYzW8Xk1fM)
-
----
-
-### 12/01 01:28（2026/12/01 01:28）
-
-> 當大家都說會崩的時候
-我就開始思考擦鞋童效應了
-
-會不會空軍才是人多的那一方？
-
-讚 997 ｜ 回覆 142 ｜ [原文](https://www.threads.com/@banini31/post/DgX8UW2k6eF)
-
----
-
-### 11/30 22:31（2026/11/30 22:31）
-
-> 一柱擎天！
-
-讚 675 ｜ 回覆 98 ｜ [原文](https://www.threads.com/@banini31/post/DgXoEWfE6Qo)
-
----
-
-### 11/30 17:35（2026/11/30 17:35）
-
-> 這邊是三隻小貓集合地
-
-讚 1456 ｜ 回覆 174 ｜ [原文](https://www.threads.com/@banini31/post/DgXGG4pGUOK)
-
----
-
-### 11/30 12:07（2026/11/30 12:07）
-
-> 我賣的台積vs我買的中華_(:_」∠)_
-
-讚 2821 ｜ 回覆 407 ｜ [原文](https://www.threads.com/@banini31/post/DgWglrkGW5S)
-
----
-
-*自動產生於 2026-12-03 12:32 台灣時間。僅供娛樂參考，不構成投資建議。*
+*自動產生於 2026-12-04 13:55 台灣時間。僅供娛樂參考，不構成投資建議。*
