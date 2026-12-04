@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-04 17:24 台灣時間　｜　資料更新：2026-12-04 17:24 台灣時間
+> 更新時間：2026-12-05 04:08 台灣時間　｜　資料更新：2026-12-05 04:08 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with only 6-8% of normal traffic. Physical blockade continues with Iranian control assertions. US Navy escort operations active but limited transits ongoing. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted under Iranian control. Only 4-8% of pre-crisis traffic flowing. IRGC reports three tanker incidents with sea mines on December 3-4. Iran declares strait closed until its seven conditions are met. US Navy continues mine-clearing and escort operations. Recent tanker explosions reported. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 6 | 4 | 60 | <span style="color:#e74c3c">8.0% ⚠️</span> |
+| 3 | 3 | 60 | <span style="color:#e74c3c">5.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
+| **25** | 15 | 7 | 3 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,37 +34,37 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 8% | 0.15% | 53.3x |
+| 10% | 0.15% | 66.7x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 824,000 | 10,300,000 | <span style="color:#e74c3c">8.0% ⚠️</span> | 持平 |
+| 515,000 | 10,300,000 | <span style="color:#e74c3c">5.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
-**狀態：** TALKS_IN_PROGRESS
+**狀態：** TALKS_PROPOSED
 
-**頭條：** Iran-Oman negotiations continue on strait management; no US-Iran direct talks reported as of August 2026
+**頭條：** Pakistan renews peace talks offer as Trump signals no interest; Iran sets seven conditions for Hormuz reopening
 
-**各方：** Iran, Oman, United States, Qatar, Pakistan
+**各方：** United States, Iran, Pakistan, Qatar, Germany
 
-> Iran negotiating with Oman over temporary safe shipping routes and strait management arrangements. Iran denies direct US negotiations, insisting talks are with Oman as coastal state. Qatar and Pakistan act as mediators. Islamabad Memorandum signed June 17, 2026 led to 60-day peace window that expired August 17 without concrete resolution.
+> Pakistan PM Shehbaz Sharif renewed offer to host talks in Islamabad on Dec 4. Iran's President Pezeshkian expressed openness to US dialogue, but security chief Rezaei simultaneously declared Strait will stay closed until Iran's seven conditions are met. Trump said on Dec 2 administration no longer seeking a deal. Mediation stalled; Germany has invited R4 and European Four to December meeting with no confirmed date.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $1.8B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.4B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Asian LNG importers drawing strategic reserves and seeking West African alternatives. LNG cargo severely disrupted with throughput at ~8% of normal.
+> 25% of global LNG trade transits Hormuz. With throughput at ~5% of normal, LNG cargoes severely disrupted. Asian importers drawing on strategic reserves and seeking alternative supply via West Africa and other regions.
 
 **受影響地區**
 
@@ -74,37 +74,37 @@
 | South Korea | CRITICAL | 80% |
 | China | HIGH | 40% |
 | India | HIGH | 60% |
-| EU | MODERATE | 20% |
+| European Union | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting of VLCCs; premium rates reflecting extended voyage ton-miles |
-| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity utilized; Saudi crude only; at capacity limitations |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; operating but insufficient to offset Hormuz closure |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption for VLCC tankers and LNG carriers avoiding Hormuz risk |
+| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity; operating at full capacity; Saudi-only access |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; operating; UAE crude bypass only |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1550% | +2.1% | 68 天 |
+| +1200% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC spot rates TD3C surged from WS40-60 to WS308-1033 (peak); tanker dayrates exceed $600k/day at peak, now $300-500k/day
-- Global LNG prices elevated 35-45% above pre-crisis baseline; Asian spot LNG premium averaging $8-12/MMBtu
-- Supply chain delays 10-20 days for non-rerouted cargoes; insurance costs now prohibitive for many cargoes making shadow tankers more prevalent
-- US SPR maximum sustainable withdrawal window approximately 68 days at 4.4M bbl/day before structural heel constraint
+- VLCC spot rates soared to 1,208 WS (TD3C), up from normal 40-60 WS; daily TCEs exceeding $1.2M vs normal $20-80k
+- LNG terminal receipts down 95% in affected Asian ports; spot cargoes commanding 300-400% premiums
+- Refined product shortages in Japan and South Korea causing pump price spikes of 15-25% above global benchmarks
+- Global container shipping rerouting delays adding 2-3 weeks to Asia-Europe transits; port congestion in alternate hubs
 
 ## 最新新聞
 
-- [Oil Price Today (December 4): Brent crude dips to $93 despite rising Iran attacks. What are experts saying?](https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-4-brent-crude-dips-to-93-despite-rising-iran-attacks-what-are-experts-saying/articleshow/136437772.cms)　*The Economic Times・2026-12-03*
-- [A US general says 500 troops could deploy to Gaza within 60 days](https://www.wcpo.com/world/israel-at-war/a-us-general-says-500-troops-could-deploy-to-gaza-within-60-days)　*Wcpo・2026-12-03*
-- [WTI crude oil settles at $84.36 as sellers eye the 200-hour moving average](https://investinglive.com/commodities/wti-crude-oil-settles-at-84-36-as-sellers-eye-the-200-hour-moving-average/)　*Forexlive・2026-12-03*
-- [Indian seafarer makes history with first address to UN Security Council, flags rising attacks on ships](https://www.firstpost.com/world/indian-seafarer-makes-history-with-first-address-to-un-security-council-flags-rising-attacks-on-ships-14064435.html)　*Firstpost・2026-12-03*
-- ["Didn't Sign Up To Become Targets": Indian Sailor's Strong Remarks At UN](https://www.ndtv.com/india-news/didnt-sign-up-to-become-targets-indian-sailors-strong-remarks-at-un-12414563)　*Ndtv・2026-12-03*
+- [Iran courts its neighbours as it seeks relief from US blockade and sanctions](https://www.hindustantimes.com/world-news/iran-courts-its-neighbours-as-it-seeks-relief-from-us-blockade-and-sanctions-101796368582760.html)　*Hindustan Times・2026-12-04*
+- [Bitcoin loss boosts gold; weak US jobs data may lift it to $3,950: Analyst](https://www.business-standard.com/markets/news/bitcoin-loss-boosts-gold-weak-us-jobs-data-may-lift-it-to-3-950-analyst-126120400435_1.html)　*Business Standard・2026-12-04*
+- [UAE residents' update: Iran tensions, Hormuz crisis, flights changes and regional developments](https://gulfnews.com/uae/uae-residents-update-iran-tensions-hormuz-crisis-flights-changes-and-regional-developments-1.500771024)　*Gulf News・2026-12-04*
+- [The chancellor wants us all to fix our energy bills. But what’s the best deal for you?](https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you)　*The Guardian・2026-12-04*
+- [A weak pound has winners too: AI’s UK dollar-earning picks up as much as 26%](https://uk.investing.com/news/stock-market-news/a-weak-pound-has-winners-too-ais-uk-dollarearning-picks-up-as-much-as-26-5018059)　*Investing Uk・2026-12-04*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-04 17:24 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-05 04:08 台灣時間，僅供參考，不構成投資建議。*
