@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-05 22:57 台灣時間　｜　資料更新：2026-12-05 22:57 台灣時間
+> 更新時間：2026-12-06 07:39 台灣時間　｜　資料更新：2026-12-06 07:39 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with only 4-8% of normal traffic flowing. Physical passage is possible but heavily constrained by US naval blockade of Iran and Iranian mines/attacks. Status has been continuously restricted since Feb 28 with brief ceasefire periods (June, partially August) followed by renewed restrictions. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~6-8% of normal transits. 7.5 ships/day AIS-visible (hormuz.now baseline), down from 84.8 normal. Crisis ongoing since 28 Feb 2026 US-Israeli strikes on Iran; Iranian blockade/attacks continue despite ceasefire agreement collapse (8 Jul 2026). Mines, vessel attacks, insurance costs keep commercial traffic near zero. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 3 | 3 | 60 | <span style="color:#e74c3c">4.0% ⚠️</span> |
+| 6 | 7 | 60 | <span style="color:#e74c3c">8.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
+| **150** | 45 | 60 | 45 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,31 +40,31 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 412,000 | 10,300,000 | <span style="color:#e74c3c">4.0% ⚠️</span> | 上升 |
+| 824,000 | 10,300,000 | <span style="color:#e74c3c">8.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran maintains two-day Hormuz reopening proposal, Qatar mediates as US blockade continues
+**頭條：** Pakistan renews mediation offer as Trump indicates no deal needed; Iran sets seven non-negotiable demands
 
-**各方：** Iran, United States, Oman, Qatar, Pakistan
+**各方：** United States, Iran, Pakistan, Qatar, Saudi Arabia, Germany
 
-> Iran's Foreign Minister Abbas Araghchi stated on Dec 5 that Tehran's two-day proposal to reopen the Strait of Hormuz remains on the table, with talks mediated through Qatar and Pakistan. However, Iran has set conditions including sanctions relief and regards the US economic blockade as an act of war. No formal negotiations are currently underway; talks have not progressed to formal status as of latest reports.
+> Pakistan and Qatar continue mediation efforts (11-12 Apr talks failed; Jun 12 Islamabad MOU collapsed 8 Jul). As of 4 Dec, Pakistan PM renewed peace talk offer in Tehran; Germany invited R4 and European Four to December meeting (no date set). Trump stated 2 Dec US no longer needs agreement; Iran's top security official (4 Dec) says seven demands non-negotiable. Negotiations remain deadlocked with no direct talks scheduled.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.8B |
+| 21% | $4B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.9B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Japan, South Korea, and China are top importers facing acute supply pressures and 2-5x premiums on spot LNG prices. LNG cargoes rerouting via Cape adds 15+ days and $800k-1.2M per vessel.
+> Approximately 25% of global LNG transits Hormuz. Top importers (Japan, S. Korea, China) face supply and price shocks. LNG daily cost estimated at ~$1.2B from disruption premium and rerouting costs.
 
 **受影響地區**
 
@@ -72,39 +72,39 @@
 |------|---------|-----------|
 | Japan | CRITICAL | 90% |
 | South Korea | CRITICAL | 80% |
+| India | CRITICAL | 60% |
 | China | HIGH | 40% |
-| India | HIGH | 60% |
 | European Union | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active but limited by vessel availability; average 15-25 VLCCs rerouting weekly; shipping costs elevated due to distance inefficiency |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at full 5 mbpd capacity; Saudi-only access; limited incremental volume available |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating; 1.5 mbpd capacity; insufficient to offset Hormuz shortfall |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; partial use by majors; +10-14 extra sailing days vs Hormuz; +51% operating cost increase |
+| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity; Saudi-only; insufficient to replace Hormuz throughput; limited use |
+| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; underutilized; contributes marginally to bypass |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1200% | +2.1% | 68 天 |
+| +150% | +2.5% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC TD3C spot rates at $175,000-$300,000/day vs pre-crisis $40-60 WS; freight premium $8-14/barrel above normal
-- P&I club coverage withdrawn by 6 major insurers; hull war-risk premiums at 7.5-10% of vessel value ($6-10M per VLCC transit)
-- Refinery input shortages in Asia; crude cargoes redirected to alternative routes; product shortages emerging in Japan and Korea
-- Global crude price spike of 15-20%; consumer fuel price increases of 2-3% estimated; heating oil shortage risks in winter months
+- VLCC tanker dayrates averaged $100k+/day (June-Nov 2026), up 150-200% from $40-50k pre-crisis
+- Global supply chain stress index remains 0.5-0.9 std dev above pre-crisis baseline through Q4 2026
+- Food and fertilizer price inflation lagged 60-90 days; ammonia/urea supply curtailed; impact emerging late 2026
+- Major container carriers (Maersk, MSC, CMA CGM, Hapag-Lloyd) suspended/minimized Hormuz transits; air-freight surcharges elevated; IT hardware, automotive parts rerouted via Cape, adding 2-4 weeks transit time
 
 ## 最新新聞
 
-- [Middle East War: Riyadh targeted for third straight night; US fighter jet crashes near Iran](https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926)　*Gulf News・2026-12-05*
-- [Trump strongly defends war with Iran even after midterms drubbing](https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war)　*The Guardian・2026-12-05*
-- [Donald Trump says F-16 fighter jet 'could have been hit' after crash near Strait of Hormuz](https://www.express.co.uk/news/world/2271801/us-fighter-jet-crash-pilot)　*Express・2026-12-05*
-- [U.S. F-16 pilot rescued after fighter jet went down near Strait of Hormuz, sources say](https://www.cnn.com/2026/12/04/us/video/ac360-us-f-16-pilot-rescued-after-fighter-jet-went-down-near-strait-of-hormuz-sources-say)　*Cnn・2026-12-05*
-- [1,500-mph US F-16 fighter goes down near Strait of Hormuz, drone boat rescues pilot](https://interestingengineering.com/military/us-f16-crash-strait-of-hormuz-drone-boat-rescue)　*Interesting Engineering・2026-12-05*
+- [Hormuz disruption has cost Qatar 'billions and billions of dollars,' Energy Minister says](https://www.cnbc.com/video/2026/12/05/hormuz-disruption-has-cost-qatar-billions-and-billions-of-dollars-energy-minister-says.html)　*Cnbc・2026-12-05*
+- [JD Vance meets Qatar, UAE officials to coordinate US message to Iran: Report](https://www.moneycontrol.com/world/jd-vance-meets-qatar-uae-officials-to-coordinate-us-message-to-iran-report-article-14096780.html)　*Moneycontrol・2026-12-05*
+- [4 Countries Where Diesel Prices Are Over $10 Per Gallon](https://www.jalopnik.com/2334420/countries-where-diesel-prices-are-over-10-dollars-per-gallon/)　*Jalopnik・2026-12-05*
+- [Indian Tanker MT DESH VIRAAT Carrying 33 Seafarers Targeted In Projectile Attack Off UAE, All Crew Safe](https://news.abplive.com/news/india/indian-tanker-mt-desh-viraat-carrying-33-seafarers-targeted-in-projectile-attack-off-uae-all-crew-safe-1878943)　*Abp News・2026-12-05*
+- [Trump says pilot rescued after F-16 crashes near Strait of Hormuz: ‘He is in great shape’](https://www.hindustantimes.com/world-news/us-news/trump-says-pilot-rescued-after-f-16-crashes-near-strait-of-hormuz-101796465389563.html)　*Hindustan Times・2026-12-05*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-05 22:57 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-06 07:39 台灣時間，僅供參考，不構成投資建議。*
