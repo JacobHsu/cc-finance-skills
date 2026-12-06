@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-06 07:39 台灣時間　｜　資料更新：2026-12-06 07:39 台灣時間
+> 更新時間：2026-12-06 22:56 台灣時間　｜　資料更新：2026-12-06 22:56 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~6-8% of normal transits. 7.5 ships/day AIS-visible (hormuz.now baseline), down from 84.8 normal. Crisis ongoing since 28 Feb 2026 US-Israeli strikes on Iran; Iranian blockade/attacks continue despite ceasefire agreement collapse (8 Jul 2026). Mines, vessel attacks, insurance costs keep commercial traffic near zero. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait remains effectively closed to commercial shipping with 3-9 transits per day (3-9% of normal). Iran maintains formal closure; US naval presence facilitates limited transits. Iran's security chief stated on 2026-12-04 strait will remain closed until seven conditions are fully met. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 6 | 7 | 60 | <span style="color:#e74c3c">8.0% ⚠️</span> |
+| 3 | 8 | 60 | <span style="color:#e74c3c">5.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **150** | 45 | 60 | 45 | <span style="color:#27ae60">0.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,37 +34,37 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 7.5% | 0.15% | 50x |
+| 5.5% | 0.15% | 36.7x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 824,000 | 10,300,000 | <span style="color:#e74c3c">8.0% ⚠️</span> | 上升 |
+| 412,000 | 10,300,000 | <span style="color:#e74c3c">4.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Pakistan renews mediation offer as Trump indicates no deal needed; Iran sets seven non-negotiable demands
+**頭條：** Iran signals openness to talks if US demonstrates seriousness; demands remain non-negotiable
 
-**各方：** United States, Iran, Pakistan, Qatar, Saudi Arabia, Germany
+**各方：** Iran, United States, Qatar, Pakistan, Oman
 
-> Pakistan and Qatar continue mediation efforts (11-12 Apr talks failed; Jun 12 Islamabad MOU collapsed 8 Jul). As of 4 Dec, Pakistan PM renewed peace talk offer in Tehran; Germany invited R4 and European Four to December meeting (no date set). Trump stated 2 Dec US no longer needs agreement; Iran's top security official (4 Dec) says seven demands non-negotiable. Negotiations remain deadlocked with no direct talks scheduled.
+> Iran's Foreign Minister Araghchi stated on 2026-12-06 that diplomatic channels remain open if the US shows serious intent, with Iran's proposal to reopen the strait still on the table based on the June 2026 Islamabad MoU. However, Iran's security chief declared the same week that Iran's seven core demands are non-negotiable and the strait will remain closed until they are fully met. Trump administration has stated it no longer needs a deal with Iran.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $4B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $1.2B | Japan, South Korea, China |
+| 25% | $0.9B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG transits Hormuz. Top importers (Japan, S. Korea, China) face supply and price shocks. LNG daily cost estimated at ~$1.2B from disruption premium and rerouting costs.
+> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China face critical supply disruptions. Qatar reported closure has cost billions; aviation and energy sectors projecting peak fuel-shock costs in 2027.
 
 **受影響地區**
 
@@ -72,39 +72,39 @@
 |------|---------|-----------|
 | Japan | CRITICAL | 90% |
 | South Korea | CRITICAL | 80% |
-| India | CRITICAL | 60% |
 | China | HIGH | 40% |
+| India | HIGH | 60% |
 | European Union | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting; partial use by majors; +10-14 extra sailing days vs Hormuz; +51% operating cost increase |
-| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity; Saudi-only; insufficient to replace Hormuz throughput; limited use |
-| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; underutilized; contributes marginally to bypass |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; sustained usage as primary alternative; shipping costs elevated significantly |
+| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity; limited to Saudi crude only; insufficient to replace 21 mbpd normal Hormuz flow |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; insufficient to offset Hormuz closure; underutilized given limited UAE production in crisis |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +150% | +2.5% | 68 天 |
+| +1150% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC tanker dayrates averaged $100k+/day (June-Nov 2026), up 150-200% from $40-50k pre-crisis
-- Global supply chain stress index remains 0.5-0.9 std dev above pre-crisis baseline through Q4 2026
-- Food and fertilizer price inflation lagged 60-90 days; ammonia/urea supply curtailed; impact emerging late 2026
-- Major container carriers (Maersk, MSC, CMA CGM, Hapag-Lloyd) suspended/minimized Hormuz transits; air-freight surcharges elevated; IT hardware, automotive parts rerouted via Cape, adding 2-4 weeks transit time
+- VLCC tanker spot rates at WS987-1035 vs pre-crisis WS40-60; TCE earnings $1M+ per day driven primarily by war-risk insurance (10% of hull value = $10M per transit)
+- Freight costs to Asia reached $37/barrel at peak; insurance premiums 40x normal at $4.8-10M per single VLCC voyage
+- 150 commercial ships attacked since February 2026; ongoing Iranian drone and projectile strikes paralyze confidence in transit
+- IMO launching evacuation of 11,000 stranded seafarers; crews abandoning vessels due to safety concerns and detention risks
 
 ## 最新新聞
 
-- [Hormuz disruption has cost Qatar 'billions and billions of dollars,' Energy Minister says](https://www.cnbc.com/video/2026/12/05/hormuz-disruption-has-cost-qatar-billions-and-billions-of-dollars-energy-minister-says.html)　*Cnbc・2026-12-05*
-- [JD Vance meets Qatar, UAE officials to coordinate US message to Iran: Report](https://www.moneycontrol.com/world/jd-vance-meets-qatar-uae-officials-to-coordinate-us-message-to-iran-report-article-14096780.html)　*Moneycontrol・2026-12-05*
-- [4 Countries Where Diesel Prices Are Over $10 Per Gallon](https://www.jalopnik.com/2334420/countries-where-diesel-prices-are-over-10-dollars-per-gallon/)　*Jalopnik・2026-12-05*
-- [Indian Tanker MT DESH VIRAAT Carrying 33 Seafarers Targeted In Projectile Attack Off UAE, All Crew Safe](https://news.abplive.com/news/india/indian-tanker-mt-desh-viraat-carrying-33-seafarers-targeted-in-projectile-attack-off-uae-all-crew-safe-1878943)　*Abp News・2026-12-05*
-- [Trump says pilot rescued after F-16 crashes near Strait of Hormuz: ‘He is in great shape’](https://www.hindustantimes.com/world-news/us-news/trump-says-pilot-rescued-after-f-16-crashes-near-strait-of-hormuz-101796465389563.html)　*Hindustan Times・2026-12-05*
+- [MI6 Chief Warns AI Poses 'Catastrophic Risks,' Calls for Cooperation With China](https://www.benzinga.com/markets/tech/26/12/63901202/mi6-chief-warns-ai-poses-catastrophic-risks-calls-for-cooperation-with-china)　*Benzinga・2026-12-06*
+- [Middle East War: Houthis target Riyadh as US-Iran talks face deadlock](https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797)　*Gulf News・2026-12-06*
+- [CIA director: By end of month, Iran will have no more oil revenue](https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046)　*Nbc News・2026-12-06*
+- [Iran to lose all oil revenue by end of year, says CIA chief John Ratcliffe](https://www.moneycontrol.com/world/iran-to-lose-all-oil-revenue-by-end-of-year-says-cia-chief-john-ratcliffe-article-14096903.html)　*Moneycontrol・2026-12-06*
+- [Iran claims five oil tankers exploded while transiting the Strait of Hormuz](https://www.business-standard.com/world-news/iran-claims-five-oil-tankers-exploded-while-transiting-the-strait-of-hormuz-126120600024_1.html)　*Business Standard・2026-12-06*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-06 07:39 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-06 22:56 台灣時間，僅供參考，不構成投資建議。*
