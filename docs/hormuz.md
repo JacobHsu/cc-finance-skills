@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-11 05:41 台灣時間　｜　資料更新：2026-12-11 05:41 台灣時間
+> 更新時間：2026-12-12 06:41 台灣時間　｜　資料更新：2026-12-12 06:41 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-07-08 | The Strait of Hormuz remains severely restricted to commercial shipping following the collapse of the interim truce on 8 July 2026. Only 2-7 ships transit daily against a pre-war normal of 85/day (~2-9% of normal). Attack zone extends into UAE anchorage waters as of December 2026. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to commercial traffic with only 2-16% of normal transits. Status is severely restricted with ongoing Iranian attacks on vessels, US Navy blockade/escorts, and mines. 287 days into crisis regime. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 2 | 7 | 60 | <span style="color:#e74c3c">2.4% ⚠️</span> |
+| 13 | 30 | 60 | <span style="color:#e74c3c">16.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **25** | 15 | 5 | 5 | <span style="color:#27ae60">0.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 247,200 | 10,300,000 | <span style="color:#e74c3c">2.4% ⚠️</span> | 上升 |
+| 206,000 | 10,300,000 | <span style="color:#e74c3c">2.0% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran signals openness to talks; Germany invites R4 group for December session as peace efforts stall
+**頭條：** Iran proposes 2-day Hormuz opening deal; US response pending as of December 6-7
 
-**各方：** Iran, United States, Saudi Arabia, Pakistan, Qatar, Germany, European countries
+**各方：** Iran, United States, Qatar, Saudi Arabia, Pakistan, UAE
 
-> Iran's Foreign Minister Araghchi stated on 6 December that diplomatic channels remain open if the US demonstrates seriousness, with Iran's Hormuz reopening proposal still on the table based on the June MoU. However, peace talks remain stalled with no confirmed dates despite Germany inviting the R4 group and European states for a December session. Iran's security chief denied active negotiations, while mediators continue efforts to revive discussions.
+> Iranian FM Araghchi stated at Doha Forum (Dec 5-6) that Iran is ready for negotiated settlement and would reopen Hormuz within 2 days if US demands are met. Iran shortens opening period from initial 7 days to 2 days as goodwill gesture. US has not responded as of Dec 7; Qatar and Saudi Arabia acting as mediators while Israel Hayom reports no substantive US-Iran talks underway.
 
 ## 全球貿易影響
 
@@ -64,7 +64,7 @@
 |--------------|-------------|----------------|
 | 25% | $0.9B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Recent attacks on LNG carriers threaten recovery efforts. Supply to Asia critically dependent on strait reopening; LNG premium spreads widening.
+> 25% of global LNG supply transits Hormuz. Top importers Japan, South Korea, and China facing critical LNG shortage and price spikes. LNG carrier Umm Slal struck by projectile on December 8, raising insurance costs and deterring transits.
 
 **受影響地區**
 
@@ -74,37 +74,38 @@
 | South Korea | CRITICAL | 80% |
 | China | HIGH | 40% |
 | India | HIGH | 60% |
-| European Union | MODERATE | 20% |
+| EU | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active diversion route; significant tonnage rerouting; increased transit risk and insurance costs |
-| East-West Pipeline (Saudi-only) | +0 天 | — | 5 Mbpd capacity; limited use due to Saudi-only control; insufficient to replace Hormuz volume |
-| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 Mbpd capacity; operating at reduced throughput; attack zone now extends to UAE anchorages |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting of significant tanker traffic; premium freight rates reflecting extended voyage times |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operating at elevated throughput; Saudi Arabia only |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; heavily used; risk from projectile attacks near Fujairah anchorage |
+| Iraq-Europe Development Road | +0 天 | — | Under development; not yet operational; intended to bypass Hormuz and Suez in future |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +95% | +2.3% | 68 天 |
+| +1200% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC TD3C rates remain elevated at $1.05M/day despite recent correction; war-risk insurance sustains premium levels
-- LNG supply disruption with attacks on tankers spreading to UAE waters; recovery timeline uncertain
-- Container ship delays and seizures; MSC Francesca and Epaminondas stranded 7+ months near Bandar Abbas
-- Global Brent crude supported above $100/bbl; consumer fuel prices elevated; inflation in energy-intensive sectors
+- VLCC tanker spot rates at $70k-$1.3M/day vs $45k normal (multiples above baseline); war risk premiums at 6-10% of hull value ($10M+ per VLCC transit)
+- Oil prices fluctuating $80-91/bbl amid supply disruption and market uncertainty; Brent premium compressed by IEA demand forecasts
+- Global container and general cargo shipping rates elevated 2-3x; 170 commercial vessels redirected; rerouting adds 10-15 days and $500-800k per vessel
+- US SPR can sustain maximum 4.4M bbl/day withdrawal for ~68 days before hitting structural heel; strategic stockpile being leveraged to offset Hormuz shortfall
 
 ## 最新新聞
 
-- [On Cam: US' Secret In Iranian Hands? IRGC Displays Mysterious 'Never-Before-Seen' Underwater Weapon](https://timesofindia.indiatimes.com/videos/international/on-cam-us-secret-in-iranian-hands-irgc-displays-mysterious-never-before-seen-underwater-weapon/videoshow/136616495.cms)　*The Times Of India・2026-12-10*
-- [Antony Blinken Calls Iran War ‘Foolhardy’, Warns Of Escalation And Global Fallout | HTLS 2026](https://www.hindustantimes.com/videos/htls/antony-blinken-calls-iran-war-foolhardy-warns-of-escalation-and-global-fallout-htls-2026-101796890042575.html)　*Hindustan Times・2026-12-10*
-- [The words of war: ‘Friendly fire’ gets an edit](https://www.bostonglobe.com/2026/12/10/opinion/letters-pentagon-word-change-friendly-fire/)　*The Boston Globe・2026-12-10*
-- [National Review: Why Turkey’s “Blue Homeland” is a problem for the US – Pressure on NATO through Libya and three recommendations for Washington](https://en.protothema.gr/2026/12/10/national-review-why-turkeys-blue-homeland-is-a-problem-for-the-us-pressure-on-nato-through-libya-and-three-recommendations-for-washington/)　*Protothema・2026-12-10*
-- [Iran can’t stop the oil without all-out war it doesn’t want](https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612939.cms)　*The Economic Times・2026-12-10*
+- [Oil markets are becoming harder to control as supply resilience challenges geopolitical risk](https://iol.co.za/news/brics/2026-12-11-oil-markets-are-becoming-harder-to-control-as-supply-resilience-challenges-geopolitical-risk/)　*Iol・2026-12-11*
+- [Iran hails downfall of ‘butcher of Gaza’](https://rt-english.com/news/650023-iran-netanyahu-butcher-gaza/)　*Rt・2026-12-11*
+- [Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?](https://investinglive.com/cryptocurrency/ethereum-caught-between-hawkish-fed-and-hopes-of-middle-east-de-escalation-what-s-next/)　*Forexlive・2026-12-11*
+- [Year Ender 2026: Extraordinary Events That Dominated Headlines – From Maduro's Capture And Iran War To Nepal Floods](https://newsable.asianetnews.com/gallery/world/year-ender-2026-from-maduro-capture-to-iran-war-extraordinary-events-that-dominated-headlines-r2yebm0)　*Asianet Newsable・2026-12-11*
+- [Brent crude fall 5% to lowest since August after a US House vote to curb the Iran war, Netanyahu’s exit](https://www.hindustantimes.com/world-news/brent-crude-fall-5-to-lowest-since-august-after-a-us-house-vote-to-curb-the-iran-war-netanyahu-s-exit-101796979261738.html)　*Hindustan Times・2026-12-11*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-11 05:41 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-12 06:41 台灣時間，僅供參考，不構成投資建議。*
