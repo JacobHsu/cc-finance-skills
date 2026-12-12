@@ -1,88 +1,99 @@
 # 美股當日跌幅榜
 
-> 更新時間：2026-12-11 02:24 ET（07:24 UTC）
+> 更新時間：2026-12-12 02:20 ET（07:20 UTC）
 
 ## S&P 500 Top Losers
 
 | # | 代碼 | 公司名稱 | 產業 | 現價 | 跌幅 | 成交量 |
 |---|------|----------|------|------|------|--------|
-| 1 | [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena Corporation | Information Technology | **$233.57** | <span style="color:#e74c3c;white-space:nowrap">▼ 11.61%</span> | 6.4M |
-| 2 | [**URI**](https://www.moneydj.com/us/basic/basic0001/URI) | United Rentals, Inc. | Industrials | **$1,048.82** | <span style="color:#e74c3c;white-space:nowrap">▼ 10.24%</span> | 784.1K |
-| 3 | [**AMAT**](https://www.moneydj.com/us/basic/basic0001/AMAT) | Applied Materials, Inc. | Information Technology | **$296.90** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.92%</span> | 9.3M |
-| 4 | [**PFG**](https://www.moneydj.com/us/basic/basic0001/PFG) | Principal Financial Group Inc | Financials | **$98.11** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.71%</span> | 2.1M |
-| 5 | [**SNDK**](https://www.moneydj.com/us/basic/basic0001/SNDK) | Sandisk Corporation | Information Technology | **$85.43** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.55%</span> | 96.3M |
-| 6 | [**GNRC**](https://www.moneydj.com/us/basic/basic0001/GNRC) | Generac Holdlings Inc. | Industrials | **$203.26** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.37%</span> | 1.0M |
-| 7 | [**VRT**](https://www.moneydj.com/us/basic/basic0001/VRT) | Vertiv Holdings, LLC | Industrials | **$170.46** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.87%</span> | 5.9M |
-| 8 | [**CAT**](https://www.moneydj.com/us/basic/basic0001/CAT) | Caterpillar, Inc. | Industrials | **$530.20** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.77%</span> | 4.9M |
-| 9 | [**SW**](https://www.moneydj.com/us/basic/basic0001/SW) | Smurfit WestRock plc | Materials | **$38.04** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.58%</span> | 5.1M |
-| 10 | [**MET**](https://www.moneydj.com/us/basic/basic0001/MET) | MetLife, Inc. | Financials | **$91.56** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.56%</span> | 5.6M |
-| 11 | [**TER**](https://www.moneydj.com/us/basic/basic0001/TER) | Teradyne, Inc. | Information Technology | **$211.44** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.53%</span> | 3.2M |
-| 12 | [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel Corporation | Information Technology | **$53.28** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.42%</span> | 90.1M |
-| 13 | [**PRU**](https://www.moneydj.com/us/basic/basic0001/PRU) | Prudential Financial, Inc. | Financials | **$109.08** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.28%</span> | 2.6M |
-| 14 | [**LRCX**](https://www.moneydj.com/us/basic/basic0001/LRCX) | Lam Research Corporation | Information Technology | **$177.87** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.22%</span> | 14.7M |
-| 15 | [**HPE**](https://www.moneydj.com/us/basic/basic0001/HPE) | Hewlett Packard Enterprise Comp | Information Technology | **$43.76** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.19%</span> | 14.5M |
+| 1 | [**DELL**](https://www.moneydj.com/us/basic/basic0001/DELL) | Dell Technologies Inc. | Information Technology | **$300.80** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.85%</span> | 14.5M |
+| 2 | [**PFG**](https://www.moneydj.com/us/basic/basic0001/PFG) | Principal Financial Group Inc | Financials | **$89.64** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.63%</span> | 5.5M |
+| 3 | [**APA**](https://www.moneydj.com/us/basic/basic0001/APA) | APA Corporation | Energy | **$39.98** | <span style="color:#e74c3c;white-space:nowrap">▼ 8.26%</span> | 9.7M |
+| 4 | [**HAL**](https://www.moneydj.com/us/basic/basic0001/HAL) | Halliburton Company | Energy | **$27.82** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.97%</span> | 19.1M |
+| 5 | [**CF**](https://www.moneydj.com/us/basic/basic0001/CF) | CF Industries Holdings, Inc. | Materials | **$107.03** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.39%</span> | 4.3M |
+| 6 | [**HBAN**](https://www.moneydj.com/us/basic/basic0001/HBAN) | Huntington Bancshares Incorpora | Financials | **$12.64** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.65%</span> | 117.4M |
+| 7 | [**LYB**](https://www.moneydj.com/us/basic/basic0001/LYB) | LyondellBasell Industries NV | Materials | **$47.41** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.93%</span> | 6.2M |
+| 8 | [**FANG**](https://www.moneydj.com/us/basic/basic0001/FANG) | Diamondback Energy, Inc. | Energy | **$170.04** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.80%</span> | 4.7M |
+| 9 | [**CVX**](https://www.moneydj.com/us/basic/basic0001/CVX) | Chevron Corporation | Energy | **$198.47** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.53%</span> | 10.8M |
+| 10 | [**NOW**](https://www.moneydj.com/us/basic/basic0001/NOW) | ServiceNow, Inc. | Information Technology | **$75.55** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.50%</span> | 39.4M |
+| 11 | [**TRGP**](https://www.moneydj.com/us/basic/basic0001/TRGP) | Targa Resources, Inc. | Energy | **$290.82** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.46%</span> | 2.1M |
+| 12 | [**EOG**](https://www.moneydj.com/us/basic/basic0001/EOG) | EOG Resources, Inc. | Energy | **$140.00** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.36%</span> | 4.9M |
+| 13 | [**OKE**](https://www.moneydj.com/us/basic/basic0001/OKE) | ONEOK, Inc. | Energy | **$87.23** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.34%</span> | 4.6M |
+| 14 | [**SLB**](https://www.moneydj.com/us/basic/basic0001/SLB) | SLB Limited | Energy | **$44.11** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.30%</span> | 14.5M |
+| 15 | [**XOM**](https://www.moneydj.com/us/basic/basic0001/XOM) | ExxonMobil Holdings Corporation | Energy | **$152.54** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.26%</span> | 18.7M |
+| 16 | [**JKHY**](https://www.moneydj.com/us/basic/basic0001/JKHY) | Jack Henry & Associates, Inc. | Financials | **$153.46** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.23%</span> | 1.9M |
+| 17 | [**DDOG**](https://www.moneydj.com/us/basic/basic0001/DDOG) | Datadog, Inc. | Information Technology | **$165.35** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.19%</span> | 18.4M |
+| 18 | [**DOW**](https://www.moneydj.com/us/basic/basic0001/DOW) | Dow Inc. | Materials | **$25.61** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.18%</span> | 11.4M |
+| 19 | [**DVN**](https://www.moneydj.com/us/basic/basic0001/DVN) | Devon Energy Corporation | Energy | **$40.91** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.04%</span> | 20.1M |
+| 20 | [**COP**](https://www.moneydj.com/us/basic/basic0001/COP) | ConocoPhillips | Energy | **$128.37** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.05%</span> | 9.8M |
+| 21 | [**NTAP**](https://www.moneydj.com/us/basic/basic0001/NTAP) | NetApp, Inc. | Information Technology | **$164.13** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.99%</span> | 1.6M |
+| 22 | [**TPL**](https://www.moneydj.com/us/basic/basic0001/TPL) | Texas Pacific Land Corporation | Energy | **$254.99** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.78%</span> | 668.4K |
 
-### CIEN 下跌時的同步股分析
+### DELL 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.51) | 40.2 | $33.1B | <span style="color:#e74c3c;white-space:nowrap">-21.09%</span> | <span style="color:#e74c3c;white-space:nowrap">-11.36%</span> | <span style="color:#e74c3c;white-space:nowrap">-30.67%</span> | <span style="color:#e74c3c;white-space:nowrap">-3.08%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.47) | 12.7 | $188.3B | <span style="color:#e74c3c;white-space:nowrap">-15.78%</span> | <span style="color:#e74c3c;white-space:nowrap">-16.54%</span> | <span style="color:#e74c3c;white-space:nowrap">-41.94%</span> | <span style="color:#27ae60;white-space:nowrap">+134.27%</span> |
 
 **最新新聞**
 
-- 📰 Ciena Corporation Stock 12‑Month Price Target Cut to $472.15, Implies 79% Upside
+- 📰 2 Threats That Are Dragging Dell Stock Down — Barrons.com
 
-> 以過去 6 個月中 **CIEN** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **DELL** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**COHR**](https://www.moneydj.com/us/basic/basic0001/COHR) | Coherent Corp. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.95%</span> | 0.816 |
-| [**LITE**](https://www.moneydj.com/us/basic/basic0001/LITE) | Lumentum | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.85%</span> | 0.859 |
-| [**MRVL**](https://www.moneydj.com/us/basic/basic0001/MRVL) | Marvell Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.21%</span> | 0.784 |
-| [**FLEX**](https://www.moneydj.com/us/basic/basic0001/FLEX) | Flex Ltd. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.99%</span> | 0.780 |
-| [**LRCX**](https://www.moneydj.com/us/basic/basic0001/LRCX) | Lam Research | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.94%</span> | 0.760 |
-| [**GLW**](https://www.moneydj.com/us/basic/basic0001/GLW) | Corning Inc. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.92%</span> | 0.766 |
-| [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.85%</span> | 0.698 |
-| [**AMAT**](https://www.moneydj.com/us/basic/basic0001/AMAT) | Applied Materials | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.81%</span> | 0.750 |
+| [**LITE**](https://www.moneydj.com/us/basic/basic0001/LITE) | Lumentum | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.06%</span> | 0.708 |
+| [**COHR**](https://www.moneydj.com/us/basic/basic0001/COHR) | Coherent Corp. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.92%</span> | 0.644 |
+| [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.87%</span> | 0.697 |
+| [**MRVL**](https://www.moneydj.com/us/basic/basic0001/MRVL) | Marvell Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.67%</span> | 0.685 |
+| [**HPE**](https://www.moneydj.com/us/basic/basic0001/HPE) | Hewlett Packard Enterprise | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.59%</span> | 0.852 |
+| [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.59%</span> | 0.656 |
+| [**FLEX**](https://www.moneydj.com/us/basic/basic0001/FLEX) | Flex Ltd. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.15%</span> | 0.660 |
+| [**GLW**](https://www.moneydj.com/us/basic/basic0001/GLW) | Corning Inc. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.07%</span> | 0.607 |
 
-### URI 下跌時的同步股分析
+### PFG 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.38) | 23.1 | $64.9B | <span style="color:#e74c3c;white-space:nowrap">-6.62%</span> | <span style="color:#e74c3c;white-space:nowrap">-6.78%</span> | <span style="color:#27ae60;white-space:nowrap">+4.88%</span> | <span style="color:#27ae60;white-space:nowrap">+29.39%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.60) | 9.9 | $19.0B | <span style="color:#e74c3c;white-space:nowrap">-19.20%</span> | <span style="color:#e74c3c;white-space:nowrap">-22.72%</span> | <span style="color:#e74c3c;white-space:nowrap">-22.52%</span> | <span style="color:#27ae60;white-space:nowrap">+1.51%</span> |
 
-> 以過去 6 個月中 **URI** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Industrials）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **PFG** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Financials）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**BE**](https://www.moneydj.com/us/basic/basic0001/BE) | Bloom Energy | Industrials | <span style="color:#e74c3c;white-space:nowrap">-3.52%</span> | 0.460 |
-| [**FIX**](https://www.moneydj.com/us/basic/basic0001/FIX) | Comfort Systems USA | Industrials | <span style="color:#e74c3c;white-space:nowrap">-3.03%</span> | 0.573 |
-| [**GNRC**](https://www.moneydj.com/us/basic/basic0001/GNRC) | Generac | Industrials | <span style="color:#e74c3c;white-space:nowrap">-2.63%</span> | 0.530 |
-| [**ETN**](https://www.moneydj.com/us/basic/basic0001/ETN) | Eaton Corporation | Industrials | <span style="color:#e74c3c;white-space:nowrap">-2.27%</span> | 0.601 |
-| [**GEV**](https://www.moneydj.com/us/basic/basic0001/GEV) | GE Vernova | Industrials | <span style="color:#e74c3c;white-space:nowrap">-2.08%</span> | 0.543 |
-| [**EME**](https://www.moneydj.com/us/basic/basic0001/EME) | Emcor | Industrials | <span style="color:#e74c3c;white-space:nowrap">-2.06%</span> | 0.555 |
-| [**CAT**](https://www.moneydj.com/us/basic/basic0001/CAT) | Caterpillar Inc. | Industrials | <span style="color:#e74c3c;white-space:nowrap">-2.02%</span> | 0.630 |
-| [**CMI**](https://www.moneydj.com/us/basic/basic0001/CMI) | Cummins | Industrials | <span style="color:#e74c3c;white-space:nowrap">-1.63%</span> | 0.598 |
+| [**FIS**](https://www.moneydj.com/us/basic/basic0001/FIS) | Fidelity National Information Services | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.20%</span> | 0.140 |
+| [**COIN**](https://www.moneydj.com/us/basic/basic0001/COIN) | Coinbase | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.11%</span> | 0.277 |
+| [**FISV**](https://www.moneydj.com/us/basic/basic0001/FISV) | Fiserv | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.07%</span> | 0.317 |
+| [**IVZ**](https://www.moneydj.com/us/basic/basic0001/IVZ) | Invesco | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.06%</span> | 0.487 |
+| [**AMP**](https://www.moneydj.com/us/basic/basic0001/AMP) | Ameriprise Financial | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.04%</span> | 0.644 |
+| [**CFG**](https://www.moneydj.com/us/basic/basic0001/CFG) | Citizens Financial Group | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.03%</span> | 0.555 |
+| [**HBAN**](https://www.moneydj.com/us/basic/basic0001/HBAN) | Huntington Bancshares | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.01%</span> | 0.554 |
+| [**GL**](https://www.moneydj.com/us/basic/basic0001/GL) | Globe Life | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.00%</span> | 0.510 |
 
-### AMAT 下跌時的同步股分析
+### APA 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.47) | 23.5 | $235.6B | <span style="color:#e74c3c;white-space:nowrap">-11.34%</span> | <span style="color:#e74c3c;white-space:nowrap">-18.61%</span> | <span style="color:#e74c3c;white-space:nowrap">-35.62%</span> | <span style="color:#27ae60;white-space:nowrap">+11.17%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.60) | 6.5 | $13.4B | <span style="color:#e74c3c;white-space:nowrap">-11.51%</span> | <span style="color:#e74c3c;white-space:nowrap">-12.90%</span> | <span style="color:#e74c3c;white-space:nowrap">-9.14%</span> | <span style="color:#27ae60;white-space:nowrap">+62.65%</span> |
 
-> 以過去 6 個月中 **AMAT** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
+**最新新聞**
+
+- 📰 UBS maintains APA at Neutral, lowers price target to $52 from $53
+
+> 以過去 6 個月中 **APA** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Energy）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**COHR**](https://www.moneydj.com/us/basic/basic0001/COHR) | Coherent Corp. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.60%</span> | 0.787 |
-| [**LITE**](https://www.moneydj.com/us/basic/basic0001/LITE) | Lumentum | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.54%</span> | 0.788 |
-| [**LRCX**](https://www.moneydj.com/us/basic/basic0001/LRCX) | Lam Research | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.14%</span> | 0.943 |
-| [**GLW**](https://www.moneydj.com/us/basic/basic0001/GLW) | Corning Inc. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.92%</span> | 0.840 |
-| [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.89%</span> | 0.750 |
-| [**MRVL**](https://www.moneydj.com/us/basic/basic0001/MRVL) | Marvell Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.88%</span> | 0.768 |
-| [**KLAC**](https://www.moneydj.com/us/basic/basic0001/KLAC) | KLA Corporation | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.83%</span> | 0.916 |
-| [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.81%</span> | 0.746 |
+| [**DVN**](https://www.moneydj.com/us/basic/basic0001/DVN) | Devon Energy | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.90%</span> | 0.877 |
+| [**FANG**](https://www.moneydj.com/us/basic/basic0001/FANG) | Diamondback Energy | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.77%</span> | 0.851 |
+| [**OXY**](https://www.moneydj.com/us/basic/basic0001/OXY) | Occidental Petroleum | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.76%</span> | 0.877 |
+| [**HAL**](https://www.moneydj.com/us/basic/basic0001/HAL) | Halliburton | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.58%</span> | 0.654 |
+| [**EOG**](https://www.moneydj.com/us/basic/basic0001/EOG) | EOG Resources | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.51%</span> | 0.870 |
+| [**TPL**](https://www.moneydj.com/us/basic/basic0001/TPL) | Texas Pacific Land Corporation | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.46%</span> | 0.385 |
+| [**COP**](https://www.moneydj.com/us/basic/basic0001/COP) | ConocoPhillips | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.38%</span> | 0.862 |
+| [**TRGP**](https://www.moneydj.com/us/basic/basic0001/TRGP) | Targa Resources | Energy | <span style="color:#e74c3c;white-space:nowrap">-1.27%</span> | 0.629 |
 
 ---
 
-*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-11 02:24 ET，僅供參考，不構成投資建議。*
+*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-12 02:20 ET，僅供參考，不構成投資建議。*
