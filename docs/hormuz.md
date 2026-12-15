@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-14 04:40 台灣時間　｜　資料更新：2026-12-14 04:40 台灣時間
+> 更新時間：2026-12-15 08:00 台灣時間　｜　資料更新：2026-12-15 08:00 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic since February 28, 2026. Current transits at ~15% of pre-crisis normal (13-15 AIS-visible vessels/day vs. 60-85 normal). Severe violence ongoing with attacks on ships continuing through December 2026. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Effectively closed to normal commercial shipping since 28 February 2026. Physical chokepoint disrupted by US naval blockade (since 14 July), Iranian closure decrees, and ongoing military attacks on transiting vessels. Iran controls Strait Authority with permit/toll requirements. Latest transits at 2% of pre-war normal (IMF PortWatch 6 Dec: 2 vessels vs ~85/day baseline). |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 13 | 2 | 60 | <span style="color:#e74c3c">15.0% ⚠️</span> |
+| 2 | 2 | 60 | <span style="color:#e74c3c">3.3% ⚠️</span> |
 
 ## 油價
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 1,545,000 | 10,300,000 | <span style="color:#e74c3c">15.0% ⚠️</span> | 下跌 |
+| 206,000 | 10,300,000 | <span style="color:#e74c3c">2.0% ⚠️</span> | 下跌 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran signals openness to talks if US demonstrates seriousness; US-Iran negotiations remain deadlocked with no breakthrough
+**頭條：** Trump signals potential offensive action against Iran; peace talks remain stalled with no breakthrough or scheduled negotiations
 
-**各方：** United States, Iran, Qatar (mediator), Oman
+**各方：** United States, Iran, Saudi Arabia, Vatican
 
-> Iran's Foreign Minister indicated on December 6 that diplomatic channels remain open if Washington shows seriousness. Iran's seven core demands remain non-negotiable. Despite Qatar attempting to revive negotiations as of December 1, US-Iran talks remain stalled with no agreed reopening date, and neither side willing to make concessions.
+> Diplomatic negotiations on a peace deal appear to have stalled as neither side has shown willingness to make concessions. Trump met with Saudi Defense Minister on 13 December signaling potential escalation. Iran's Foreign Minister stated on 6 December diplomatic channels remain open if US demonstrates seriousness, but Iran maintains core demand: US must halt hostilities, lift blockade, and waive sanctions before Strait reopens.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.6B | Japan, South Korea, China |
+| 25% | $0.9B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China facing critical supply constraints and historically high freight costs for alternative routing around Cape of Good Hope.
+> 25% of global LNG trade transits Hormuz. Top three importers face supply squeeze and spot-market LNG cost spikes averaging 25-35% above contract prices. Shipping unavailability due to insurance costs exceeding commodity value on routes.
 
 **受影響地區**
 
@@ -72,7 +72,7 @@
 |------|---------|-----------|
 | Japan | CRITICAL | 90% |
 | South Korea | CRITICAL | 80% |
-| China | CRITICAL | 40% |
+| China | HIGH | 40% |
 | India | HIGH | 60% |
 | European Union | MODERATE | 20% |
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Heavily used alternative; VLCC rates on West Africa-China and US Gulf-China routes elevated due to rerouting demand displacement. |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operating but insufficient to replace Hormuz volumes. Limited by Saudi domestic policy constraints. |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; minor relief valve. Ships waiting at Fujairah anchorage (fell from 165 to 121 vessels Dec 3-6, now ~87 holding position as of Dec 13). |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting of ~40-50% of diverted tankers; utilization increasing as war-risk premiums worsen |
+| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd nameplate capacity; operating at 60-70% due to security concerns and limited spare capacity; insufficient substitute |
+| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; fully committed; no expansion capability; Fujairah anchorage now under higher attack risk |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1200% | +1.8% | 68 天 |
+| +850% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC spot rates at WS 987.81 ($1.049M/day TCE as of Dec 4) vs. pre-crisis WS 40-60; war-risk premiums 6-10% of hull value ($10M+ per voyage) are primary closure mechanism
-- Brent crude sustained above $110-114/bbl despite global demand weakness; Middle East Gulf loadings disrupted by shuttle tanker operations and vessel attacks
-- LNG supply tightness with premium cargoes diverted via longer routes; Japan, South Korea, and China LNG import contracts hitting force majeure thresholds
-- Global container shipping disrupted with >90% container transit decline; MSC Francesca and Epaminondas detained 7+ months near Bandar Abbas; 5+ foreign vessels seized by IRGC
+- VLCC insurance costs $10M+/transit (vs $250k pre-war); 30× peacetime premiums have economically closed strait despite physical passability
+- Container ship transits down 90%; port omission protocols by global liners; 433+ vessels waiting at anchorages
+- Global LNG spot prices up 25-35%; shipping availability crisis forces some cargoes to reroute via Cape or queue indefinitely
+- US SPR maximum sustainable release window ~68 days at 4.4M bbl/day before structural heel risk; emergency drawdown consuming strategic buffer
 
 ## 最新新聞
 
-- [Two strikes, 21 days apart: Oil tanker carrying 19 Indians hit again in Strait of Hormuz, all safe](https://www.moneycontrol.com/news/india/two-strikes-21-days-apart-oil-tanker-carrying-19-indians-hit-again-in-strait-of-hormuz-all-safe-14102605.html)　*Moneycontrol・2026-12-13*
-- [No yahoos, rats or handbagging − but where is arse covering in Dáil list of banned terms?](https://www.irishtimes.com/politics/2026/12/13/no-yahoos-rats-or-handbagging-but-where-is-arse-covering-in-dail-list-of-banned-terms/)　*The Irish Times・2026-12-13*
-- ['Wrecked US Aircraft Fills Hormuz': Iran Taunts Trump After Shooting Down 59th Us Spy Aircraft](https://timesofindia.indiatimes.com/videos/international/wrecked-us-aircraft-fills-hormuz-iran-taunts-trump-after-shooting-down-59th-us-spy-aircraft/videoshow/136694543.cms)　*The Times Of India・2026-12-13*
-- [Bridging the Gulf: How India overcame decades of diplomatic neglect](https://indianexpress.com/article/books-and-literature/bridging-the-gulf-navdeep-suri-review-c-raja-mohan-11003533/)　*The Indian Express・2026-12-13*
-- [Oil prices slump 6% to lowest since August on easing Iran war concerns](https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html)　*Business Standard・2026-12-13*
+- [US forces ramp up base security with counter-drone technology amid Iran war threats](https://www.the-express.com/news/world-news/221464/us-forces-ramp-base-security)　*Daily Express Us・2026-12-14*
+- [Indian carriers see a 4.6% drop in its share of international traffic](https://www.firstpost.com/business/indian-carriers-see-a-4-6-drop-in-its-share-of-international-traffic-14066621.html)　*Firstpost・2026-12-14*
+- [Two Indian Sailors Missing, Three Injured As Missile Strike Destroys Ship Near Oman](https://news.abplive.com/news/world/strait-of-hormuz-two-indian-sailors-missing-three-injured-as-missile-strike-destroys-ship-near-oman-1880184)　*Abp News・2026-12-14*
+- [Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines](https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929)　*Ndtv・2026-12-14*
+- [Energy shipments via the Strait of Hormuz are declining](https://www.bluewin.ch/en/news/energy-shipments-via-the-strait-of-hormuz-are-declining-li.3711036)　*Bluewin・2026-12-14*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-14 04:40 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-15 08:00 台灣時間，僅供參考，不構成投資建議。*
