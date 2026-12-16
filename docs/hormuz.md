@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-17 00:30 台灣時間　｜　資料更新：2026-12-17 00:30 台灣時間
+> 更新時間：2026-12-17 07:39 台灣時間　｜　資料更新：2026-12-17 07:39 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait of Hormuz effectively closed to normal commercial traffic since 28 February 2026. As of December 9, 2026, AIS-tracked tanker transits have dropped 99% with only 0.4 tankers/day average in early December. Joint Maritime Information Center rates threat level SEVERE. Recent drone/missile attacks on tanker MT Leader (1 Dec) and MT Glasgow (2 Dec), plus mine strikes claimed by Iran on 1-4 December with unconfirmed tanker explosion. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | The Strait of Hormuz is effectively closed to normal commercial traffic since 28 February 2026. Iran's Strait Authority requires permits and fees, and a US naval blockade of Iranian ports has been in force since 14 July. JMIC rates the strait as SEVERE threat level. As of 15 December, Hormuz.now recorded 7 commercial crossings in the preceding 24 hours, 430 ships waiting outside, and 116 stationary inside. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 0 | 11 | 60 | <span style="color:#e74c3c">18.3% ⚠️</span> |
+| 7 | 7 | 60 | <span style="color:#e74c3c">11.7% ⚠️</span> |
 
 ## 油價
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 1,884,900 | 10,300,000 | <span style="color:#e74c3c">18.3% ⚠️</span> | 上升 |
+| 206,000 | 10,300,000 | <span style="color:#e74c3c">2.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran signals diplomatic openness; peace talks remain stalled with no breakthrough
+**頭條：** Iran proposes 48-hour reopening plan if US honors Islamabad MoU; direct US-Iran talks stalled
 
-**各方：** Iran, United States, Pakistan (mediator), Qatar (mediator)
+**各方：** Iran, United States, Pakistan, Qatar, Saudi Arabia, Turkey, Egypt, Oman, UAE
 
-> Iran's Foreign Minister indicated on December 6 that diplomatic channels remain open if the US demonstrates seriousness. Iran's proposal to reopen the strait and cease hostilities remains on the table. However, formal negotiations have failed to reach a breakthrough, with neither side willing to make concessions and the status of backchanel talks through Pakistan and Qatar remaining unclear.
+> Iranian Foreign Minister Araghchi stated on 15 December that Iran is prepared to restore normal Strait operations within 48 hours if the US fulfills its Islamabad Memorandum obligations. Direct US-Iran talks remain stalled despite Iran signaling openness to negotiations. Pakistan, Oman and others continue mediation efforts, but substantive progress is minimal.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $1.2B | Japan, South Korea, China |
+| 25% | $0.9B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China face severe supply constraints and elevated LNG spot prices. Rerouting via Cape of Good Hope adds 10-15 days transit time.
+> Approximately 25% of global LNG transits the Strait; major importers face elevated spot prices and supply uncertainty. Alternative LNG sourcing available but at premium prices; some contract renegotiation ongoing.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Increasing utilization; major rerouting observed for VLCC and LNG carriers avoiding Hormuz risk. |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; Saudi-only crude; limited expansion capacity. |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; operating but limited by pipeline constraints; vulnerable to attack. |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption for VLCC crude and some container traffic; Suezmax West Africa to Europe now significant alternative. |
+| East-West Pipeline (Saudi Petroline) | +0 天 | — | Shut down since late October; partial diversions to Yanbu and Ras Tanura VLCC loading; Saudi exports rerouted via longer sea routes. |
+| UAE Habshan-Fujairah Pipeline | +0 天 | — | Operating at capacity (~1.5 mbpd); ship-to-ship transfers off Fujairah increasingly used; minor relief to chokepoint pressure. |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +850% | +2.1% | 68 天 |
+| +1150% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC TD3C rates remain elevated at $1,048,523/day (WS 987.81) despite 60% decline from October peak, reflecting persistent war-risk premium.
-- Freight indices remain multiples above pre-crisis levels; global shipping index down from 3,737 (March 2026) to 1,850 (July 2026).
-- Brent crude supported above $100/barrel by Hormuz premium; refinery runs limited by crude availability.
-- P&I clubs maintaining withdrawal of cover; insurance costs effectively keep strait closed regardless of physical blockade status.
+- VLCC TD3C spot rates at ~$1.05M/day vs. ~$30-40K prewar; freight premiums now exceed refining margins on many routes.
+- War-risk insurance at 6-10% hull value; a $100M tanker now faces $6-10M insurance per transit vs. ~$250K prewar.
+- Container shipping: Hapag-Lloyd, Maersk implementing war-risk surcharges up to $3,500/container; GFS Pride sank 13 October (total loss for hull insurers).
+- LNG spot prices 15-25% above contract benchmarks; Japan, South Korea experiencing localized heating-fuel supply concerns; fertilizer shipments via Hormuz blocked (affecting global urea trade).
 
 ## 最新新聞
 
-- [Japan, India important partners for realising free, open Indo-Pacific: Sanae Takaichi](https://www.prokerala.com/news/articles/a1849560.html)　*Prokerala・2026-12-16*
-- [Lula Highlights Iran War's Impact On Oil Prices During Trump's G20 Closing Address](https://timesofindia.indiatimes.com/videos/international/lula-highlights-iran-wars-impact-on-oil-prices-during-trumps-g20-closing-address/videoshow/136776614.cms)　*The Times Of India・2026-12-16*
-- [Live: Nifty likely to see gap down | Oil at $83 | Nvidia hits new low | Opening Bell](https://www.moneycontrol.com/news/business/earnings/live-nifty-likely-to-see-gap-down-oil-at-83-nvidia-hits-new-low-opening-bell-14104861.html)　*Moneycontrol・2026-12-16*
-- [Multiple Missile Launches Reported From Iran As US Naval Blockade Sparks Fresh Tensions](https://timesofindia.indiatimes.com/videos/international/multiple-missile-launches-reported-from-iran-as-us-naval-blockade-sparks-fresh-tensions/videoshow/136775985.cms)　*The Times Of India・2026-12-16*
-- [Trump closes G20 summit by defending relationship with Putin](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po)　*The Bbc・2026-12-16*
+- [Elections in the spring… let’s get Christmas out of the way first, yesterday’s polls, the anxiety coffees and the messages behind the scenes to those in a hurry, the apple of Telis Mystakidis’s eye](https://en.protothema.gr/2026/12/16/elections-in-the-spring-lets-get-christmas-out-of-the-way-first-yesterdays-polls-the-anxiety-coffees-and-the-messages-behind-the-scenes-to-those-in-a-hurry-the-apple-of-t/)　*Protothema・2026-12-16*
+- [Trump after G20: US 'Knocked Out' Iran Nuclear Capability, Suggests War with Tehran has Ended, Praises Eisenkot](https://www1.cbn.com/cbnnews/israel/2026/december/trump-after-g20-us-knocked-out-iran-nuclear-capability-suggests-war-with-tehran-has-ended-praises-eisenkot)　*Cbn News ,the Christian Perspective・2026-12-16*
+- [Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change](https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html)　*Cnbc・2026-12-16*
+- [Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home](https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html)　*The New York Times・2026-12-16*
+- [Budget 2027: A look at India's infrastructure output ahead of Finance Minister Sitharaman's Budget speech](https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-infrastructure-output-core-sector-growth-eight-core-industries-data-steel-cement-crude-oil-price-todya/articleshow/136795892.cms)　*The Economic Times・2026-12-16*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-17 00:30 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-17 07:39 台灣時間，僅供參考，不構成投資建議。*
