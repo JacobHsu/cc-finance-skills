@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-15 08:00 台灣時間　｜　資料更新：2026-12-15 08:00 台灣時間
+> 更新時間：2026-12-16 09:46 台灣時間　｜　資料更新：2026-12-16 09:46 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Effectively closed to normal commercial shipping since 28 February 2026. Physical chokepoint disrupted by US naval blockade (since 14 July), Iranian closure decrees, and ongoing military attacks on transiting vessels. Iran controls Strait Authority with permit/toll requirements. Latest transits at 2% of pre-war normal (IMF PortWatch 6 Dec: 2 vessels vs ~85/day baseline). |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait of Hormuz is severely restricted with mine strikes and drone/missile attacks ongoing as of December 13-14, 2026. Only 14-17% of normal traffic flows. US-escorted tankers hit by mines; transit effectively closed to normal commercial traffic since the February 28, 2026 crisis began. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 2 | 2 | 60 | <span style="color:#e74c3c">3.3% ⚠️</span> |
+| 14 | 14 | 60 | <span style="color:#e74c3c">17.0% ⚠️</span> |
 
 ## 油價
 
@@ -40,31 +40,31 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 206,000 | 10,300,000 | <span style="color:#e74c3c">2.0% ⚠️</span> | 下跌 |
+| 1,751,000 | 10,300,000 | <span style="color:#e74c3c">17.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Trump signals potential offensive action against Iran; peace talks remain stalled with no breakthrough or scheduled negotiations
+**頭條：** Iran signals diplomatic channels remain open if US demonstrates seriousness; talks stalled as attacks escalate
 
-**各方：** United States, Iran, Saudi Arabia, Vatican
+**各方：** Iran, United States, Saudi Arabia, Oman, UAE
 
-> Diplomatic negotiations on a peace deal appear to have stalled as neither side has shown willingness to make concessions. Trump met with Saudi Defense Minister on 13 December signaling potential escalation. Iran's Foreign Minister stated on 6 December diplomatic channels remain open if US demonstrates seriousness, but Iran maintains core demand: US must halt hostilities, lift blockade, and waive sanctions before Strait reopens.
+> Diplomatic negotiations on a comprehensive peace deal appear stalled as of mid-December 2026. Iran's Foreign Minister stated on December 6 that channels remain open if the US demonstrates seriousness, noting overlapping demands. A June 2026 Islamabad Memorandum was signed but never fully implemented; disagreements over freedom of navigation and security provisions persist.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.8B |
+| 21% | $0.85B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.9B | Japan, South Korea, China |
+| 25% | $0.45B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top three importers face supply squeeze and spot-market LNG cost spikes averaging 25-35% above contract prices. Shipping unavailability due to insurance costs exceeding commodity value on routes.
+> Approximately 25% of global LNG trade transits Hormuz; top importers Japan, South Korea, and China are severely disrupted with minimal alternative short-term sourcing. LNG supply disruptions compounding crude oil constraints.
 
 **受影響地區**
 
@@ -72,39 +72,39 @@
 |------|---------|-----------|
 | Japan | CRITICAL | 90% |
 | South Korea | CRITICAL | 80% |
-| China | HIGH | 40% |
 | India | HIGH | 60% |
+| China | HIGH | 40% |
 | European Union | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting of ~40-50% of diverted tankers; utilization increasing as war-risk premiums worsen |
-| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd nameplate capacity; operating at 60-70% due to security concerns and limited spare capacity; insufficient substitute |
-| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; fully committed; no expansion capability; Fujairah anchorage now under higher attack risk |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; container freight rates on Asia-Europe routes increased 340%; adds 10-14 days per voyage |
+| East-West Pipeline (Saudi) | +0 天 | — | Limited capacity at 5 mbpd; already operating near maximum; insufficient to replace Hormuz flows |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Limited capacity at 1.5 mbpd; already operating; insufficient to replace Hormuz flows |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +850% | +2.3% | 68 天 |
+| +340% | +2.5% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC insurance costs $10M+/transit (vs $250k pre-war); 30× peacetime premiums have economically closed strait despite physical passability
-- Container ship transits down 90%; port omission protocols by global liners; 433+ vessels waiting at anchorages
-- Global LNG spot prices up 25-35%; shipping availability crisis forces some cargoes to reroute via Cape or queue indefinitely
-- US SPR maximum sustainable release window ~68 days at 4.4M bbl/day before structural heel risk; emergency drawdown consuming strategic buffer
+- 2,000+ vessels trapped in holding queue in Persian Gulf during peak crisis; container ships, tankers, and bulk carriers unable to exit
+- Over 2,000 vessels — tankers, container ships, bulk carriers — were trapped in a massive holding queue inside the Persian Gulf, unable to exit during peak disruption
+- Brent crude peaked at $138.21 in March 2026; currently elevated above $100 due to supply uncertainty and war-risk insurance premiums
+- Global container freight rates up 340% on Asia-Europe routes; shipping costs for Middle East loadings remain at crisis multiples of pre-war levels
 
 ## 最新新聞
 
-- [US forces ramp up base security with counter-drone technology amid Iran war threats](https://www.the-express.com/news/world-news/221464/us-forces-ramp-base-security)　*Daily Express Us・2026-12-14*
-- [Indian carriers see a 4.6% drop in its share of international traffic](https://www.firstpost.com/business/indian-carriers-see-a-4-6-drop-in-its-share-of-international-traffic-14066621.html)　*Firstpost・2026-12-14*
-- [Two Indian Sailors Missing, Three Injured As Missile Strike Destroys Ship Near Oman](https://news.abplive.com/news/world/strait-of-hormuz-two-indian-sailors-missing-three-injured-as-missile-strike-destroys-ship-near-oman-1880184)　*Abp News・2026-12-14*
-- [Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines](https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929)　*Ndtv・2026-12-14*
-- [Energy shipments via the Strait of Hormuz are declining](https://www.bluewin.ch/en/news/energy-shipments-via-the-strait-of-hormuz-are-declining-li.3711036)　*Bluewin・2026-12-14*
+- [C3is Inc. Announces Lucrative Voyage Charter Contracts for its Aframax tanker and one of its MR Product Tankers](https://www.globenewswire.com/news-release/2026/12/15/3421591/0/en/c3is-inc-announces-lucrative-voyage-charter-contracts-for-its-aframax-tanker-and-one-of-its-mr-product-tankers.html)　*Globe Newswire・2026-12-15*
+- [Labor Department: Producer prices fall 0.1% in November as energy drops 6.8%](https://apnews.com/article/producer-prices-inflation-economy-10e4144b7cafa0c7118e7bed8a536383)　*Apnews・2026-12-15*
+- [Energy key to India's plans to buy $500-billion US goods in five years, says Piyush Goyal](https://economictimes.indiatimes.com/news/economy/foreign-trade/energy-key-to-indias-plans-to-buy-500-billion-us-goods-in-five-years-says-piyush-goyal/articleshow/136769293.cms)　*The Economic Times・2026-12-15*
+- [TSX futures edge up as gold firms ahead of U.S. producer price gauge](https://au.investing.com/news/stock-market-news/tsx-futures-edge-up-as-gold-firms-ahead-of-us-producer-price-gauge-4835273)　*Investing Australia・2026-12-15*
+- [ExxonMobil warns senators an excessive tax on its profits would raise fuel costs](https://qz.com/exxonmobil-warns-senators-excessive-profits-tax-fuel-costs-121526)　*Quartz・2026-12-15*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-15 08:00 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-16 09:46 台灣時間，僅供參考，不構成投資建議。*
