@@ -1,88 +1,81 @@
 # 美股當日跌幅榜
 
-> 更新時間：2026-12-16 17:27 ET（22:27 UTC）
+> 更新時間：2026-12-17 14:29 ET（19:29 UTC）
 
 ## S&P 500 Top Losers
 
 | # | 代碼 | 公司名稱 | 產業 | 現價 | 跌幅 | 成交量 |
 |---|------|----------|------|------|------|--------|
-| 1 | [**LVS**](https://www.moneydj.com/us/basic/basic0001/LVS) | Las Vegas Sands Corp. | Consumer Discretionary | **$34.24** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.09%</span> | 10.9M |
-| 2 | [**CMG**](https://www.moneydj.com/us/basic/basic0001/CMG) | Chipotle Mexican Grill, Inc. | Consumer Discretionary | **$35.46** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.42%</span> | 17.8M |
-| 3 | [**COIN**](https://www.moneydj.com/us/basic/basic0001/COIN) | Coinbase Global, Inc. | Financials | **$86.57** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.13%</span> | 10.4M |
-| 4 | [**PFE**](https://www.moneydj.com/us/basic/basic0001/PFE) | Pfizer, Inc. | Health Care | **$25.50** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.10%</span> | 61.6M |
-| 5 | [**HSY**](https://www.moneydj.com/us/basic/basic0001/HSY) | The Hershey Company | Consumer Staples | **$167.28** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.54%</span> | 1.8M |
-| 6 | [**LYB**](https://www.moneydj.com/us/basic/basic0001/LYB) | LyondellBasell Industries NV | Materials | **$44.88** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.32%</span> | 13.6M |
-| 7 | [**UAL**](https://www.moneydj.com/us/basic/basic0001/UAL) | United Airlines Holdings, Inc. | Industrials | **$104.75** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.04%</span> | 3.0M |
-| 8 | [**ACN**](https://www.moneydj.com/us/basic/basic0001/ACN) | Accenture plc | Information Technology | **$220.90** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.02%</span> | 12.5M |
-| 9 | [**TTWO**](https://www.moneydj.com/us/basic/basic0001/TTWO) | Take-Two Interactive Software,  | Communication Services | **$201.58** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.94%</span> | 4.0M |
-| 10 | [**HRL**](https://www.moneydj.com/us/basic/basic0001/HRL) | Hormel Foods Corporation | Consumer Staples | **$18.20** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.93%</span> | 11.1M |
-| 11 | [**OMC**](https://www.moneydj.com/us/basic/basic0001/OMC) | Omnicom Group Inc. | Communication Services | **$85.09** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.92%</span> | 4.9M |
-| 12 | [**WYNN**](https://www.moneydj.com/us/basic/basic0001/WYNN) | Wynn Resorts, Limited | Consumer Discretionary | **$79.41** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.90%</span> | 1.8M |
-| 13 | [**CBOE**](https://www.moneydj.com/us/basic/basic0001/CBOE) | Cboe Global Markets, Inc. | Financials | **$363.55** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.73%</span> | 1.2M |
-| 14 | [**GE**](https://www.moneydj.com/us/basic/basic0001/GE) | GE Aerospace | Industrials | **$320.20** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.72%</span> | 7.3M |
-| 15 | [**CRM**](https://www.moneydj.com/us/basic/basic0001/CRM) | Salesforce, Inc. | Information Technology | **$156.77** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.69%</span> | 15.0M |
+| 1 | [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar Corporation | Consumer Discretionary | **$66.38** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.08%</span> | 11.3M |
+| 2 | [**CMG**](https://www.moneydj.com/us/basic/basic0001/CMG) | Chipotle Mexican Grill, Inc. | Consumer Discretionary | **$34.34** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.17%</span> | 12.8M |
+| 3 | [**WST**](https://www.moneydj.com/us/basic/basic0001/WST) | West Pharmaceutical Services, I | Health Care | **$370.61** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.87%</span> | 406.9K |
+| 4 | [**RKT**](https://www.moneydj.com/us/basic/basic0001/RKT) | Rocket Companies, Inc. | Financials | **$15.09** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.80%</span> | 16.4M |
+| 5 | [**IT**](https://www.moneydj.com/us/basic/basic0001/IT) | Gartner, Inc. | Information Technology | **$168.13** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.58%</span> | 564.2K |
+| 6 | [**GDDY**](https://www.moneydj.com/us/basic/basic0001/GDDY) | GoDaddy Inc. | Information Technology | **$98.92** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.64%</span> | 1.1M |
+| 7 | [**FICO**](https://www.moneydj.com/us/basic/basic0001/FICO) | Fair Isaac Corporation | Information Technology | **$640.87** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.60%</span> | 273.7K |
+| 8 | [**STLD**](https://www.moneydj.com/us/basic/basic0001/STLD) | Steel Dynamics, Inc. | Materials | **$203.92** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.52%</span> | 1.4M |
 
-### LVS 下跌時的同步股分析
+### LEN 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.56) | 14.1 | $21.5B | <span style="color:#e74c3c;white-space:nowrap">-8.20%</span> | <span style="color:#e74c3c;white-space:nowrap">-15.21%</span> | <span style="color:#e74c3c;white-space:nowrap">-17.23%</span> | <span style="color:#e74c3c;white-space:nowrap">-47.48%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.47) | 19.6 | $15.9B | <span style="color:#e74c3c;white-space:nowrap">-14.04%</span> | <span style="color:#e74c3c;white-space:nowrap">-20.26%</span> | <span style="color:#e74c3c;white-space:nowrap">-14.38%</span> | <span style="color:#e74c3c;white-space:nowrap">-34.96%</span> |
 
-> 以過去 6 個月中 **LVS** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
+**最新新聞**
+
+- 📰 What Lennar (LEN) Said on Its Q4 Earnings Call
+
+> 以過去 6 個月中 **LEN** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**WYNN**](https://www.moneydj.com/us/basic/basic0001/WYNN) | Wynn Resorts | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.46%</span> | 0.701 |
-| [**BKNG**](https://www.moneydj.com/us/basic/basic0001/BKNG) | Booking Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.13%</span> | 0.422 |
-| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.06%</span> | 0.404 |
-| [**MGM**](https://www.moneydj.com/us/basic/basic0001/MGM) | MGM Resorts | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.98%</span> | 0.396 |
-| [**APTV**](https://www.moneydj.com/us/basic/basic0001/APTV) | Aptiv | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.96%</span> | 0.235 |
-| [**NKE**](https://www.moneydj.com/us/basic/basic0001/NKE) | Nike, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.95%</span> | 0.387 |
-| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.93%</span> | 0.327 |
-| [**CMG**](https://www.moneydj.com/us/basic/basic0001/CMG) | Chipotle Mexican Grill | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.86%</span> | 0.384 |
+| [**DHI**](https://www.moneydj.com/us/basic/basic0001/DHI) | D. R. Horton | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.88%</span> | 0.912 |
+| [**PHM**](https://www.moneydj.com/us/basic/basic0001/PHM) | PulteGroup | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.73%</span> | 0.881 |
+| [**NVR**](https://www.moneydj.com/us/basic/basic0001/NVR) | NVR, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.60%</span> | 0.808 |
+| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.50%</span> | 0.518 |
+| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.39%</span> | 0.480 |
+| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.27%</span> | 0.498 |
+| [**LOW**](https://www.moneydj.com/us/basic/basic0001/LOW) | Lowe's | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.18%</span> | 0.755 |
+| [**WSM**](https://www.moneydj.com/us/basic/basic0001/WSM) | Williams-Sonoma, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.17%</span> | 0.516 |
 
 ### CMG 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.22) | 33.2 | $44.9B | <span style="color:#e74c3c;white-space:nowrap">-8.63%</span> | <span style="color:#e74c3c;white-space:nowrap">-1.75%</span> | <span style="color:#27ae60;white-space:nowrap">+3.47%</span> | <span style="color:#e74c3c;white-space:nowrap">-4.81%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.45) | 32.2 | $43.5B | <span style="color:#e74c3c;white-space:nowrap">-14.60%</span> | <span style="color:#e74c3c;white-space:nowrap">-4.01%</span> | <span style="color:#27ae60;white-space:nowrap">+2.22%</span> | <span style="color:#e74c3c;white-space:nowrap">-7.77%</span> |
 
 > 以過去 6 個月中 **CMG** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.26%</span> | 0.393 |
-| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.12%</span> | 0.309 |
-| [**APTV**](https://www.moneydj.com/us/basic/basic0001/APTV) | Aptiv | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.99%</span> | 0.294 |
-| [**NCLH**](https://www.moneydj.com/us/basic/basic0001/NCLH) | Norwegian Cruise Line Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.98%</span> | 0.273 |
-| [**DASH**](https://www.moneydj.com/us/basic/basic0001/DASH) | DoorDash | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.97%</span> | 0.299 |
-| [**MGM**](https://www.moneydj.com/us/basic/basic0001/MGM) | MGM Resorts | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.90%</span> | 0.280 |
-| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.88%</span> | 0.270 |
-| [**BKNG**](https://www.moneydj.com/us/basic/basic0001/BKNG) | Booking Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.75%</span> | 0.280 |
+| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.21%</span> | 0.389 |
+| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.09%</span> | 0.305 |
+| [**NCLH**](https://www.moneydj.com/us/basic/basic0001/NCLH) | Norwegian Cruise Line Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.94%</span> | 0.269 |
+| [**DASH**](https://www.moneydj.com/us/basic/basic0001/DASH) | DoorDash | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.92%</span> | 0.293 |
+| [**APTV**](https://www.moneydj.com/us/basic/basic0001/APTV) | Aptiv | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.90%</span> | 0.279 |
+| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.85%</span> | 0.268 |
+| [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.281 |
+| [**MGM**](https://www.moneydj.com/us/basic/basic0001/MGM) | MGM Resorts | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.249 |
 
-### COIN 下跌時的同步股分析
+### WST 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.51) | — | $22.9B | <span style="color:#e74c3c;white-space:nowrap">-16.25%</span> | <span style="color:#e74c3c;white-space:nowrap">-27.44%</span> | <span style="color:#e74c3c;white-space:nowrap">-49.02%</span> | <span style="color:#e74c3c;white-space:nowrap">-62.46%</span> |
+| <span style="color:#888888;font-weight:bold">Neutral</span> (-0.07) | 41.7 | $25.9B | <span style="color:#27ae60;white-space:nowrap">+3.11%</span> | <span style="color:#e74c3c;white-space:nowrap">-10.58%</span> | <span style="color:#27ae60;white-space:nowrap">+1.44%</span> | <span style="color:#27ae60;white-space:nowrap">+35.10%</span> |
 
-**最新新聞**
-
-- 📰 Collector Crypt: Partners with Coinbase to bring trading cards to its app - 16 Dec 2026
-
-> 以過去 6 個月中 **COIN** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Financials）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **WST** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Health Care）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**IBKR**](https://www.moneydj.com/us/basic/basic0001/IBKR) | Interactive Brokers | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.45%</span> | 0.623 |
-| [**XYZ**](https://www.moneydj.com/us/basic/basic0001/XYZ) | Block, Inc. | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.08%</span> | 0.473 |
-| [**GS**](https://www.moneydj.com/us/basic/basic0001/GS) | Goldman Sachs | Financials | <span style="color:#e74c3c;white-space:nowrap">-1.08%</span> | 0.427 |
-| [**IVZ**](https://www.moneydj.com/us/basic/basic0001/IVZ) | Invesco | Financials | <span style="color:#e74c3c;white-space:nowrap">-0.94%</span> | 0.449 |
-| [**BEN**](https://www.moneydj.com/us/basic/basic0001/BEN) | Franklin Resources | Financials | <span style="color:#e74c3c;white-space:nowrap">-0.76%</span> | 0.406 |
-| [**BX**](https://www.moneydj.com/us/basic/basic0001/BX) | Blackstone Inc. | Financials | <span style="color:#e74c3c;white-space:nowrap">-0.71%</span> | 0.316 |
-| [**KKR**](https://www.moneydj.com/us/basic/basic0001/KKR) | KKR & Co. | Financials | <span style="color:#e74c3c;white-space:nowrap">-0.70%</span> | 0.331 |
-| [**C**](https://www.moneydj.com/us/basic/basic0001/C) | Citigroup | Financials | <span style="color:#e74c3c;white-space:nowrap">-0.67%</span> | 0.302 |
+| [**ILMN**](https://www.moneydj.com/us/basic/basic0001/ILMN) | Illumina, Inc. | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.10%</span> | 0.350 |
+| [**CNC**](https://www.moneydj.com/us/basic/basic0001/CNC) | Centene Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.95%</span> | 0.193 |
+| [**ALGN**](https://www.moneydj.com/us/basic/basic0001/ALGN) | Align Technology | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.229 |
+| [**ISRG**](https://www.moneydj.com/us/basic/basic0001/ISRG) | Intuitive Surgical | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.76%</span> | 0.166 |
+| [**BIIB**](https://www.moneydj.com/us/basic/basic0001/BIIB) | Biogen | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.70%</span> | 0.230 |
+| [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | Cooper Companies (The) | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.68%</span> | 0.161 |
+| [**GEHC**](https://www.moneydj.com/us/basic/basic0001/GEHC) | GE HealthCare | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.64%</span> | 0.280 |
+| [**BAX**](https://www.moneydj.com/us/basic/basic0001/BAX) | Baxter International | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.62%</span> | 0.187 |
 
 ---
 
-*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-16 17:27 ET，僅供參考，不構成投資建議。*
+*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-17 14:29 ET，僅供參考，不構成投資建議。*
