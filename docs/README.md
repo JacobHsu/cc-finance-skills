@@ -1,81 +1,82 @@
 # 美股當日跌幅榜
 
-> 更新時間：2026-12-17 14:29 ET（19:29 UTC）
+> 更新時間：2026-12-18 14:25 ET（19:25 UTC）
 
 ## S&P 500 Top Losers
 
 | # | 代碼 | 公司名稱 | 產業 | 現價 | 跌幅 | 成交量 |
 |---|------|----------|------|------|------|--------|
-| 1 | [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar Corporation | Consumer Discretionary | **$66.38** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.08%</span> | 11.3M |
-| 2 | [**CMG**](https://www.moneydj.com/us/basic/basic0001/CMG) | Chipotle Mexican Grill, Inc. | Consumer Discretionary | **$34.34** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.17%</span> | 12.8M |
-| 3 | [**WST**](https://www.moneydj.com/us/basic/basic0001/WST) | West Pharmaceutical Services, I | Health Care | **$370.61** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.87%</span> | 406.9K |
-| 4 | [**RKT**](https://www.moneydj.com/us/basic/basic0001/RKT) | Rocket Companies, Inc. | Financials | **$15.09** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.80%</span> | 16.4M |
-| 5 | [**IT**](https://www.moneydj.com/us/basic/basic0001/IT) | Gartner, Inc. | Information Technology | **$168.13** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.58%</span> | 564.2K |
-| 6 | [**GDDY**](https://www.moneydj.com/us/basic/basic0001/GDDY) | GoDaddy Inc. | Information Technology | **$98.92** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.64%</span> | 1.1M |
-| 7 | [**FICO**](https://www.moneydj.com/us/basic/basic0001/FICO) | Fair Isaac Corporation | Information Technology | **$640.87** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.60%</span> | 273.7K |
-| 8 | [**STLD**](https://www.moneydj.com/us/basic/basic0001/STLD) | Steel Dynamics, Inc. | Materials | **$203.92** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.52%</span> | 1.4M |
+| 1 | [**SNDK**](https://www.moneydj.com/us/basic/basic0001/SNDK) | Sandisk Corporation | Information Technology | **$89.31** | <span style="color:#e74c3c;white-space:nowrap">▼ 7.49%</span> | 93.3M |
+| 2 | [**MU**](https://www.moneydj.com/us/basic/basic0001/MU) | Micron Technology, Inc. | Information Technology | **$800.37** | <span style="color:#e74c3c;white-space:nowrap">▼ 6.91%</span> | 47.2M |
+| 3 | [**NKE**](https://www.moneydj.com/us/basic/basic0001/NKE) | Nike, Inc. | Consumer Discretionary | **$32.16** | <span style="color:#e74c3c;white-space:nowrap">▼ 5.42%</span> | 39.8M |
+| 4 | [**WDC**](https://www.moneydj.com/us/basic/basic0001/WDC) | Western Digital Corporation | Information Technology | **$362.11** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.72%</span> | 4.1M |
+| 5 | [**TWLO**](https://www.moneydj.com/us/basic/basic0001/TWLO) | Twilio Inc. | Information Technology | **$169.83** | <span style="color:#e74c3c;white-space:nowrap">▼ 4.15%</span> | 1.2M |
+| 6 | [**STX**](https://www.moneydj.com/us/basic/basic0001/STX) | Seagate Technology Holdings PLC | Information Technology | **$606.62** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.83%</span> | 2.8M |
+| 7 | [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar Corporation | Consumer Discretionary | **$63.82** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.43%</span> | 6.3M |
+| 8 | [**PODD**](https://www.moneydj.com/us/basic/basic0001/PODD) | Insulet Corporation | Health Care | **$138.84** | <span style="color:#e74c3c;white-space:nowrap">▼ 3.08%</span> | 602.3K |
+| 9 | [**TER**](https://www.moneydj.com/us/basic/basic0001/TER) | Teradyne, Inc. | Information Technology | **$248.22** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.74%</span> | 1.7M |
 
-### LEN 下跌時的同步股分析
+### SNDK 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.47) | 19.6 | $15.9B | <span style="color:#e74c3c;white-space:nowrap">-14.04%</span> | <span style="color:#e74c3c;white-space:nowrap">-20.26%</span> | <span style="color:#e74c3c;white-space:nowrap">-14.38%</span> | <span style="color:#e74c3c;white-space:nowrap">-34.96%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.31) | 5.8 | $102.1B | <span style="color:#27ae60;white-space:nowrap">+3.59%</span> | <span style="color:#e74c3c;white-space:nowrap">-10.92%</span> | <span style="color:#e74c3c;white-space:nowrap">-55.83%</span> | <span style="color:#27ae60;white-space:nowrap">+193.77%</span> |
+
+> 以過去 6 個月中 **SNDK** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
+
+| 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
+|------|----------|------|----------------|----------|
+| [**MU**](https://www.moneydj.com/us/basic/basic0001/MU) | Micron Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.82%</span> | 0.889 |
+| [**LITE**](https://www.moneydj.com/us/basic/basic0001/LITE) | Lumentum | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.43%</span> | 0.721 |
+| [**LRCX**](https://www.moneydj.com/us/basic/basic0001/LRCX) | Lam Research | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.29%</span> | 0.825 |
+| [**MRVL**](https://www.moneydj.com/us/basic/basic0001/MRVL) | Marvell Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.24%</span> | 0.756 |
+| [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.24%</span> | 0.705 |
+| [**COHR**](https://www.moneydj.com/us/basic/basic0001/COHR) | Coherent Corp. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.23%</span> | 0.668 |
+| [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-2.99%</span> | 0.699 |
+| [**AMAT**](https://www.moneydj.com/us/basic/basic0001/AMAT) | Applied Materials | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-2.91%</span> | 0.785 |
+
+### MU 下跌時的同步股分析
+
+| 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
+|----------|-----------|------|-----|-----|-----|-----|
+| <span style="color:#27ae60;font-weight:bold">Buy</span> (+0.18) | 7.3 | $1.03T | <span style="color:#27ae60;white-space:nowrap">+10.81%</span> | <span style="color:#27ae60;white-space:nowrap">+12.24%</span> | <span style="color:#e74c3c;white-space:nowrap">-18.10%</span> | <span style="color:#27ae60;white-space:nowrap">+173.26%</span> |
 
 **最新新聞**
 
-- 📰 What Lennar (LEN) Said on Its Q4 Earnings Call
+- 📰 Micron Technology, Inc. Stock 12‑Month Price Target Cut to $1,404.04, Implies 63% Upside
 
-> 以過去 6 個月中 **LEN** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **MU** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Information Technology）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**DHI**](https://www.moneydj.com/us/basic/basic0001/DHI) | D. R. Horton | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.88%</span> | 0.912 |
-| [**PHM**](https://www.moneydj.com/us/basic/basic0001/PHM) | PulteGroup | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.73%</span> | 0.881 |
-| [**NVR**](https://www.moneydj.com/us/basic/basic0001/NVR) | NVR, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.60%</span> | 0.808 |
-| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.50%</span> | 0.518 |
-| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.39%</span> | 0.480 |
-| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.27%</span> | 0.498 |
-| [**LOW**](https://www.moneydj.com/us/basic/basic0001/LOW) | Lowe's | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.18%</span> | 0.755 |
-| [**WSM**](https://www.moneydj.com/us/basic/basic0001/WSM) | Williams-Sonoma, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.17%</span> | 0.516 |
+| [**MRVL**](https://www.moneydj.com/us/basic/basic0001/MRVL) | Marvell Technology | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.43%</span> | 0.817 |
+| [**COHR**](https://www.moneydj.com/us/basic/basic0001/COHR) | Coherent Corp. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.40%</span> | 0.747 |
+| [**LITE**](https://www.moneydj.com/us/basic/basic0001/LITE) | Lumentum | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.38%</span> | 0.790 |
+| [**INTC**](https://www.moneydj.com/us/basic/basic0001/INTC) | Intel | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-4.25%</span> | 0.758 |
+| [**LRCX**](https://www.moneydj.com/us/basic/basic0001/LRCX) | Lam Research | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.95%</span> | 0.857 |
+| [**GLW**](https://www.moneydj.com/us/basic/basic0001/GLW) | Corning Inc. | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.77%</span> | 0.774 |
+| [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.68%</span> | 0.747 |
+| [**AMAT**](https://www.moneydj.com/us/basic/basic0001/AMAT) | Applied Materials | Information Technology | <span style="color:#e74c3c;white-space:nowrap">-3.55%</span> | 0.843 |
 
-### CMG 下跌時的同步股分析
+### NKE 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.45) | 32.2 | $43.5B | <span style="color:#e74c3c;white-space:nowrap">-14.60%</span> | <span style="color:#e74c3c;white-space:nowrap">-4.01%</span> | <span style="color:#27ae60;white-space:nowrap">+2.22%</span> | <span style="color:#e74c3c;white-space:nowrap">-7.77%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Strong Sell</span> (-0.51) | 16.9 | $48.2B | <span style="color:#e74c3c;white-space:nowrap">-5.41%</span> | <span style="color:#e74c3c;white-space:nowrap">-8.74%</span> | <span style="color:#e74c3c;white-space:nowrap">-10.57%</span> | <span style="color:#e74c3c;white-space:nowrap">-49.32%</span> |
 
-> 以過去 6 個月中 **CMG** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
-
-| 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
-|------|----------|------|----------------|----------|
-| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.21%</span> | 0.389 |
-| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.09%</span> | 0.305 |
-| [**NCLH**](https://www.moneydj.com/us/basic/basic0001/NCLH) | Norwegian Cruise Line Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.94%</span> | 0.269 |
-| [**DASH**](https://www.moneydj.com/us/basic/basic0001/DASH) | DoorDash | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.92%</span> | 0.293 |
-| [**APTV**](https://www.moneydj.com/us/basic/basic0001/APTV) | Aptiv | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.90%</span> | 0.279 |
-| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.85%</span> | 0.268 |
-| [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.281 |
-| [**MGM**](https://www.moneydj.com/us/basic/basic0001/MGM) | MGM Resorts | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.249 |
-
-### WST 下跌時的同步股分析
-
-| 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
-|----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#888888;font-weight:bold">Neutral</span> (-0.07) | 41.7 | $25.9B | <span style="color:#27ae60;white-space:nowrap">+3.11%</span> | <span style="color:#e74c3c;white-space:nowrap">-10.58%</span> | <span style="color:#27ae60;white-space:nowrap">+1.44%</span> | <span style="color:#27ae60;white-space:nowrap">+35.10%</span> |
-
-> 以過去 6 個月中 **WST** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Health Care）各股的平均報酬與相關係數。
+> 以過去 6 個月中 **NKE** 單日跌幅逾 0.5% 的交易日為基準，統計同產業（Consumer Discretionary）各股的平均報酬與相關係數。
 
 | 代碼 | 公司名稱 | 產業 | 下跌日平均報酬 | 相關係數 |
 |------|----------|------|----------------|----------|
-| [**ILMN**](https://www.moneydj.com/us/basic/basic0001/ILMN) | Illumina, Inc. | Health Care | <span style="color:#e74c3c;white-space:nowrap">-1.10%</span> | 0.350 |
-| [**CNC**](https://www.moneydj.com/us/basic/basic0001/CNC) | Centene Corporation | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.95%</span> | 0.193 |
-| [**ALGN**](https://www.moneydj.com/us/basic/basic0001/ALGN) | Align Technology | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.78%</span> | 0.229 |
-| [**ISRG**](https://www.moneydj.com/us/basic/basic0001/ISRG) | Intuitive Surgical | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.76%</span> | 0.166 |
-| [**BIIB**](https://www.moneydj.com/us/basic/basic0001/BIIB) | Biogen | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.70%</span> | 0.230 |
-| [**COO**](https://www.moneydj.com/us/basic/basic0001/COO) | Cooper Companies (The) | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.68%</span> | 0.161 |
-| [**GEHC**](https://www.moneydj.com/us/basic/basic0001/GEHC) | GE HealthCare | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.64%</span> | 0.280 |
-| [**BAX**](https://www.moneydj.com/us/basic/basic0001/BAX) | Baxter International | Health Care | <span style="color:#e74c3c;white-space:nowrap">-0.62%</span> | 0.187 |
+| [**LULU**](https://www.moneydj.com/us/basic/basic0001/LULU) | Lululemon Athletica | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.72%</span> | 0.565 |
+| [**DECK**](https://www.moneydj.com/us/basic/basic0001/DECK) | Deckers Brands | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.69%</span> | 0.653 |
+| [**EXPE**](https://www.moneydj.com/us/basic/basic0001/EXPE) | Expedia Group | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.26%</span> | 0.423 |
+| [**LEN**](https://www.moneydj.com/us/basic/basic0001/LEN) | Lennar | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.20%</span> | 0.453 |
+| [**APTV**](https://www.moneydj.com/us/basic/basic0001/APTV) | Aptiv | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.14%</span> | 0.341 |
+| [**NVR**](https://www.moneydj.com/us/basic/basic0001/NVR) | NVR, Inc. | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.13%</span> | 0.539 |
+| [**BKNG**](https://www.moneydj.com/us/basic/basic0001/BKNG) | Booking Holdings | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.08%</span> | 0.466 |
+| [**DHI**](https://www.moneydj.com/us/basic/basic0001/DHI) | D. R. Horton | Consumer Discretionary | <span style="color:#e74c3c;white-space:nowrap">-1.03%</span> | 0.437 |
 
 ---
 
-*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-17 14:29 ET，僅供參考，不構成投資建議。*
+*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-18 14:25 ET，僅供參考，不構成投資建議。*
