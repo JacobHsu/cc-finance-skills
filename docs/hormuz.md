@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-19 19:16 台灣時間　｜　資料更新：2026-12-19 19:16 台灣時間
+> 更新時間：2026-12-20 00:18 台灣時間　｜　資料更新：2026-12-20 00:18 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic since February 28, 2026. As of December 18, 2026, transits at approximately 1-2% of pre-war normal. Iran controls passage; US naval blockade in place since July 2026. JMIC threat assessment for Strait: SEVERE. Recent escalation with record 8 tanker attacks in 24 hours (December 18). |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait effectively closed to normal commercial traffic since Feb 28, 2026. Iran maintains blockade with mines and selective passage restrictions. Sporadic attacks on shipping persist. Only 10-20% of normal traffic transiting. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 1 | 2 | 60 | <span style="color:#e74c3c">2.0% ⚠️</span> |
+| 9 | 3 | 60 | <span style="color:#e74c3c">10.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **50** | 25 | 15 | 10 | <span style="color:#27ae60">0.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 206,000 | 10,300,000 | <span style="color:#e74c3c">2.0% ⚠️</span> | 上升 |
+| 1,030,000 | 10,300,000 | <span style="color:#e74c3c">10.0% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
-**狀態：** TALKS_PROPOSED
+**狀態：** TALKS_IN_PROGRESS
 
-**頭條：** Qatar-mediated talks with Iran on two-day temporary reopening plan; no breakthrough as of December 2026
+**頭條：** Iran's Foreign Minister says Hormuz could reopen within day if US honors Islamabad memorandum
 
-**各方：** Iran, Qatar (mediator), United States, Oman
+**各方：** Iran, United States, Oman, Qatar (mediator)
 
-> Iran and Qatar have been discussing a two-day temporary reopening plan through Qatari mediation since November 2026. Iran has also held negotiations with Oman on shared management of the strait, though talks remain stalled. No agreement reached; Iran continues to demand US acceptance of its conditions before reopening.
+> Qatar-led mediation talks ongoing as of November 2026. Iran proposed two-day reopening plan if US meets conditions. No direct US-Iran negotiations; focus remains on Iran-Oman technical arrangements over route management. Iran's Foreign Minister stated on Dec 16 that strait could reopen within a day if US complies with June Islamabad memorandum.
 
 ## 全球貿易影響
 
@@ -64,7 +64,7 @@
 |--------------|-------------|----------------|
 | 25% | $1.2B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China face acute LNG supply constraints and price volatility. LNG spot rates have tripled from pre-crisis levels.
+> LNG export volumes severely disrupted. Top importers Japan, South Korea, and China face constrained supply. Regional LNG spot prices elevated significantly above pre-crisis baseline.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Increasing adoption for rerouted vessels; adds 10-15 days transit time and $500-800k per VLCC. |
-| East-West Pipeline (Saudi) | +0 天 | — | 5 mbpd capacity available; Saudi Arabia using for limited export bypasses of Hormuz blockade. |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; heavy utilization for UAE oil exports avoiding Hormuz transit. |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption for rerouted VLCCs; emerging as default for major charterers seeking to bypass Hormuz entirely. |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at capacity (5 mbpd); insufficient to replace Hormuz flows; Saudi-only access limits value. |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating near capacity (1.5 mbpd); regional bypass for limited volumes; majority of Gulf crude still requires Hormuz transit. |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +420% | +2.3% | 68 天 |
+| +1550% | +2.1% | 72 天 |
 
 **主要供應鏈事件**
 
-- VLCC spot rates surged to $1.05M/day (December 4) from pre-crisis $50-60 WS; war-risk premiums 7% of hull value
-- Container shipping surcharges: Maersk +$1,000/TEU for Hormuz, CMA CGM +$2,000/TEU emergency charge
-- Global crude inventory depletion; refiners unable to replenish stocks through Hormuz; consumer fuel prices up 2-3%
-- LNG spot rates tripled; global shortage of shipping capacity pulling tonnage from Atlantic basin
+- VLCC TD3C rates up 1550% (from pre-crisis ~$45k/day to current ~$987 WS / $1.05M/day TCE); war-risk premium accounts for ~$7M of voyage cost
+- Container shipping severely disrupted; Maersk and Hapag-Lloyd suspended/reduced Gulf routes; estimated 470k TEU in stranded container capacity
+- Global fertilizer supply disrupted; reduced ammonia and nutrient exports from Gulf producers; Asian agricultural input costs rising 8-12%
+- Refined product shortages in Asia and Europe; regional fuel differentials widening 50-150 $/bbl above normal; gasoline premiums in Japan/Korea rising 15-25%
 
 ## 最新新聞
 
-- [West Asia disruptions push coal prices higher: Why India's consumption may rise 4.2% in 2026](https://www.businesstoday.in/india/story/west-asia-disruptions-push-coal-prices-higher-why-indias-consumption-may-rise-4-2-in-2026-574159-2026-12-19)　*Business News India・2026-12-18*
-- [Crude Tanker Shipping Benefits From Shifting Trade Flows And Energy Security Push](https://www.benzinga.com/opinion/26/12/64315284/crude-tanker-shipping-benefits-from-shifting-trade-flows-and-energy-security-push)　*Benzinga・2026-12-18*
-- [No More New Wars (Except With Cuba)](https://seekingalpha.com/article/4979069-no-more-new-wars-except-with-cuba)　*Seeking Alpha・2026-12-18*
-- [Yemen's Houthis say they targeted energy facilities across Saudi Arabia](https://www.thestar.com.my/news/world/2026/12/19/yemen039s-houthis-say-they-targeted-energy-facilities-across-saudi-arabia)　*The Star・2026-12-18*
-- [China, India push for better terms in 2027 West Asia oil deals](https://economictimes.indiatimes.com/industry/energy/oil-gas/china-india-push-for-better-terms-in-2027-west-asia-oil-deals/articleshow/136861822.cms)　*The Economic Times・2026-12-18*
+- [Iran 'Traps' US Navy In Hormuz; 'Hostile' Oil Ship Rocked By Massive Explosion After Hitting Mines](https://timesofindia.indiatimes.com/videos/international/iran-traps-us-navy-in-hormuz-hostile-oil-ship-rocked-by-massive-explosion-after-hitting-mines/videoshow/136868071.cms)　*The Times Of India・2026-12-19*
+- [Middle East war: US tightens sanctions on Iran as Houthis target Saudi energy facilities](https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300)　*Gulf News・2026-12-19*
+- [Nomura Natural Resources Fund Q3 2026 Commentary](https://seekingalpha.com/article/4979134-nomura-natural-resources-fund-q3-2026-commentary)　*Seeking Alpha・2026-12-19*
+- ['In Another Two Weeks, They Will Have No Oil': Trump Says He Wants To Finish Job With Iran](https://www.ndtvprofit.com/world/in-another-two-weeks-they-will-have-no-oil-trump-says-he-wants-to-finish-the-job-with-iran-12485641)　*Ndtv・2026-12-19*
+- [US Sanctions 2 Indian Firms, 3 Executives Over Iran Oil Trade In Major Seven-Country Crackdown](https://www.news18.com/world/us-sanctions-2-indian-firms-3-executives-over-iran-oil-trade-in-major-seven-country-crackdown-ws-l-10473996.html)　*News 18・2026-12-19*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-19 19:16 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-20 00:18 台灣時間，僅供參考，不構成投資建議。*
