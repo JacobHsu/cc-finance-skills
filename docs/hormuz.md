@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-21 21:53 台灣時間　｜　資料更新：2026-12-21 21:53 台灣時間
+> 更新時間：2026-12-22 07:56 台灣時間　｜　資料更新：2026-12-22 07:56 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | The Strait of Hormuz is effectively closed to normal commercial traffic. While US Secretary of State Rubio claimed 80% of normal throughput on Dec 20, shipping intelligence firms report only 1-10% of normal transits actually occurring. Iran maintains blockade with mines and attack threats; Iran's Foreign Minister stated Hormuz could reopen within one day if US meets Iran's conditions; Iranian security chief says strait will remain closed until naval blockade is lifted and demands are met. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~1-10% of normal traffic; AIS-visible commercial crossings at 9.6/day vs 85 pre-crisis baseline; Iran maintains control and mine claims persist; ongoing vessel attacks reported. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 2 | 2 | 60 | <span style="color:#e74c3c">3.3% ⚠️</span> |
+| 1 | 1 | 60 | <span style="color:#e74c3c">1.7% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **285** | 95 | 120 | 70 | <span style="color:#27ae60">0.00</span> |
+| **24** | 8 | 12 | 4 | <span style="color:#27ae60">+1.00</span> |
 
 ## 保險風險
 
@@ -34,37 +34,37 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 8% | 0.15% | 53.3x |
+| 7% | 0.15% | 46.7x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 339,900 | 10,300,000 | <span style="color:#e74c3c">3.3% ⚠️</span> | 上升 |
+| 164,800 | 10,300,000 | <span style="color:#e74c3c">1.6% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran proposes two-day reopening plan; US-Iran negotiations stalled but indirect mediation via Qatar/Pakistan continues
+**頭條：** Iran signals openness to talks if US demonstrates seriousness; diplomatic efforts remain deadlocked
 
-**各方：** United States, Iran, Qatar, Pakistan, Italy
+**各方：** United States, Iran, Pakistan, Oman, EU
 
-> Iran's Foreign Minister proposed a two-day plan on December 15 wherein the US would honor commitments on day one and Iran would reopen the Strait and resume talks on day two. Washington has not accepted. Iran's security chief stated Tehran has abandoned optimism about talks and will only negotiate if the US formally accepts Iran's seven conditions. Despite public denials of active negotiations, Qatar-led mediation continues indirectly via Pakistani and Qatari mediators; diplomatic channels officially remain open.
+> Iran's Foreign Minister stated diplomatic channels remain open if Washington shows seriousness about negotiations, with Iran's June peace memorandum still on the table. However, diplomatic efforts remain deadlocked with no active negotiations scheduled. Trump administration signaled potential for further military action rather than diplomacy.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.1B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.6B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China facing severe constraints. Qatar's LNG export hub operating at only 26% of normal port calls; alternative pipelines and rerouting cannot fully compensate for 80 million tonnes/year disruption.
+> Approximately 25% of global LNG trade transits Hormuz. Top importers Japan and South Korea face critical shortages; LNG shipping rates have increased 40%+ and insurance premiums have surged 6-10% of hull value.
 
 **受影響地區**
 
@@ -74,37 +74,37 @@
 | South Korea | CRITICAL | 80% |
 | China | HIGH | 40% |
 | India | HIGH | 60% |
-| European Union | MODERATE | 20% |
+| EU | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Heavily utilized; ships rerouting around Africa adding 10-15 days and $500-800k per vessel; Suez Canal remains operational but at reduced capacity. |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at reduced capacity (hit by Iranian drone attack April 9, losing 700k bbl/day); Saudi converting to max 5 mbpd capacity utilization; ships load at Red Sea terminals via pipeline bypass. |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating at ~1.5 mbpd capacity; limited by pipeline infrastructure constraints; supplementing Hormuz bypass but cannot handle full disruption volume. |
+| Cape of Good Hope | +12 天 | $650 | In active use; majority of rerouted traffic now using this route |
+| East-West Pipeline (Saudi) | +0 天 | — | Operating at ~4.3 mbpd capacity (down from 5 mbpd pre-crisis due to damage); Saudi-only exports |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; limited relief to overall crisis due to small scale |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +40% | +2.1% | 68 天 |
+| +180% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- Transpacific container rates up ~40%; Asia-North Europe rates up ~20%; container freight rates roughly doubled on key trade lanes
-- VLCC tanker rates sustained near $1M/day due to war-risk insurance premiums (6-10% of hull value) and reduced available tonnage; bunker fuel costs up 55% since crisis began
-- Fertilizer supply chains dependent on Middle Eastern petrochemicals disrupted; raising food security concerns across South Asia and East Africa
-- Global oil prices (Brent) peaked at $138/bbl during crisis, currently trading around $87/bbl; oil shipping index declined from 3,737 (March 2026) to 1,850 (July 2026)
+- Container shipping rates spiked up to 900% at peak; currently 15-25% above baseline
+- Oil prices surged past $90/barrel (Brent); energy-intensive manufacturing severely impacted
+- Container ship reroutes through Cape add 10-14 days transit time, disrupting supply chains globally
+- Fertilizer and petrochemical shipments delayed; feeding cost pressures into agricultural and manufacturing sectors
 
 ## 最新新聞
 
-- [Trader flags Iran threat to oil transfers near Strait of Hormuz](https://digg.com/world-business/jxi87uy9)　*Digg・2026-12-21*
-- [Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO](https://www.jpost.com/middle-east/article-918828)　*Jpost・2026-12-21*
-- [Report: Israel’s Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump](https://www.breitbart.com/politics/2026/12/20/report-israels-eisenkot-breaks-with-netanyahu-on-iran-regime-change-seeks-joint-strategy-with-trump/)　*Brietbart・2026-12-21*
-- [Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops](https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video)　*Fox News・2026-12-21*
-- [Oil Prices Today: Brent Hovers Near $90 As Iranian Tanker Attacks Keep Supply Fears Alive](https://www.ndtvprofit.com/markets/oil-prices-today-brent-hovers-near-90-as-iranian-tanker-attacks-keep-supply-fears-alive-commodity-prices-oil-supply-iran-middle-east-conflict-12491966)　*Ndtv・2026-12-21*
+- [The Biggest Wars Of 2026: Who Fought, Who Suffered And Why Peace Remained Elusive](https://www.news18.com/explainers/the-biggest-wars-of-2026-who-fought-who-suffered-and-why-peace-remained-elusive-shil-ws-l-10477000.html)　*News 18・2026-12-21*
+- [AI trade in focus as Senate passes pill to tighten chip export controls](https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html)　*Cnbc・2026-12-21*
+- [Trump as Jesus, Naruto … and Elvis? The US president’s wildest Truth Social posts of 2026 | Arwa Mahdawi](https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026)　*Theguardiantheguardian・2026-12-21*
+- [Oil’s early gains fade as shipping risks meet surplus fears](https://digg.com/world-business/c5z7rotr)　*Digg・2026-12-21*
+- [France's foreign minister visits Gaza crossing](https://apnews.com/article/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7)　*Apnews・2026-12-21*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-21 21:53 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-22 07:56 台灣時間，僅供參考，不構成投資建議。*
