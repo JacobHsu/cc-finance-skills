@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-23 20:55 台灣時間　｜　資料更新：2026-12-23 20:55 台灣時間
+> 更新時間：2026-12-24 06:26 台灣時間　｜　資料更新：2026-12-24 06:26 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | The Strait of Hormuz is effectively closed to normal commercial traffic since February 28, 2026. Despite occasional transits under US naval coordination, the strait remains under Iranian control with mines, drone attacks, and Iranian closure threats ongoing. Five tankers caught fire from naval mines on December 14, 2026. JMIC threat level remains SEVERE. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait of Hormuz has been effectively closed to normal commercial traffic since February 28, 2026. Despite brief ceasefire attempts, the strait remains largely restricted with sporadic convoys. Iran continues attacks on commercial vessels, and mines remain a hazard. Physical blockade and war-risk insurance costs keep most commercial traffic at a standstill. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 9 | 7 | 60 | <span style="color:#e74c3c">12.0% ⚠️</span> |
+| 8 | 8 | 60 | <span style="color:#e74c3c">13.3% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **275** | 68 | 142 | 65 | <span style="color:#27ae60">+2.00</span> |
+| **492** | 220 | 180 | 92 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,31 +40,31 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 上升 |
+| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** UN reports progress on Hormuz mechanism with Iran; US-Iran negotiations remain deadlocked
+**頭條：** UN reports progress on Hormuz mechanism with Iran; bilateral talks remain stalled
 
-**各方：** United Nations, Iran, United States, Pakistan
+**各方：** Iran, United States, United Nations, Pakistan
 
-> UN official Jorge Moreira da Silva reported making progress on a UN-proposed mechanism for safe passage through the Strait of Hormuz following talks with Iranian Foreign Minister Abbas Araghchi on December 22. Iran's Foreign Minister indicated openness to talks if the US demonstrates seriousness, referencing the June 2026 Islamabad Memorandum as a basis. However, US-Iran diplomatic negotiations remain deadlocked overall.
+> On December 22, the UN (via UNOPS) reported progress on a UN-proposed mechanism for safe commercial passage through Hormuz following talks with Iranian Foreign Minister Araghchi, with the UN ready to operationalize once a political agreement is reached. However, bilateral US-Iran negotiations remain stalled, with Iran's December 17 statement confirming no serious talks are underway, and the US and Iran far apart on seven key Iranian conditions (ending the war, lifting sanctions, releasing frozen assets, paying reparations, security guarantees, recognizing Iranian role in Strait control).
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.1B |
+| 21% | $0.6B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.45B | Japan, South Korea, China |
+| 25% | $0.15B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG transits the Strait of Hormuz. Top importers Japan, South Korea, and China facing significant supply tightness and price inflation. LNG spot prices elevated due to supply uncertainty and rerouting delays.
+> Approximately 25% of global LNG trade normally transits Hormuz. Japan, South Korea, and China face acute supply pressures with spot prices elevated and cargo availability uncertain. Inventories typically cover only weeks, creating downstream consumer price pressures by Q4 2026.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | In active use; Saudi and UAE crude increasingly rerouted via Cape route; significant tonnage deployment around Africa |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at approximately 5.8 mbpd (115% of 5 mbpd nominal capacity); drone attack on April 9 reduced capacity by 700 kbpd; partial recovery achieved |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating near full capacity at ~1.5 mbpd; under threat from Iranian attacks; supports UAE crude export diversification |
+| Cape of Good Hope (southern route) | +12 天 | $650 | Heavily utilized; 87.8 daily transits (October 2026) vs 3.8 at Hormuz; backup capacity nearly exhausted |
+| East-West Crude Pipeline (Saudi Arabia) | +0 天 | — | Operational at 5 mbpd (Saudi crude only); limited to Aramco export; attacked April 9 (700k bpd reduction) |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operational at 1.5 mbpd capacity; insufficient to absorb displacement |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +125% | +2.8% | 68 天 |
+| +450% | +2.5% | 72 天 |
 
 **主要供應鏈事件**
 
-- VLCC tanker spot rates elevated at WS 685-987 (vs pre-crisis WS 40-60); freight costs $3-5/barrel above normal
-- Container shipping rates remain 40-50% above pre-war levels despite recent softening; $1,500-$2,000/TEU war risk surcharges persist
-- Fertilizer supply chains disrupted (Persian Gulf 30-35% of global urea exports); 60-90 day lag before food price impact manifests in consumer prices
-- Port activity severely constrained: Ras Tanura 69% of normal calls, Jebel Ali 18%, Yanbu 3%; inland logistics paralyzed
+- Fertilizer and ammonia supply chains under severe stress (Persian Gulf supplies 30-35% of global urea); food price inflation lag 60-90 days
+- Container shipping affected with up to 470k TEUs capacity initially trapped; Maersk and Hapag-Lloyd suspended Mideast routes; inland port congestion escalating
+- Aluminum and advanced manufacturing supply chains tightened; industrial commodities facing substitution sourcing from distant origins requiring 10-15 additional days
+- Fuel cost and congestion surcharges cascading to ocean carriers globally even on routes far from Middle East; consumer goods and packaging prices rising
 
 ## 最新新聞
 
-- [Trump Says 'No Immediate Plan' On Iran After Meeting Israel's New PM Eisenkot As Regional Tensions Simmer](https://www.news18.com/world/trump-says-no-immediate-plan-on-iran-after-meeting-israels-new-pm-eisenkot-as-regional-tensions-simmer-ws-lrt-10479332.html)　*News 18・2026-12-23*
-- [U.S. Military Strikes, Disables Eighth Ship Attempting to Breach Iran Blockade — 175 Vessels Redirected](https://www.breitbart.com/politics/2026/12/22/u-s-military-strikes-disables-eighth-ship-attempting-to-breach-iran-blockade-175-vessels-redirected/)　*Brietbart・2026-12-23*
-- ['No immediate plan': Trump, new Israeli PM Eisenkot hold off on fresh Iran strikes](https://www.moneycontrol.com/world/no-immediate-plan-trump-new-israeli-pm-eisenkot-hold-off-on-fresh-iran-strikes-article-14109737.html)　*Moneycontrol・2026-12-23*
-- [Goehring & Rozencwajg Q3 2026 Natural Resource Market Commentary](https://seekingalpha.com/article/4979826-goehring-and-rozencwajg-q3-2026-natural-resource-market-commentary)　*Seeking Alpha・2026-12-23*
-- [Iran war live: IRGC says four Iranians killed in Iraq attack, vows response](https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response)　*Al Jazeera・2026-12-23*
+- ['Great Humiliation': Iran Army Chief Claims Devastating Damage To U.S. Bases Across Middle East](https://timesofindia.indiatimes.com/videos/international/great-humiliation-iran-army-chief-claims-devastating-damage-to-u-s-bases-across-middle-east/videoshow/136977235.cms)　*The Times Of India・2026-12-23*
+- [Gold Hovers Around a 3-Week Low. Could Core PCE Data Deepen the Decline?](https://au.investing.com/analysis/gold-hovers-around-a-3week-low-could-core-pce-data-deepen-the-decline-200619126)　*Investing Australia・2026-12-23*
+- [Borrowing costs were supposed to come down in 2026. Then came the Iran war](https://www.cnn.com/2026/12/23/investing/wall-street-2026)　*Cnn・2026-12-23*
+- [Trump’s threats and a spiraling economic crisis deepens the Christmas misery for Cubans](https://www.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl)　*Cnn・2026-12-23*
+- [IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzFQWGQ4THU1SzVFaTVJdXdCck94ZDBZeVJfRTVJRklWT2hJd0VvQ2huRGFibXkyZExFQnVSZjlGU3JFQ3NKWUM0bmN2NUd3RXg1eHV2bDB6TzZvU3RYRzRGYndZVi1PNjFSM3NxQlRud1FyaVVhN0hXdnlzYjJlRzJMSFJqNlZ5SE9aRE16RXR6ZFVtUU40Y2VmcmxtYm1tXzNnYWZqV1lRZ0N1ZENoSWRNXzN1ZlVISE9idNIBwgFBVV95cUxOd0M5LTRpc0MtbDNBLVktajFDVDZFM2VvQUd1SE0tZFFBbTlKRF9XenUwbHJuV3BhdzJ1Rkgyc2tjamoyR093Q3IyS3h6MnpaNnBfbC0xUlhwVjlwYUVPQ2hGSTJBS1hDVjNMWjNNOWdNekFFV1dvdms5TjJoN1UxdFFIYXZUcm15enFLY0YybXNSdHJRMDF1cTlHRDZkU2hRdUxwcWZoZHRORWpfWDEwNGxrODFvNk8zcWY4UG9WOHo2dw?oc=5)　*Google News・2026-12-23*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-23 20:55 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-24 06:26 台灣時間，僅供參考，不構成投資建議。*
