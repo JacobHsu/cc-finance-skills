@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-24 06:26 台灣時間　｜　資料更新：2026-12-24 06:26 台灣時間
+> 更新時間：2026-12-24 20:59 台灣時間　｜　資料更新：2026-12-24 20:59 台灣時間
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait of Hormuz has been effectively closed to normal commercial traffic since February 28, 2026. Despite brief ceasefire attempts, the strait remains largely restricted with sporadic convoys. Iran continues attacks on commercial vessels, and mines remain a hazard. Physical blockade and war-risk insurance costs keep most commercial traffic at a standstill. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | The Strait of Hormuz is severely restricted. As of December 23, 2026, AIS-visible commercial traffic is about 10% of pre-war normal (8.4 transits/day vs 84.8 baseline). Ships transit under US naval coordination; Iran claims control and requires permits. Five tankers caught fire from naval mines on December 14; ongoing attacks on vessels persist. The strait remains effectively closed to normal commercial operations. |
 
 ## 船舶流量
 
@@ -20,13 +20,13 @@
 
 | 布蘭特原油 | 24h 變動 | 24h 漲跌幅 | 近期趨勢 |
 |-----------|---------|-----------|---------|
-| **$83.33** | <span style="color:#e74c3c">-0.95</span> | <span style="color:#e74c3c">-1.13%</span> | 下跌 |
+| **$93.05** | <span style="color:#27ae60">+1.04</span> | <span style="color:#27ae60">+1.13%</span> | 下跌 |
 
 ## 被困船隻
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **492** | 220 | 180 | 92 | <span style="color:#27ae60">0.00</span> |
+| **285** | 180 | 65 | 40 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,31 +40,31 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 持平 |
+| 1,369,900 | 10,300,000 | <span style="color:#e74c3c">13.3% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
-**狀態：** TALKS_PROPOSED
+**狀態：** TALKS_IN_PROGRESS
 
-**頭條：** UN reports progress on Hormuz mechanism with Iran; bilateral talks remain stalled
+**頭條：** Iran Foreign Minister claims Hormuz could reopen within a day if US meets Islamabad Memorandum conditions
 
-**各方：** Iran, United States, United Nations, Pakistan
+**各方：** Iran, United States, Oman, Qatar, Saudi Arabia, Pakistan
 
-> On December 22, the UN (via UNOPS) reported progress on a UN-proposed mechanism for safe commercial passage through Hormuz following talks with Iranian Foreign Minister Araghchi, with the UN ready to operationalize once a political agreement is reached. However, bilateral US-Iran negotiations remain stalled, with Iran's December 17 statement confirming no serious talks are underway, and the US and Iran far apart on seven key Iranian conditions (ending the war, lifting sanctions, releasing frozen assets, paying reparations, security guarantees, recognizing Iranian role in Strait control).
+> Iran's Foreign Minister stated on December 17 that the Strait could reopen within a day if the US delivers on the Islamabad Memorandum of Understanding signed in June. Oman continues mediating Iran-US talks on strait management, with discussions centered on geographic coordinates of a transit corridor and joint governance frameworks. Broader peace negotiations remain stalled over disputes regarding Iran's nuclear program and regional security guarantees.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $0.6B |
+| 21% | $2.1B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.15B | Japan, South Korea, China |
+| 25% | $0.6B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG trade normally transits Hormuz. Japan, South Korea, and China face acute supply pressures with spot prices elevated and cargo availability uncertain. Inventories typically cover only weeks, creating downstream consumer price pressures by Q4 2026.
+> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China facing LNG price spikes and supply delays. Spot LNG prices elevated; long-term contracts under pressure.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope (southern route) | +12 天 | $650 | Heavily utilized; 87.8 daily transits (October 2026) vs 3.8 at Hormuz; backup capacity nearly exhausted |
-| East-West Crude Pipeline (Saudi Arabia) | +0 天 | — | Operational at 5 mbpd (Saudi crude only); limited to Aramco export; attacked April 9 (700k bpd reduction) |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operational at 1.5 mbpd capacity; insufficient to absorb displacement |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption; Suez Canal traffic up 80% over last 6 months as alternative rerouting occurs |
+| Saudi East-West Pipeline | +0 天 | — | Operational at ~5 mbpd capacity (25% of normal Hormuz flow); hit by attacks in September 2026; limited expansion potential |
+| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; Fujairah export facility under attack; severely constrained |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +450% | +2.5% | 72 天 |
+| +1070% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- Fertilizer and ammonia supply chains under severe stress (Persian Gulf supplies 30-35% of global urea); food price inflation lag 60-90 days
-- Container shipping affected with up to 470k TEUs capacity initially trapped; Maersk and Hapag-Lloyd suspended Mideast routes; inland port congestion escalating
-- Aluminum and advanced manufacturing supply chains tightened; industrial commodities facing substitution sourcing from distant origins requiring 10-15 additional days
-- Fuel cost and congestion surcharges cascading to ocean carriers globally even on routes far from Middle East; consumer goods and packaging prices rising
+- VLCC tanker spot rates at WS987.81 ($1.05M/day TCE) vs WS50-60 pre-crisis; war-risk insurance comprises majority of freight premium
+- Brent crude at $87.51 (21% above pre-closure level of $71.32); oil exports from Gulf at 11-13 mbpd vs 20+ mbpd pre-war
+- Suez Canal container traffic up 80%; Cape of Good Hope rerouting consuming additional 10-15 transit days per voyage
+- US SPR capable of 68 days maximum withdrawal at 4.4 mbpd rate before hitting 58M bbl structural heel
 
 ## 最新新聞
 
-- ['Great Humiliation': Iran Army Chief Claims Devastating Damage To U.S. Bases Across Middle East](https://timesofindia.indiatimes.com/videos/international/great-humiliation-iran-army-chief-claims-devastating-damage-to-u-s-bases-across-middle-east/videoshow/136977235.cms)　*The Times Of India・2026-12-23*
-- [Gold Hovers Around a 3-Week Low. Could Core PCE Data Deepen the Decline?](https://au.investing.com/analysis/gold-hovers-around-a-3week-low-could-core-pce-data-deepen-the-decline-200619126)　*Investing Australia・2026-12-23*
-- [Borrowing costs were supposed to come down in 2026. Then came the Iran war](https://www.cnn.com/2026/12/23/investing/wall-street-2026)　*Cnn・2026-12-23*
-- [Trump’s threats and a spiraling economic crisis deepens the Christmas misery for Cubans](https://www.cnn.com/2026/12/23/americas/cuba-us-tensions-mood-in-havana-latam-hnk-intl)　*Cnn・2026-12-23*
-- [IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years - Crude Oil Prices Today | OilPrice.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzFQWGQ4THU1SzVFaTVJdXdCck94ZDBZeVJfRTVJRklWT2hJd0VvQ2huRGFibXkyZExFQnVSZjlGU3JFQ3NKWUM0bmN2NUd3RXg1eHV2bDB6TzZvU3RYRzRGYndZVi1PNjFSM3NxQlRud1FyaVVhN0hXdnlzYjJlRzJMSFJqNlZ5SE9aRE16RXR6ZFVtUU40Y2VmcmxtYm1tXzNnYWZqV1lRZ0N1ZENoSWRNXzN1ZlVISE9idNIBwgFBVV95cUxOd0M5LTRpc0MtbDNBLVktajFDVDZFM2VvQUd1SE0tZFFBbTlKRF9XenUwbHJuV3BhdzJ1Rkgyc2tjamoyR093Q3IyS3h6MnpaNnBfbC0xUlhwVjlwYUVPQ2hGSTJBS1hDVjNMWjNNOWdNekFFV1dvdms5TjJoN1UxdFFIYXZUcm15enFLY0YybXNSdHJRMDF1cTlHRDZkU2hRdUxwcWZoZHRORWpfWDEwNGxrODFvNk8zcWY4UG9WOHo2dw?oc=5)　*Google News・2026-12-23*
+- [Trump: Iranian Regime Is ‘Dying’ — Further Strikes Not Urgent After ‘Great Meeting’ with Eisenkot](https://www.breitbart.com/politics/2026/12/23/trump-iranian-regime-is-dying-further-strikes-not-urgent-after-great-meeting-with-eisenkot/)　*Brietbart・2026-12-23*
+- [US troops in Middle East say morale has reached new low amid Trump’s Iran war: ‘It was taking a toll’](https://www.independent.co.uk/news/world/americas/us-politics/troops-morale-iran-war-trump-hegseth-b3107821.html)　*The Independent・2026-12-23*
+- [Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge](https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-and-reliance-in-2026-stock-market-race-with-rs-1-4-lakh-crore-wealth-surge/articleshow/137002438.cms)　*The Economic Times・2026-12-23*
+- [Fertiliser, natural gas price surge behind need for more funds: FM Nirmala Sitharaman](https://indianexpress.com/article/india/fertiliser-natural-gas-price-surge-behind-need-for-more-funds-fm-nirmala-sitharaman-11018815/)　*The Indian Express・2026-12-23*
+- [Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price](https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699)　*Gulf News・2026-12-23*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-24 06:26 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-24 20:59 台灣時間，僅供參考，不構成投資建議。*
