@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-24 20:59 台灣時間　｜　資料更新：2026-12-24 20:59 台灣時間
+> 更新時間：2026-12-25 06:22 台灣時間　｜　資料更新：2026-12-25 06:22 台灣時間
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | The Strait of Hormuz is severely restricted. As of December 23, 2026, AIS-visible commercial traffic is about 10% of pre-war normal (8.4 transits/day vs 84.8 baseline). Ships transit under US naval coordination; Iran claims control and requires permits. Five tankers caught fire from naval mines on December 14; ongoing attacks on vessels persist. The strait remains effectively closed to normal commercial operations. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~10% of pre-war commercial traffic flowing. Iran maintains closure conditions; ongoing attacks on vessels; US-facilitated transit operations average ~15 transits daily. UN reports progress on proposed Hormuz mechanism as of Dec 22, 2026. |
 
 ## 船舶流量
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **285** | 180 | 65 | 40 | <span style="color:#27ae60">0.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -40,31 +40,31 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 1,369,900 | 10,300,000 | <span style="color:#e74c3c">13.3% ⚠️</span> | 持平 |
+| 1,369,900 | 10,300,000 | <span style="color:#e74c3c">13.3% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_IN_PROGRESS
 
-**頭條：** Iran Foreign Minister claims Hormuz could reopen within a day if US meets Islamabad Memorandum conditions
+**頭條：** UN reports clear progress on Hormuz mechanism proposal following talks with Iran; peace negotiations remain ongoing
 
-**各方：** Iran, United States, Oman, Qatar, Saudi Arabia, Pakistan
+**各方：** United States, Iran, United Nations, Pakistan, Israel
 
-> Iran's Foreign Minister stated on December 17 that the Strait could reopen within a day if the US delivers on the Islamabad Memorandum of Understanding signed in June. Oman continues mediating Iran-US talks on strait management, with discussions centered on geographic coordinates of a transit corridor and joint governance frameworks. Broader peace negotiations remain stalled over disputes regarding Iran's nuclear program and regional security guarantees.
+> UN official Jorge Moreira da Silva reported clear progress on a UN-proposed mechanism for the Strait of Hormuz following discussions with Iranian Foreign Minister Abbas Araghchi on December 22. The UN Task Force indicated readiness to operationalize any political agreement quickly. Diplomatic negotiations remain stalled on broader peace terms, with talks planned in Doha and ongoing UN-mediated discussions regarding commercial vessel safe passage.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.1B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.6B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China facing LNG price spikes and supply delays. Spot LNG prices elevated; long-term contracts under pressure.
+> Approximately 25% of global LNG transits Hormuz; Japan and South Korea critically dependent on these flows. LNG spot prices elevated; alternative routes (via Suez) add 10-15 days transit time and significant costs for cargoes sourced outside the Gulf.
 
 **受影響地區**
 
@@ -80,31 +80,32 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Increasing adoption; Suez Canal traffic up 80% over last 6 months as alternative rerouting occurs |
-| Saudi East-West Pipeline | +0 天 | — | Operational at ~5 mbpd capacity (25% of normal Hormuz flow); hit by attacks in September 2026; limited expansion potential |
-| UAE Habshan-Fujairah Pipeline | +0 天 | — | 1.5 mbpd capacity; Fujairah export facility under attack; severely constrained |
+| Cape of Good Hope | +12 天 | $650 | Active diversion route for vessels avoiding Hormuz; increased traffic load |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at reduced capacity (~3 mbpd post-attack); pipeline infrastructure damaged in September 2026, limiting throughput expansion |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating near capacity (1.5 mbpd); targeting refined products and crude exports from UAE ports |
+| Suez Canal / Red Sea | +8 天 | $400 | Active alternative; adds 8-10 days vs Hormuz; moderate Suez tolls + Red Sea security risks secondary concern |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1070% | +2.3% | 68 天 |
+| +850% | +2.5% | 72 天 |
 
 **主要供應鏈事件**
 
-- VLCC tanker spot rates at WS987.81 ($1.05M/day TCE) vs WS50-60 pre-crisis; war-risk insurance comprises majority of freight premium
-- Brent crude at $87.51 (21% above pre-closure level of $71.32); oil exports from Gulf at 11-13 mbpd vs 20+ mbpd pre-war
-- Suez Canal container traffic up 80%; Cape of Good Hope rerouting consuming additional 10-15 transit days per voyage
-- US SPR capable of 68 days maximum withdrawal at 4.4 mbpd rate before hitting 58M bbl structural heel
+- VLCC TD3C spot rates elevated at ~WS685-WS988 ($717k-$1.05M/day) despite recent moderation from October peaks; war risk premiums 46x pre-war levels
+- LNG spot prices up 35-40% YoY; delays in cargoes to Japan, South Korea, India; container shipping rates to Asia up 120% from pre-crisis
+- Global oil prices (Brent) supported above $90/bbl by supply constraints; consumer fuel prices 8-12% above pre-crisis levels in affected regions
+- Port congestion at alternative hubs (Fujairah, Sohar, Jebel Ali); 580 vessels waiting; estimated 7-9 months to clear backlog at current transit rates
 
 ## 最新新聞
 
-- [Trump: Iranian Regime Is ‘Dying’ — Further Strikes Not Urgent After ‘Great Meeting’ with Eisenkot](https://www.breitbart.com/politics/2026/12/23/trump-iranian-regime-is-dying-further-strikes-not-urgent-after-great-meeting-with-eisenkot/)　*Brietbart・2026-12-23*
-- [US troops in Middle East say morale has reached new low amid Trump’s Iran war: ‘It was taking a toll’](https://www.independent.co.uk/news/world/americas/us-politics/troops-morale-iran-war-trump-hegseth-b3107821.html)　*The Independent・2026-12-23*
-- [Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge](https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-and-reliance-in-2026-stock-market-race-with-rs-1-4-lakh-crore-wealth-surge/articleshow/137002438.cms)　*The Economic Times・2026-12-23*
-- [Fertiliser, natural gas price surge behind need for more funds: FM Nirmala Sitharaman](https://indianexpress.com/article/india/fertiliser-natural-gas-price-surge-behind-need-for-more-funds-fm-nirmala-sitharaman-11018815/)　*The Indian Express・2026-12-23*
-- [Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price](https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699)　*Gulf News・2026-12-23*
+- [European gas slides to 4-month lows as Trump’s Iran comments](https://uk.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5051949)　*Investing Uk・2026-12-24*
+- [Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz](https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz)　*Euronews・2026-12-24*
+- [Indian seafarers at risk as tanker AL TARF is attacked off Oman, two crew members missing](https://www.firstpost.com/world/indian-seafarers-at-risk-as-tanker-al-tarf-is-attacked-off-oman-two-crew-members-missing-14068858.html)　*Firstpost・2026-12-24*
+- ['Take pic by January 1' Martin Lewis message for Octopus British Gas EON customers](https://www.mirror.co.uk/money/household-bills/take-photo-january-1-message-38009655)　*Mirror・2026-12-24*
+- [OMCs' LPG under-recoveries cross Rs 74,000 crore as of November 30](https://www.moneycontrol.com/news/business/economy/omcs-lpg-under-recoveries-cross-rs-74-000-crore-as-of-november-30-14110878.html)　*Moneycontrol・2026-12-24*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-24 20:59 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-25 06:22 台灣時間，僅供參考，不構成投資建議。*
