@@ -1,42 +1,35 @@
 # 巴逆逆 Threads 貼文紀錄
 
-> 更新時間：2026-12-24 20:15 台灣時間
+> 更新時間：2026-12-25 19:54 台灣時間
 > 帳號：[@banini31](https://www.threads.com/@banini31)
-> 本次抓取：6 篇
+> 本次抓取：5 篇
 
 ---
 
-### 今天 10:54（2026/12/24 10:54）
+### 今天 11:17（2026/12/25 11:17）
 
-> 好不容易賺錢了
-好怕出門會扭到腳之類
+> 這應該是
+甲溝炎吧_(:_」∠)
+好痛⋯⋯⋯
 
-讚 1761 ｜ 回覆 145 ｜ [原文](https://www.threads.com/@banini31/post/DhULSOamYyu)
-
----
-
-### 今天 09:21（2026/12/24 09:21）
-
-> 2000果然是底
-
-讚 3928 ｜ 回覆 427 ｜ [原文](https://www.threads.com/@banini31/post/DhUAs5ImWGG)
+讚 540 ｜ 回覆 113 ｜ [原文](https://www.threads.com/@banini31/post/DhWyz5vGQMv)
 
 ---
 
-### 昨天 19:34（2026/12/23 19:34）
+### 今天 11:15（2026/12/25 11:15）
 
-> 我開始玩錶的第一年就已經倒三家錶店了
+> 4個結局
 
-讚 565 ｜ 回覆 29 ｜ [原文](https://www.threads.com/@banini31/post/DhSiCqQmQlg)
+讚 223 ｜ 回覆 32 ｜ [原文](https://www.threads.com/@banini31/post/DhWyigKGUMd)
 
 ---
 
-### 昨天 17:48（2026/12/23 17:48）
+### 今天 00:56（2026/12/25 00:56）
 
-> 沒錢又想買錶的我
-看來只有seiko,美度跟漢米爾頓了
+> 我的聖誕節需要這個 
+謝謝
 
-讚 1419 ｜ 回覆 230 ｜ [原文](https://www.threads.com/@banini31/post/DhSV7DvGT0r)
+讚 418 ｜ 回覆 42 ｜ [原文](https://www.threads.com/@banini31/post/DhVrq70Getb)
 
 ---
 
@@ -44,7 +37,7 @@
 
 > 好的
 
-讚 530 ｜ 回覆 80 ｜ [原文](https://www.threads.com/@banini31/post/DhQMGt5GeZa)
+讚 538 ｜ 回覆 81 ｜ [原文](https://www.threads.com/@banini31/post/DhQMGt5GeZa)
 
 ---
 
@@ -55,8 +48,8 @@
 
 恩， 發現連我自己都不保佑自己
 
-讚 4451 ｜ 回覆 610 ｜ [原文](https://www.threads.com/@banini31/post/DhQLPTFmXGU)
+讚 4468 ｜ 回覆 614 ｜ [原文](https://www.threads.com/@banini31/post/DhQLPTFmXGU)
 
 ---
 
-*自動產生於 2026-12-24 20:15 台灣時間。僅供娛樂參考，不構成投資建議。*
+*自動產生於 2026-12-25 19:54 台灣時間。僅供娛樂參考，不構成投資建議。*
