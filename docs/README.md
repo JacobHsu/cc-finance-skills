@@ -1,19 +1,19 @@
 # 美股當日跌幅榜
 
-> 更新時間：2026-12-24 15:25 ET（20:25 UTC）
+> 更新時間：2026-12-25 15:21 ET（20:21 UTC）
 
 ## S&P 500 Top Losers
 
 | # | 代碼 | 公司名稱 | 產業 | 現價 | 跌幅 | 成交量 |
 |---|------|----------|------|------|------|--------|
 | 1 | [**TER**](https://www.moneydj.com/us/basic/basic0001/TER) | Teradyne, Inc. | Information Technology | **$220.35** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.67%</span> | 1.3M |
-| 2 | [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena Corporation | Information Technology | **$267.35** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.56%</span> | 942.2K |
+| 2 | [**CIEN**](https://www.moneydj.com/us/basic/basic0001/CIEN) | Ciena Corporation | Information Technology | **$267.35** | <span style="color:#e74c3c;white-space:nowrap">▼ 2.56%</span> | 948.0K |
 
 ### TER 下跌時的同步股分析
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.42) | 25.3 | $35.3B | <span style="color:#e74c3c;white-space:nowrap">-12.33%</span> | <span style="color:#e74c3c;white-space:nowrap">-1.19%</span> | <span style="color:#e74c3c;white-space:nowrap">-44.19%</span> | <span style="color:#27ae60;white-space:nowrap">+10.57%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.42) | 25.3 | $34.4B | <span style="color:#e74c3c;white-space:nowrap">-12.33%</span> | <span style="color:#e74c3c;white-space:nowrap">-1.19%</span> | <span style="color:#e74c3c;white-space:nowrap">-44.19%</span> | <span style="color:#27ae60;white-space:nowrap">+10.57%</span> |
 
 **最新新聞**
 
@@ -36,7 +36,7 @@
 
 | 技術建議 | 本益比(PE) | 市值 | 1W | 1M | 3M | YTD |
 |----------|-----------|------|-----|-----|-----|-----|
-| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.31) | 46.0 | $38.9B | <span style="color:#e74c3c;white-space:nowrap">-8.22%</span> | <span style="color:#27ae60;white-space:nowrap">+4.33%</span> | <span style="color:#e74c3c;white-space:nowrap">-26.35%</span> | <span style="color:#27ae60;white-space:nowrap">+10.93%</span> |
+| <span style="color:#e74c3c;font-weight:bold">Sell</span> (-0.31) | 46.0 | $37.9B | <span style="color:#e74c3c;white-space:nowrap">-8.22%</span> | <span style="color:#27ae60;white-space:nowrap">+4.33%</span> | <span style="color:#e74c3c;white-space:nowrap">-26.35%</span> | <span style="color:#27ae60;white-space:nowrap">+10.93%</span> |
 
 **最新新聞**
 
@@ -57,4 +57,4 @@
 
 ---
 
-*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-24 15:25 ET，僅供參考，不構成投資建議。*
+*資料來源：Yahoo Finance（via yfinance）。自動產生於 2026-12-25 15:21 ET，僅供參考，不構成投資建議。*
