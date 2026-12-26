@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-26 06:20 台灣時間　｜　資料更新：2026-12-26 06:20 台灣時間
+> 更新時間：2026-12-26 20:10 台灣時間　｜　資料更新：2026-12-26 20:10 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic since February 28, 2026. As of December 23, 2026, traffic is about 10% of pre-war normal with ~8.4 AIS-visible transits daily. Iranian attacks on shipping continue, with 6 Iranian attacks reported in prior two weeks as of December 7. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with approximately 8-20% of pre-war traffic flowing through. Recent Iranian attacks on tankers continue; US Treasury claims strait remains open for non-IRGC-linked vessels, but Iran maintains effective blockade. Status unchanged since February 28, 2026 closure. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 8 | 8 | 60 | <span style="color:#e74c3c">10.0% ⚠️</span> |
+| 8 | 8 | 60 | <span style="color:#e74c3c">13.3% ⚠️</span> |
 
 ## 油價
 
@@ -40,17 +40,17 @@
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 持平 |
+| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** UN reports progress on Strait mechanism with Iran as Trump signals no immediate peace deal
+**頭條：** UN reports progress on Hormuz mechanism with Iran; no high-level talks underway
 
-**各方：** United Nations, Iran, United States, Pakistan, Qatar
+**各方：** United Nations, Iran, United States, Jorge Moreira da Silva (UNOPS director)
 
-> UN official Jorge Moreira da Silva reported progress on a UN-proposed mechanism for Strait of Hormuz following talks with Iranian Foreign Minister Abbas Araghchi on December 22. However, on December 17, Iran stated no serious negotiations were underway, insisting seven conditions be met including ending the war, lifting sanctions, releasing frozen assets, and guaranteeing Iran a role in controlling the strait. Trump indicated on December 2 that his administration is no longer interested in making a deal with Iran.
+> UN official Jorge Moreira da Silva reported progress on a UN-proposed mechanism for safe commercial passage through the Strait of Hormuz following talks with Iranian Foreign Minister Abbas Araghchi on December 22. However, Iranian officials have stated no serious negotiations with Washington are underway as of December 17, insisting seven preconditions must be met before formal talks resume.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $1.2B | Japan, South Korea, China |
+| 25% | $0.9B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG trade transits the Strait of Hormuz. Supply disruptions are critically affecting Japan and South Korea, with LNG prices elevated. China has more diversified sourcing but remains vulnerable to price spikes.
+> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China face elevated spot prices and supply uncertainty. Rerouting to Cape and pipeline alternatives adds 10-15 days and $500-800k per vessel.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Heavily utilized as primary reroute, significant volume diverted to Cape route |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operating but insufficient for crisis demand |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; limited capacity providing partial bypass |
+| Cape of Good Hope | +12 天 | $650 | Active, heavily utilized for rerouting; adds 10-15 days and $500-800k per vessel |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; underutilized; Saudi-only route limiting access |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; minor relief valve; limited expansion potential |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +150% | +2.1% | 68 天 |
+| +850% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC tanker freight rates elevated; AG-East (TD3C) ~WS 988 vs pre-crisis WS 40-60
-- War risk insurance premiums at 7% of hull value vs 0.15% pre-war; 46x multiplier
-- LNG pricing surged; Japan spot LNG peaked near $50/mmBtu vs ~$8-12 pre-crisis
-- Global refinery inputs disrupted; crude prices volatile between $80-120/barrel range
+- VLCC tanker spot rates elevated at ~700 WS (10x pre-war), driven by war-risk premiums of 6-10% of hull value
+- Container surcharges remain in place: Maersk $1,000+$1,800 per TEU; Hapag-Lloyd $1,500/TEU; CMA CGM $2,000/TEU
+- Iran's seaborne crude exports near zero for 100+ days; lost third of government budget
+- Global oil prices elevated; Brent settled $90.65-90.80 on December 23-24; spillover to consumer fuel and energy costs
 
 ## 最新新聞
 
-- [Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran](https://uk.investing.com/analysis/wall-street-is-betting-on-cheaper-oil-in-2027--somebody-had-better-tell-tehran-200630371)　*Investing Uk・2026-12-25*
-- [Scott Bessent Rips Iran Over Hormuz Mine Claims After Trump Warns US Could ‘Finish It Off’](https://www.benzinga.com/markets/economic-data/26/12/64440217/scott-bessent-accuses-iran-lying-tankers-hitting-mines-hormuz-open-irgc)　*Benzinga・2026-12-25*
-- [300 days of US/Israel-Iran war: What happens next — what UAE residents need to know today (Dec. 25, 2026)](https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829)　*Gulf News・2026-12-25*
-- [Experts issue urgent 'take picture by January 1' warning for millions of UK homes](https://www.manchestereveningnews.co.uk/news/uk-news/experts-issue-urgent-take-picture-35104491)　*Manchester Evening News・2026-12-25*
-- [Nomura Wealth Builder Fund Q3 2026 Commentary](https://seekingalpha.com/article/4980288-nomura-wealth-builder-fund-q3-2026-commentary)　*Seeking Alpha・2026-12-25*
+- [US-Iran War Live Updates: Iranian navy says two oil tankers ablaze in east of the Strait of Hormuz](https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/)　*The Indian Express・2026-12-25*
+- [Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?](https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms)　*The Economic Times・2026-12-25*
+- [Iran’s Christmas Warning To Trump: ‘We Will Turn US AI Centres Into Ashes’](https://www.timesnownews.com/world/irans-christmas-warning-to-trump-we-will-turn-us-ai-centres-into-ashes-article-156726105)　*Times Now News・2026-12-25*
+- [Year-end price hikes for gasoline, diesel](https://newsinfo.inquirer.net/2363568/year-end-price-hikes-for-gasoline-diesel)　*Inquirer・2026-12-25*
+- [Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans](https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html)　*Hindustan Times・2026-12-25*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-26 06:20 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-26 20:10 台灣時間，僅供參考，不構成投資建議。*
