@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-27 05:14 台灣時間　｜　資料更新：2026-12-27 05:14 台灣時間
+> 更新時間：2026-12-27 20:25 台灣時間　｜　資料更新：2026-12-27 20:25 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~8% of normal traffic. JMIC threat level SEVERE. Recent tanker attacks reported by Iran (unverified). Commercial traffic effectively blocked despite occasional transits via military escorts or transponder-off operations. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-02-28 | Strait of Hormuz is effectively closed to normal commercial traffic. UKMTO verified 174 transits from Dec 10-16 (80% below pre-war), with only ~8-10% of normal daily traffic. Iran maintains mines and selective permit system; ongoing Iranian attacks on tankers through December 26. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 12 | 12 | 60 | <span style="color:#e74c3c">20.0% ⚠️</span> |
+| 8 | 10 | 60 | <span style="color:#e74c3c">13.3% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **492** | 180 | 200 | 112 | <span style="color:#27ae60">+2.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,7 +34,7 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 7% | 0.15% | 46.7x |
+| 8% | 0.15% | 53.3x |
 
 ## 貨物吞吐量
 
@@ -46,25 +46,25 @@
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** UN reports progress on Hormuz mechanism with Iran; bilateral talks remain stalled
+**頭條：** UN reports 'clear progress' on Hormuz mechanism with Iran; U.S.-Iran negotiations remain deadlocked
 
-**各方：** Iran, United States, United Nations, Pakistan, Qatar
+**各方：** United Nations (UNOPS), Iran, United States, Qatar, Iraq
 
-> UN official Jorge Moreira da Silva reported progress on a UN-proposed mechanism for Hormuz following talks with Iranian FM Abbas Araghchi on Dec 22. However, bilateral US-Iran negotiations remain stalled. Iran continues to demand seven conditions including lifting sanctions, ending blockade, and recognizing Iranian role in Strait control before serious talks resume.
+> UN reported clear progress on a proposed Strait of Hormuz shipping mechanism following talks with Iranian Foreign Minister Araghchi on December 22. However, U.S.-Iran diplomatic negotiations remain deadlocked; Iran indicated openness to talks if Washington shows seriousness, with the June Islamabad MoU remaining an available basis for negotiations but no active negotiations currently scheduled.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $3.2B |
+| 21% | $2.8B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $1.8B | Japan, South Korea, China |
+| 25% | $0.9B | Japan, South Korea, China |
 
-> ~25% of global LNG supply blocked or severely constrained. Japan, South Korea, and China face critical shortages. Spot prices for LNG have tripled since pre-war levels. Supply contracts redirecting through longer alternative routes at increased cost.
+> 25% of global LNG trade transits Hormuz. Top importers Japan, South Korea, and China face severe supply constraints and elevated spot LNG prices. LNG throughput estimated at 20% of normal, adding $3-5/MMBtu premium.
 
 **受影響地區**
 
@@ -80,32 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Moderate rerouting; 15-20% of diverted traffic using this route at ~$600-800k added cost per vessel |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at reduced capacity ~3 mbpd (down from 5 mbpd pre-crisis); infrastructure damaged by attacks in April and September 2026 |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operational at ~1.5 mbpd; insufficient to replace lost Hormuz throughput |
-| Gulf of Oman Ship-to-Ship Transfers | +2 天 | $300 | STS network nearing capacity; volumes fell ~14% in November as infrastructure strained; estimated 9.25 mbpd moving via this workaround |
+| Cape of Good Hope (via South Africa) | +12 天 | $650 | In active use for 15-20% of Gulf crude; congestion increasing at Cape; transit time adds 10-15 days. |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at ~3.3 mbpd (66% capacity); damaged in April 2026 Iranian attack; insufficient to replace full Hormuz volumes (5 mbpd theoretical max). |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Carrying ~1.5 mbpd; insufficient standalone alternative; combined with East-West covers only 30-40% of Hormuz shortfall. |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +1200% | +2.1% | 72 天 |
+| +1150% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC freight rates remain extreme at WS686-1014 ($717k-$1.08m/day), vs pre-war WS50 baseline
-- Global shipping container rates elevated 400-600% on routes to/from Asia
-- Crude oil Brent sustained above $90/bbl; retail fuel prices up 25-35% in affected regions
-- LNG spot prices at $35-45/MMBtu vs $8-12 pre-war; heating oil shortages in winter affecting Europe and Northeast Asia
+- VLCC freight rates holding at $1.05M+/day (WS 987.81) despite demand destruction; war-risk premium sustaining stratospheric levels
+- Global shipping container rates up 40-60% YoY; bunker fuel costs elevated; slot availability constrained for Asia-Europe routes
+- Oil product shortages in India, Japan, South Korea causing demand destruction; gasoline/diesel spot premiums +$8-12/bbl
+- LNG supply-demand mismatch causing spot prices 3-4x higher than long-term contract prices; rationing in Japan, South Korea
 
 ## 最新新聞
 
-- [Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal](https://www.dawn.com/news/2053913/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal)　*Dawn・2026-12-26*
-- [From AI crash to El Niño: five threats to the global economy in 2027](https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)　*Theguardiantheguardian・2026-12-26*
-- [What the Middle East needs in 2027](https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027)　*Al Jazeera・2026-12-26*
-- [Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling Christmas warning](https://www.dailymail.com/news/us-politics/article-16394527/Iran-threatens-destroy-US-artificial-intelligence-centers.html)　*Mail Online・2026-12-26*
-- [India's year in AI: 15 themes that defined 2026](https://www.moneycontrol.com/artificial-intelligence/india-s-year-in-ai-15-themes-that-defined-2026-article-14111569.html)　*Moneycontrol・2026-12-26*
+- [Korean food is having a global moment - but is struggling at home](https://www.bbc.co.uk/news/articles/ck987736p3v4o)　*The Bbc・2026-12-26*
+- [Flat market, wild year: The lesson 2026 offers for 2027](https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms)　*The Economic Times・2026-12-26*
+- [From England’s World Cup agony to the showbiz wedding of the year, how 2026 brought us both joy and despair](https://www.thesun.co.uk/news/41522375/tony-parsons-how-2026-brought-joy-despair/)　*The Sun・2026-12-26*
+- [World in 2026: A year of fire, fury, fall and freeze](https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece)　*The Hindu・2026-12-26*
+- [Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns](https://nypost.com/2026/12/26/world-news/iran-may-be-forced-to-draft-budget-without-oil-revenue-as-trump-blockade-bites/)　*New York Post・2026-12-26*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-27 05:14 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-27 20:25 台灣時間，僅供參考，不構成投資建議。*
