@@ -1,55 +1,54 @@
 # 巴逆逆 Threads 貼文紀錄
 
-> 更新時間：2026-12-25 19:54 台灣時間
+> 更新時間：2026-12-28 21:51 台灣時間
 > 帳號：[@banini31](https://www.threads.com/@banini31)
 > 本次抓取：5 篇
 
 ---
 
-### 今天 11:17（2026/12/25 11:17）
+### 今天 14:08（2026/12/28 14:08）
 
-> 這應該是
-甲溝炎吧_(:_」∠)
-好痛⋯⋯⋯
+> 我要尾牙用的， 所以要一堆人的
 
-讚 540 ｜ 回覆 113 ｜ [原文](https://www.threads.com/@banini31/post/DhWyz5vGQMv)
+讚 90 ｜ 回覆 1 ｜ [原文](https://www.threads.com/@banini31/post/Dhe0wCjGQMb)
 
 ---
 
-### 今天 11:15（2026/12/25 11:15）
+### 今天 10:57（2026/12/28 10:57）
 
-> 4個結局
+> 請問大家 
+Ai 換臉跳舞的哪一家好
 
-讚 223 ｜ 回覆 32 ｜ [原文](https://www.threads.com/@banini31/post/DhWyigKGUMd)
-
----
-
-### 今天 00:56（2026/12/25 00:56）
-
-> 我的聖誕節需要這個 
-謝謝
-
-讚 418 ｜ 回覆 42 ｜ [原文](https://www.threads.com/@banini31/post/DhVrq70Getb)
+讚 327 ｜ 回覆 55 ｜ [原文](https://www.threads.com/@banini31/post/Dhee24VGTbi)
 
 ---
 
-### 12/22 21:44（2026/12/22 21:44）
+### 今天 10:31（2026/12/28 10:31）
 
-> 好的
+> 3～2～1！
+Miko Miko~ vvvvvvvvvvvvvvvvvvv!!!!
 
-讚 538 ｜ 回覆 81 ｜ [原文](https://www.threads.com/@banini31/post/DhQMGt5GeZa)
-
----
-
-### 12/22 21:36（2026/12/22 21:36）
-
-> 做了一個自己的宮廟頁面
-幫自己抽了一隻籤⋯
-
-恩， 發現連我自己都不保佑自己
-
-讚 4468 ｜ 回覆 614 ｜ [原文](https://www.threads.com/@banini31/post/DhQLPTFmXGU)
+讚 787 ｜ 回覆 96 ｜ [原文](https://www.threads.com/@banini31/post/Dheb1lYGWqA)
 
 ---
 
-*自動產生於 2026-12-25 19:54 台灣時間。僅供娛樂參考，不構成投資建議。*
+### 今天 09:25（2026/12/28 09:25）
+
+> 啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊
+
+讚 3609 ｜ 回覆 405 ｜ [原文](https://www.threads.com/@banini31/post/DheUWGYGTUw)
+
+---
+
+### 今天 02:39（2026/12/28 02:39）
+
+> 活在未來的人真的很難開心(⊙ω⊙)
+隨便一個負面消息就擔心未來會垮台
+
+所以我正在努力活在現在
+
+讚 1667 ｜ 回覆 51 ｜ [原文](https://www.threads.com/@banini31/post/Dhdl3hkmUJr)
+
+---
+
+*自動產生於 2026-12-28 21:51 台灣時間。僅供娛樂參考，不構成投資建議。*
