@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-28 23:13 台灣時間　｜　資料更新：2026-12-28 23:13 台灣時間
+> 更新時間：2026-12-29 09:23 台灣時間　｜　資料更新：2026-12-29 09:23 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic (severely restricted). Current transits at ~8-9% of pre-war normal. JMIC maintains SEVERE threat assessment due to ongoing Iranian attacks on shipping. 310 vessels stationary in monitored anchorages as of Dec 27. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Effectively closed to normal commercial traffic since February 28, 2026. Status remains severely restricted with ~9% of pre-war transits (8 AIS-visible ships/day vs 85 pre-crisis). Iran maintains control via permit requirements; US provides naval escort for limited passages. Threat level SEVERE per JMIC. 310+ vessels stranded in region. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 8 | 3 | 60 | <span style="color:#e74c3c">8.0% ⚠️</span> |
+| 8 | 8 | 60 | <span style="color:#e74c3c">9.4% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **310** | 85 | 120 | 105 | <span style="color:#27ae60">+2.00</span> |
+| **0** | 0 | 0 | 0 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,23 +34,23 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 7% | 0.15% | 46.7x |
+| 10% | 0.15% | 66.7x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 824,000 | 10,300,000 | <span style="color:#e74c3c">8.0% ⚠️</span> | 上升 |
+| 968,200 | 10,300,000 | <span style="color:#e74c3c">9.4% ⚠️</span> | 上升 |
 
 ## 外交情勢
 
 **狀態：** NO_TALKS
 
-**頭條：** Iran-Oman negotiations stalled; US-Iran talks at standstill with Hormuz remaining core impasse
+**頭條：** No active US-Iran peace talks; diplomacy stalled since August 2026 deadline expired
 
-**各方：** Iran, Oman, United States, Qatar, Pakistan
+**各方：** United States, Iran, Oman, Qatar, Pakistan
 
-> Iran insists Strait will not reopen until US lifts sanctions and blockade. Iran and Oman have been engaged in technical-stage talks over management arrangements, but broader US-Iran peace talks have faltered. As of August 2026, negotiations were described as in final stages; current status shows deadlock with no active bilateral US-Iran dialogue, only indirect Oman mediation efforts.
+> Direct US-Iran talks collapsed after the June Islamabad Memorandum ceasefire broke down in July. Iran now insists it is in talks only with Oman on strait management, not with the US. The 60-day negotiation window expired August 17 without agreement. Qatar and Pakistan act as mediators but no formal negotiations are ongoing.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.95B | Japan, South Korea, China |
+| 25% | $0.6B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Top importers (Japan, S. Korea, China) face acute supply constraints. LNG price volatility elevated; spot rates reflecting scarcity premiums of 300-500%.
+> LNG transits collapsed; Japan, South Korea, China facing severe supply gaps. Ship-to-ship transfer workaround in Gulf of Oman partially mitigates but adds cost and risk.
 
 **受影響地區**
 
@@ -80,31 +80,32 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting; widely adopted but insufficient capacity for full diversion |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at ~5.8 mbpd (5 mbpd capacity); drone attack reduced capacity by 700k bpd in April; partial recovery |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; insufficient to substitute Hormuz throughput |
+| Cape of Good Hope | +12 天 | $650 | Increasing adoption for willing rerouters; adds ~12 days transit and $500-800k per vessel cost |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity but Saudi-only export option; insufficient for Gulf-wide diversion |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; ship-to-ship transfers in Gulf of Oman using this pipeline oil |
+| Gulf of Oman Ship-to-Ship Transfers | +2 天 | $200 | Active workaround; oil/LNG transferred from shuttle tankers to larger vessels; Kpler reported 2.6 mbpd via STS as of November |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +130% | +2.3% | 68 天 |
+| +1055% | +2.3% | 68 天 |
 
 **主要供應鏈事件**
 
-- Container freight rates up 130% since February; Shanghai-to-Gulf rates quadrupled ($2k → $8k+/container)
-- VLCC tanker rates remain elevated at $250-300k/day (vs pre-crisis $45k); war-risk insurance adds $6-10M per $100M vessel
-- Schedule reliability halved; transit times extended 10-15 days for Cape routing
-- Bunker fuel costs elevated; petrochemical feedstock shortages from Middle East disruptions cascading through global supply chains
+- VLCC tanker spot rates (TD3C) peaked at $1.235 million/day in September 2026, up 1,055% from pre-crisis $112k/day; currently ~$300-350k/day
+- War-risk premiums on vessel hull value risen 24-66x from pre-war 0.15-0.25% to current 6-10% (peak 15%), adding $6-10M per VLCC transit
+- Container shipping surcharges: Maersk +$1,000/container for Hormuz, Hapag-Lloyd +$1,500/TEU; CMA CGM +$2,000/TEU; sustained since March
+- Oil output: Iran exports near zero for 100+ days; Gulf crude throughput at 54% of pre-war (9.25 mbpd vs 17.14 mbpd pre-crisis via Kpler Nov data); ship-to-ship workaround adds $500-800k per vessel cost
 
 ## 最新新聞
 
-- [10 months of Middle East conflict: How much Brent Crude, WTI cost today](https://timesofindia.indiatimes.com/business/international-business/10-months-of-middle-east-conflict-how-much-brent-crude-wti-cost-today/articleshow/137094917.cms)　*The Times Of India・2026-12-28*
-- [Middle East war: Iran denounces US strikes on Cuba; Houthis target Saudi power plants](https://gulfnews.com/world/mena/middle-east-war-houthis-target-saudi-power-plants-iran-received-message-from-us-regarding-direct-negotiations-1.500797774)　*Gulf News・2026-12-28*
-- [Brent futures edge lower as hopes of US-Iran talks offset tanker attacks](https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951)　*Channel Newsasia・2026-12-28*
-- [Oil futures stabilise after spike from US strike on Cuba](https://www.channelnewsasia.com/business/oil-futures-stabilise-after-spike-us-strike-cuba-6738951)　*Channel Newsasia・2026-12-28*
-- [Violent protests rock Israel, Hezbollah cancels Beirut airport blockade after commander's killing: 5 key updates](https://english.mathrubhumi.com/news/world/middle-east-news-israel-protests-hezbollah-strike-gaza-ptih74l54jj)　*Mathrubhumi English・2026-12-28*
+- [Rupee falls to over one-month closing low amid strong demand for dollar](https://www.business-standard.com/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html)　*Business Standard・2026-12-28*
+- [Oil futures stabilize after brief surge from U.S. strike on Cuba](https://www.theglobeandmail.com/business/article-oil-futures-stabilize-after-brief-surge-from-us-strike-on-cuba/)　*Theglobeandmail・2026-12-28*
+- [School Assembly News Headlines for December 29, 2026: Al Nassr vs Al Wasl, Sheikh Hasina, Axis Bank Cyber Attack and Other News](https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-29-2026-al-nassr-vs-al-wasl-sheikh-hasina-axis-bank-cyber-attack-and-other-news-1800021230-1)　*Jagran Josh・2026-12-28*
+- [Oil futures stabilise after spike from US strike on Cuba; tankers hit by projectile, mines in Strait of Hormuz over weekend](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/28/oil-futures-stabilise-after-spike-from-us-strike-on-cuba-tankers-hit-by-projectile-mines-in-strait-of-hormuz-over-weekend)　*The Star・2026-12-28*
+- [The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?](https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet)　*Livescience・2026-12-28*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-28 23:13 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-29 09:23 台灣時間，僅供參考，不構成投資建議。*
