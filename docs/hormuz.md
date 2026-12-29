@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2026-12-29 22:17 台灣時間　｜　資料更新：2026-12-29 22:17 台灣時間
+> 更新時間：2026-12-30 06:57 台灣時間　｜　資料更新：2026-12-30 06:57 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains effectively closed to normal commercial traffic since Feb 28, 2026. Current status shows severely restricted operations with approximately 8-9% of normal transits. Physical passage exists but flows are far below normal with severe security/access constraints. No fully open commercial corridor. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted with ~8-35 escorted transits per day (9-25% of normal). Despite US claims of control and Iranian attacks tapering in December, throughput remains critically depressed. Iran denies legitimacy of US-escorted transits and maintains blockade conditions. Fresh tanker strikes reported as recently as December 29. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 8 | 8 | 60 | <span style="color:#e74c3c">9.0% ⚠️</span> |
+| 8 | 7 | 60 | <span style="color:#e74c3c">13.3% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **25** | 8 | 5 | 12 | <span style="color:#27ae60">0.00</span> |
+| **310** | 42 | 180 | 88 | <span style="color:#27ae60">+2.00</span> |
 
 ## 保險風險
 
@@ -34,23 +34,23 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 7% | 0.15% | 46.7x |
+| 7% | 0.25% | 28x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 927,000 | 10,300,000 | <span style="color:#e74c3c">9.0% ⚠️</span> | 持平 |
+| 1,442,000 | 10,300,000 | <span style="color:#e74c3c">14.0% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
-**狀態：** TALKS_IN_PROGRESS
+**狀態：** TALKS_PROPOSED
 
-**頭條：** Iran-Oman mediated talks on temporary shipping corridor; US requests direct negotiations
+**頭條：** Iran rejects US talks unless sanctions lifted; continued attacks signal negotiation stalemate
 
-**各方：** Iran, Oman, United States, Pakistan
+**各方：** United States, Iran, Pakistan (past mediator), Oman (past mediator)
 
-> Iran and Oman continue mediation on a temporary reopening framework with safe passage corridor and mine-clearing plan. US Vice President Vance and Treasury Secretary Bessent sent Iran letter requesting direct talks without intermediaries. Iran maintains primary talks are with Oman; Foreign Ministry denies direct negotiations with US. Progress reported but no final agreement reached.
+> US VP Vance and Treasury Secretary Bessent sent a letter to Iran on December 5 proposing direct talks. Iran's Foreign Ministry rejected the proposal on December 28, reiterating seven preconditions including lifting sanctions, ending the naval blockade, and ceasing fighting on all fronts. Iranian leaders expect continued attacks to compel US concessions. The ceasefire agreement (Islamabad Memorandum) of June 2026 collapsed by July 8 when Iran resumed attacks.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.9B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> 25% of global LNG trade normally transits Hormuz. Major Asian importers face significant supply disruptions and price volatility. LNG tanker transits at 1.9% of normal (1.9% tanker tonnage through Hormuz as of Dec 20, 2026).
+> Approximately 25% of global LNG transits the Strait; Qatar declared force majeure in spring 2026, triggering European gas price spikes of 44% and Asian spikes of 66%. LPG carrier departures near zero (0-1/day) versus 5-10 pre-crisis.
 
 **受影響地區**
 
@@ -80,31 +80,31 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Increasing adoption by some carriers; routing hub congestion at Salalah, Khor Fakkan, Jebel Ali evident |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | Operating at reduced capacity ~3 Mbbl/d (down from 5 Mbbl/d full capacity due to Iranian drone attacks) |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | Operating at ~1.5 Mbbl/d capacity |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; widely used as Hormuz transits collapsed to near zero in early crisis phases. Suez and Red Sea also affected by Houthi/Yemen conflict. |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; insufficient to replace 10.3 mbpd lost Hormuz throughput; Saudi-only access limits utility. |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; heavily utilized but insufficient to offset Hormuz losses; ship-to-ship transfers in Gulf of Oman near capacity limits. |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +850% | +2.1% | 72 天 |
+| +155% | +2.1% | 68 天 |
 
 **主要供應鏈事件**
 
-- Tanker freight rates surged to WS 700 on Dec 21 (vs. 73 in 2025); MEG-China VLCC freight at $24/barrel representing 25% of crude price
-- Container ports at Salalah, Khor Fakkan, Jebel Ali experiencing severe congestion; Asia-Middle East routes showing 20-50% premium increases
-- Petrochemical and construction goods exports from Indian ports delayed significantly; global supply chains impacted
-- About 60% of crude exports from Gulf compared to pre-war 85% baseline; shuttle voyages stretching to 90 days, immobilizing excess tanker capacity
+- VLCC tanker rates peaked at $1.2M+/day in September; currently $70k-$100k/day but remain 2-3x pre-crisis norms
+- Emergency conflict surcharges up to $3,000/FEU on Gulf-linked corridors; Maersk and Hapag-Lloyd added $1,000-$2,000 per container
+- Transpacific freight rates up ~40% (Shanghai-LA $2,402/FEU); Asia-Europe/India routes up 30-50%
+- Diesel fuel topped $6/gallon in September 2026; bunker fuel costs up 55% since crisis began
 
 ## 最新新聞
 
-- [Oil prices steady, though Hormuz tanker attacks revive some supply concerns](https://www.channelnewsasia.com/business/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns-6740511)　*Channel Newsasia・2026-12-29*
-- [Oil edges up as Hormuz attacks stoke supply concern](https://www.channelnewsasia.com/business/oil-edges-up-hormuz-attacks-stoke-supply-concern-6740511)　*Channel Newsasia・2026-12-29*
-- [Oil prices rise as Hormuz tanker attacks revive supply concern](https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511)　*Channel Newsasia・2026-12-29*
-- [Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz](https://economictimes.indiatimes.com/news/international/world-news/donald-trump-says-iran-war-in-final-period-claims-us-has-total-control-of-hormuz/articleshow/137125118.cms)　*The Economic Times・2026-12-29*
-- [Potential 2028 Democrats seize on Trump’s Cuba strikes](https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993)　*Politico・2026-12-29*
+- [Fight, submit or rise up? What are Cuba’s options after US attack?](https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack)　*Al Jazeera・2026-12-29*
+- [Cuba makes it eight. The countries US has struck under Trump, and the reasons his government gave](https://www.hindustantimes.com/ht-explainers/cuba-makes-it-eight-the-countries-us-has-struck-under-trump-and-the-reasons-his-government-gave-101798539659857.html)　*Hindustan Times・2026-12-29*
+- [Oil prices rise up to 1.5% as tanker attacks in Strait of Hormuz fuel global supply concerns](https://www.hindustantimes.com/world-news/us-news/oil-prices-rise-up-to-1-5-as-tanker-attacks-in-strait-of-hormuz-fuel-global-supply-concerns-101798538647092.html)　*Hindustan Times・2026-12-29*
+- [Marinakis tells protothema: “Our goal is an outright majority, but there will be no second election. We will exhaust every possibility of forming a coalition government”](https://en.protothema.gr/2026/12/29/marinakis-tells-protothema-our-goal-is-an-outright-majority-but-there-will-be-no-second-election-we-will-exhaust-every-possibility-of-forming-a-coalition-government/)　*Protothema・2026-12-29*
+- [US Destroys Iranian Sea Drone in Strait of Hormuz: CENTCOM Releases Strike Footage](https://www.hindustantimes.com/videos/us-destroys-iranian-sea-drone-in-strait-of-hormuz-centcom-releases-strike-footage-101798539121508.html)　*Hindustan Times・2026-12-29*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-29 22:17 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2026-12-30 06:57 台灣時間，僅供參考，不構成投資建議。*
