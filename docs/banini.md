@@ -1,12 +1,29 @@
 # 巴逆逆 Threads 貼文紀錄
 
-> 更新時間：2026-12-29 21:15 台灣時間
+> 更新時間：2026-12-30 20:30 台灣時間
 > 帳號：[@banini31](https://www.threads.com/@banini31)
 > 本次抓取：5 篇
 
 ---
 
-### 今天 00:27（2026/12/29 00:27）
+### 今天 14:41（2026/12/30 14:41）
+
+> 來改運一下
+人也太多了吧(;´༎ຶД༎ຶ`)
+
+讚 2299 ｜ 回覆 140 ｜ [原文](https://www.threads.com/@banini31/post/DhkCGb8D5RB)
+
+---
+
+### 今天 13:59（2026/12/30 13:59）
+
+> 沒有我的中華資安(;´༎ຶД༎ຶ`)
+
+讚 2029 ｜ 回覆 194 ｜ [原文](https://www.threads.com/@banini31/post/Dhj9SrmmVTo)
+
+---
+
+### 昨天 00:27（2026/12/29 00:27）
 
 > 現在很怕更新我的擦邊IG
 因為會覺得自己爛透了
@@ -21,42 +38,25 @@
 我一直發牢騷也好糟糕
 但是我的GPT聊天額度滿了啊啊啊啊▓
 
-讚 2691 ｜ 回覆 178 ｜ [原文](https://www.threads.com/@banini31/post/Dhf7imBGY7a)
+讚 3054 ｜ 回覆 186 ｜ [原文](https://www.threads.com/@banini31/post/Dhf7imBGY7a)
 
 ---
 
-### 昨天 14:08（2026/12/28 14:08）
+### 12/28 14:08（2026/12/28 14:08）
 
 > 我要尾牙用的， 所以要一堆人的
 
-讚 113 ｜ 回覆 2 ｜ [原文](https://www.threads.com/@banini31/post/Dhe0wCjGQMb)
+讚 120 ｜ 回覆 2 ｜ [原文](https://www.threads.com/@banini31/post/Dhe0wCjGQMb)
 
 ---
 
-### 昨天 10:57（2026/12/28 10:57）
+### 12/28 10:57（2026/12/28 10:57）
 
 > 請問大家 
 Ai 換臉跳舞的哪一家好
 
-讚 389 ｜ 回覆 56 ｜ [原文](https://www.threads.com/@banini31/post/Dhee24VGTbi)
+讚 401 ｜ 回覆 56 ｜ [原文](https://www.threads.com/@banini31/post/Dhee24VGTbi)
 
 ---
 
-### 昨天 10:31（2026/12/28 10:31）
-
-> 3～2～1！
-Miko Miko~ vvvvvvvvvvvvvvvvvvv!!!!
-
-讚 918 ｜ 回覆 102 ｜ [原文](https://www.threads.com/@banini31/post/Dheb1lYGWqA)
-
----
-
-### 昨天 09:25（2026/12/28 09:25）
-
-> 啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊
-
-讚 3988 ｜ 回覆 422 ｜ [原文](https://www.threads.com/@banini31/post/DheUWGYGTUw)
-
----
-
-*自動產生於 2026-12-29 21:15 台灣時間。僅供娛樂參考，不構成投資建議。*
+*自動產生於 2026-12-30 20:30 台灣時間。僅供娛樂參考，不構成投資建議。*
