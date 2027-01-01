@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2027-01-01 22:15 台灣時間　｜　資料更新：2027-01-01 22:15 台灣時間
+> 更新時間：2027-01-02 07:02 台灣時間　｜　資料更新：2027-01-02 07:02 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-02-28 | Strait remains severely restricted as of Jan 1 2027, day 308 of crisis. Only 3-9 ships transiting daily vs. normal 60-110. UKMTO verified 176 transits in Dec 17-23 (80% below pre-war). Iran has declared strait closed with restrictions; US maintains military escort operations. New attack on VLCC Dec 31 with crew missing. |
+| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-03-02 | Strait remains effectively closed to normal commercial traffic since IRGC blockade began March 2, 2026. Limited selective transit continues for approved nations only. Traffic reported at ~20% of pre-war normal or approximately 80% below baseline. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 3 | 3 | 60 | <span style="color:#e74c3c">5.0% ⚠️</span> |
+| 31 | 31 | 60 | <span style="color:#e74c3c">20.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **36** | 25 | 15 | 0 | <span style="color:#27ae60">0.00</span> |
+| **287** | 89 | 124 | 74 | <span style="color:#27ae60">+2.00</span> |
 
 ## 保險風險
 
@@ -46,11 +46,11 @@
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Stalled negotiations; Trump gave Iran early 2027 deadline; Abu Dhabi talks scheduled later in January
+**頭條：** Iran hosts R4+Qatar foreign ministers talks on January 2; broader US-Iran deadlock persists with no agreement in sight
 
-**各方：** United States, Iran, Israel, Qatar, Pakistan, UAE
+**各方：** Iran, United States, Israel, Qatar, Pakistan, Russia, China
 
-> Negotiations have stalled as of late December 2026. Iran demands lifting of US naval blockade and sanctions relief; US demands Iran abandon nuclear program and relinquish control of Strait. Treasury Secretary Bessent estimates >50% chance of ceasefire in 2027 if Trump shows flexibility. Fitch expects durable deal in early 2027, but analysts say deal is currently unlikely.
+> Foreign ministers from R4 nations and Qatar hold talks in Tehran on January 2-3 to explore diplomatic exit from US-Iran deadlock. Iran demands end to naval blockade and sanctions relief; US demands nuclear concessions and Iranian abandonment of strait control. Treasury Secretary Bessent estimates better-than-even odds of 2027 ceasefire if Trump shows flexibility, but neither side appears ready to budge on core issues.
 
 ## 全球貿易影響
 
@@ -62,9 +62,9 @@
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $0.6B | Japan, South Korea, China |
+| 25% | $1.2B | Japan, South Korea, China |
 
-> Approximately 25% of global LNG trade transits Hormuz. Spot LNG prices elevated due to reduced flows and extended transit routes. Asian importers facing higher LNG costs and tighter supply.
+> 25% of global LNG trade transits Hormuz. Qatar Energy declared force majeure on LNG contracts. Gulf LNG exports estimated at ~35% of pre-war levels through end-2027. LNG spot prices in Asia increased 140% from pre-war baseline.
 
 **受影響地區**
 
@@ -80,31 +80,32 @@
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active rerouting; multiple carriers (Maersk, Hapag-Lloyd, MSC, ONE) suspending Hormuz service; estimated 8 major carriers limiting or halting transits |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; limited use; pipeline itself attacked in September 2026, creating reliability concerns |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; expansion to 3.6 mbpd underway, 50% complete as of May 2026, targeted for completion in 2027 |
+| Cape of Good Hope | +12 天 | $650 | Active bypass route; limited by port congestion and transit time |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operational but does not fully substitute for tanker traffic |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; limited expansion under discussion |
+| Ship-to-ship transfers in Gulf of Oman | +2 天 | $400 | Active workaround; inefficient; ties up extra tonnage; Iranian attacks forcing transfers farther south |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +850% | +2.1% | 72 天 |
+| +850% | +2.1% | 43 天 |
 
 **主要供應鏈事件**
 
-- VLCC spot rates surged to $759,969/day (peak) in late December vs. pre-crisis $40-60 WS (~$34,300/day baseline)
-- Maersk charging $1,000 extra per container on feeder vessels transiting strait; major container lines suspending bookings
-- Global container shipping surcharges remain elevated despite partial relief; rerouting adding 10-15 days and $500-800k per vessel
-- Brent crude jumped 7.1% to $90.33 Jan 1 on Trump's Iran strike threats despite his denial of imminent action
+- VLCC TD3C spot rates at $759,969/day (peak) vs pre-crisis $30,000-60,000/day; war-risk premiums at 6-10% of hull value ($6-10M per transit)
+- US SPR fell to 255.7 million barrels (1982 low); projects bottom at 241M barrels in H1 2027; maximum emergency release capacity exhausted
+- Refined product flows lag 50% below pre-war; Middle East refining capacity offline ~4 million bbl/day combined (Russia 1.5M, Gulf 2.5M)
+- Global crude inventories depleted by 400+ million barrels; EU and China reserves down; refill pace constrained by Hormuz disruption
 
 ## 最新新聞
 
-- [Blasts Heard In Iran's Bandar Abbas & Qeshm As Trump Says No Decision Made On New Strikes](https://www.ndtvprofit.com/world/explosions-reported-in-irans-bandar-abbas-qeshm-isfahan-as-trump-says-no-decision-made-on-new-strikes-12536801)　*Ndtv・2027-01-01*
-- [Exclusive: Pentagon Working on Sweeping Reforms as Year 3 of Trump Admin Approaches](https://www.breitbart.com/politics/2026/12/31/exclusive-pentagon-working-sweeping-reforms-year-3-trump-admin-approaches/)　*Brietbart・2027-01-01*
-- ['Clean up this mess': Senator savages Trump as Iran war threatens to explode again](https://www.rawstory.com/trump-iran-2678909853/)　*Raw Story・2027-01-01*
-- [Two Indian seafarers among three missing after attack on commercial ship passing Hormuz](https://www.firstpost.com/world/two-indian-seafarers-among-three-missing-after-attack-on-commercial-ship-passing-hormuz-14070281.html)　*Firstpost・2027-01-01*
-- [Oil surges 7pc on renewed war fears](https://www.dawn.com/news/2055083/oil-surges-7pc-on-renewed-war-fears)　*Dawn・2027-01-01*
+- [The 6 countries most likely to spark WW3 in 2027 named as horror warning issued](https://www.express.co.uk/news/world/2278330/countries-ww3-erupt-2027-map)　*Express・2027-01-01*
+- [If 2026 was a hinge year, 2027 will be a test of endurance](https://www.cnn.com/2027/01/01/politics/2027-global-power-endurance-mcgurk)　*Cnn・2027-01-01*
+- [Gold’s Year-End Close Points to Deepening Bearish Momentum](https://uk.investing.com/analysis/golds-yearend-close-points-to-deepening-bearish-momentum-200630427)　*Investing Uk・2027-01-01*
+- [US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage](https://www.independent.co.uk/news/uk/home-news/stonehenge-visitor-numbers-english-heritage-b3106430.html)　*The Independent・2027-01-01*
+- [War, Trade Deals And Resets: How Indian Diplomacy Navigated A Turbulent 2026](https://www.news18.com/india/war-trade-deals-and-resets-how-indian-diplomacy-navigated-a-turbulent-2026-ws-kl-10491679.html)　*News 18・2027-01-01*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2027-01-01 22:15 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2027-01-02 07:02 台灣時間，僅供參考，不構成投資建議。*
