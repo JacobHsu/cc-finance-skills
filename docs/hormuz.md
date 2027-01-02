@@ -1,6 +1,6 @@
 # 荷姆茲海峽即時監控報告
 
-> 更新時間：2027-01-02 07:02 台灣時間　｜　資料更新：2027-01-02 07:02 台灣時間
+> 更新時間：2027-01-02 20:50 台灣時間　｜　資料更新：2027-01-02 20:50 台灣時間
 
 ---
 
@@ -8,13 +8,13 @@
 
 | 狀態 | 持續自 | 說明 |
 |------|--------|------|
-| <span style="color:#e74c3c;font-weight:bold">CLOSED</span> | 2026-03-02 | Strait remains effectively closed to normal commercial traffic since IRGC blockade began March 2, 2026. Limited selective transit continues for approved nations only. Traffic reported at ~20% of pre-war normal or approximately 80% below baseline. |
+| <span style="color:#e74c3c;font-weight:bold">RESTRICTED</span> | 2026-03-02 | Strait remains severely restricted with 75-80% of transits below pre-war levels. US suspended military security escort support on January 2, 2027 after fresh Iranian strikes, forcing many port loadings to halt. Traffic running at approximately 8% of normal AIS-visible transits. |
 
 ## 船舶流量
 
 | 當前過境 | 過去 24h | 正常日均 | 佔正常比 |
 |----------|----------|----------|----------|
-| 31 | 31 | 60 | <span style="color:#e74c3c">20.0% ⚠️</span> |
+| 3 | 3 | 60 | <span style="color:#e74c3c">5.0% ⚠️</span> |
 
 ## 油價
 
@@ -26,7 +26,7 @@
 
 | 總計 | 油輪 | 散裝 | 其他 | 今日變化 |
 |------|------|------|------|----------|
-| **287** | 89 | 124 | 74 | <span style="color:#27ae60">+2.00</span> |
+| **481** | 150 | 120 | 211 | <span style="color:#27ae60">0.00</span> |
 
 ## 保險風險
 
@@ -34,37 +34,37 @@
 
 | 戰爭風險溢價 | 正常溢價 | 倍數 |
 |-------------|---------|------|
-| 7% | 0.15% | 46.7x |
+| 8% | 0.15% | 53.3x |
 
 ## 貨物吞吐量
 
 | 今日 DWT | 平均 DWT | 佔正常比 | 7日趨勢 |
 |---------|---------|---------|---------|
-| 2,060,000 | 10,300,000 | <span style="color:#e74c3c">20.0% ⚠️</span> | 持平 |
+| 2,575,000 | 10,300,000 | <span style="color:#e74c3c">25.0% ⚠️</span> | 持平 |
 
 ## 外交情勢
 
 **狀態：** TALKS_PROPOSED
 
-**頭條：** Iran hosts R4+Qatar foreign ministers talks on January 2; broader US-Iran deadlock persists with no agreement in sight
+**頭條：** US and Iran remain in diplomatic deadlock as Iran hosts regional security talks and reiterates Hormuz reopening conditions
 
-**各方：** Iran, United States, Israel, Qatar, Pakistan, Russia, China
+**各方：** United States, Iran, Qatar (mediator), Pakistan (mediator), Saudi Arabia, Egypt, Turkey, Oman
 
-> Foreign ministers from R4 nations and Qatar hold talks in Tehran on January 2-3 to explore diplomatic exit from US-Iran deadlock. Iran demands end to naval blockade and sanctions relief; US demands nuclear concessions and Iranian abandonment of strait control. Treasury Secretary Bessent estimates better-than-even odds of 2027 ceasefire if Trump shows flexibility, but neither side appears ready to budge on core issues.
+> Iran is hosting a meeting with five regional countries on regional security as US-Iran negotiations remain stalled. Iran demands lifting of naval blockade, sanctions relief, and end to hostilities before reopening Hormuz; US demands verifiable nuclear commitments before easing pressure. Trump administration has indicated willingness to negotiate but no formal talks are scheduled. Deep mistrust prevents breakthrough.
 
 ## 全球貿易影響
 
 | 全球石油佔比 | 每日潛在損失 |
 |-------------|-------------|
-| 21% | $2.8B |
+| 21% | $4.2B |
 
 **LNG 影響**
 
 | 全球 LNG 佔比 | 每日潛在損失 | 主要受影響進口國 |
 |--------------|-------------|----------------|
-| 25% | $1.2B | Japan, South Korea, China |
+| 25% | $0.8B | Japan, South Korea, China |
 
-> 25% of global LNG trade transits Hormuz. Qatar Energy declared force majeure on LNG contracts. Gulf LNG exports estimated at ~35% of pre-war levels through end-2027. LNG spot prices in Asia increased 140% from pre-war baseline.
+> 25% of global LNG trade transits Hormuz. LNG carriers face low demand due to soaring gas prices pushing buyers to coal. Rates expected to stabilize in near term but remain elevated.
 
 **受影響地區**
 
@@ -73,39 +73,38 @@
 | Japan | CRITICAL | 90% |
 | South Korea | CRITICAL | 80% |
 | China | HIGH | 40% |
-| India | HIGH | 60% |
+| India | CRITICAL | 60% |
 | European Union | MODERATE | 20% |
 
 **替代航線**
 
 | 航線 | 額外天數 | 每船額外成本 | 使用狀況 |
 |------|---------|------------|---------|
-| Cape of Good Hope | +12 天 | $650 | Active bypass route; limited by port congestion and transit time |
-| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operational but does not fully substitute for tanker traffic |
-| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; limited expansion under discussion |
-| Ship-to-ship transfers in Gulf of Oman | +2 天 | $400 | Active workaround; inefficient; ties up extra tonnage; Iranian attacks forcing transfers farther south |
+| Cape of Good Hope | +12 天 | $650 | Active rerouting; major shipping lines shifting to longer route despite cost and delay |
+| East-West Pipeline (Saudi Arabia) | +0 天 | — | 5 mbpd capacity; operational but insufficient to compensate full throughput loss |
+| Habshan-Fujairah Pipeline (UAE) | +0 天 | — | 1.5 mbpd capacity; limited capacity, Saudi-only access |
 
 **供應鏈影響**
 
 | 運費漲幅 | 消費者物價衝擊 | 戰略儲備可用天數 |
 |---------|-------------|----------------|
-| +850% | +2.1% | 43 天 |
+| +1200% | +2.8% | 68 天 |
 
 **主要供應鏈事件**
 
-- VLCC TD3C spot rates at $759,969/day (peak) vs pre-crisis $30,000-60,000/day; war-risk premiums at 6-10% of hull value ($6-10M per transit)
-- US SPR fell to 255.7 million barrels (1982 low); projects bottom at 241M barrels in H1 2027; maximum emergency release capacity exhausted
-- Refined product flows lag 50% below pre-war; Middle East refining capacity offline ~4 million bbl/day combined (Russia 1.5M, Gulf 2.5M)
-- Global crude inventories depleted by 400+ million barrels; EU and China reserves down; refill pace constrained by Hormuz disruption
+- VLCC tanker freight rates at 1200% above pre-crisis baseline; Gulf-China TD3C down to $28.81/bbl from peaks above $140/bbl in volatility
+- Shuttle tanker congestion with 8.4 million barrels per day overhang limiting Middle East loadings
+- Dark sailing and ship-to-ship transfers widespread to avoid Iranian targeting protocols
+- Insurance surcharges adding $6-10 million per VLCC transit; market may curtail coverage if escalation continues
 
 ## 最新新聞
 
-- [The 6 countries most likely to spark WW3 in 2027 named as horror warning issued](https://www.express.co.uk/news/world/2278330/countries-ww3-erupt-2027-map)　*Express・2027-01-01*
-- [If 2026 was a hinge year, 2027 will be a test of endurance](https://www.cnn.com/2027/01/01/politics/2027-global-power-endurance-mcgurk)　*Cnn・2027-01-01*
-- [Gold’s Year-End Close Points to Deepening Bearish Momentum](https://uk.investing.com/analysis/golds-yearend-close-points-to-deepening-bearish-momentum-200630427)　*Investing Uk・2027-01-01*
-- [US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage](https://www.independent.co.uk/news/uk/home-news/stonehenge-visitor-numbers-english-heritage-b3106430.html)　*The Independent・2027-01-01*
-- [War, Trade Deals And Resets: How Indian Diplomacy Navigated A Turbulent 2026](https://www.news18.com/india/war-trade-deals-and-resets-how-indian-diplomacy-navigated-a-turbulent-2026-ws-kl-10491679.html)　*News 18・2027-01-01*
+- [US and Israel launch missile and drone strikes in Iran, Trump says](https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms)　*The Economic Times・2027-01-02*
+- [US, Israel launch major strikes against Iran](https://gulfnews.com/world/mena/us-israel-launch-major-strikes-against-iran-1.500802916)　*Gulf News・2027-01-02*
+- [US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses](https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1)　*Business Insider・2027-01-02*
+- [NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes](https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846)　*Nbc News・2027-01-02*
+- [Iran to "ban" oil tankers from docking at Gulf and Sea of Oman terminals, ignite fresh crude tensions](https://economictimes.indiatimes.com/news/international/world-news/iran-bans-oil-tankers-from-docking-at-gulf-and-sea-of-oman-terminals-crude-price-today-trump-attacks-tehran/articleshow/137240242.cms)　*The Economic Times・2027-01-02*
 
 ---
 
-*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2027-01-02 07:02 台灣時間，僅供參考，不構成投資建議。*
+*資料來源：[Hormuz Strait Monitor](https://hormuzstraitmonitor.com)。自動產生於 2027-01-02 20:50 台灣時間，僅供參考，不構成投資建議。*
